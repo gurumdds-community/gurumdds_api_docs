@@ -18,7 +18,8 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script src="search/searchdata.js" type="text/javascript"></script>
 <script src="search/search.js" type="text/javascript"></script>
-<script src="../theme.js" type="text/javascript"></script><link href="doxygen.css" rel="stylesheet" type="text/css"/>
+<script src="../theme.js" type="text/javascript"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css"/>
 <link href="ReferenceBranding.css" rel="stylesheet" type="text/css"/>
 <script defer="True" src="ReferenceUi.js"></script><link href="../en/classdds_1_1core_1_1_t_entity_qos.html" hreflang="en" rel="alternate"/><link href="../ko/classdds_1_1core_1_1_t_entity_qos.html" hreflang="ko" rel="alternate"/><link href="../language.css" rel="stylesheet"/><script defer="defer" src="../language.js"></script></head>
 <body>
@@ -116,16 +117,13 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('classdds_1_1co
 <div class="contents">
 
 <p class="dds-class-include"><code>#include &lt;gurumdds/cpp/core/TEntityQos.hpp&gt;</code></p>
-
-
 <a id="details" name="details"></a><h2 class="groupheader" id="header-details">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;typename DELEGATE&gt;<br/>
 class dds::core::TEntityQos&lt; DELEGATE &gt;</div><p>Holds the policies for one category of DDS entity. </p>
 <p>Each QoS type supports the policies available for that kind of entity. The default constructor loads the native defaults for the entity type. To start with a particular factory's defaults for new entities, retrieve them from that factory before changing individual policies.</p>
 <p>Use <code><a class="el" href="namespacedds_1_1core_1_1policy.html" title="QoS policies used by DDS entities.">policy(value)</a></code> or the insertion operator to install a policy. The following example prepares a reader QoS with a keep-last depth of four. Pass the resulting QoS to the reader constructor or apply it with the reader's <code>qos()</code> setter, subject to the reader's policy mutability rules.</p>
 <div class="fragment dds-cpp-code"><div class="line"><a class="code hl_typedef" href="group__dds__subscription.html#gac759142c11b5f0cb2b2a8f6c41405966"><span data-cpp-color="namespace">dds</span><span data-cpp-color="punctuation">::</span><span data-cpp-color="namespace">sub</span><span data-cpp-color="punctuation">::</span><span data-cpp-color="namespace">qos</span><span data-cpp-color="punctuation">::</span><span data-cpp-color="type">DataReaderQos</span></a> <span data-cpp-color="local">qos</span><span data-cpp-color="punctuation">;</span></div>
-<div class="line"><span data-cpp-color="local">qos</span> <span data-cpp-color="punctuation">&lt;&lt;</span> <span data-cpp-color="namespace">dds</span><span data-cpp-color="punctuation">::</span><span data-cpp-color="namespace">core</span><span data-cpp-color="punctuation">::</span><span data-cpp-color="namespace">policy</span><span data-cpp-color="punctuation">::</span><span data-cpp-color="type">History</span><span data-cpp-color="punctuation">::</span><span data-cpp-color="method">KeepLast</span><span data-cpp-color="punctuation">(</span><span data-cpp-color="number">4</span><span data-cpp-color="punctuation">);</span></div>
-<div class="ttc" id="agroup__dds__subscription_html_gac759142c11b5f0cb2b2a8f6c41405966"><div class="ttname"><a href="group__dds__subscription.html#gac759142c11b5f0cb2b2a8f6c41405966">dds::sub::qos::DataReaderQos</a></div><div class="ttdeci">dds::sub::qos::detail::DataReaderQos DataReaderQos</div><div class="ttdoc">QoS policy set used to configure a data reader.</div><div class="ttdef"><b>Definition</b> DataReaderQos.hpp:12</div></div>
+<div class="line">qos <span data-cpp-color="punctuation">&lt;&lt;</span> <span data-cpp-color="namespace">dds</span><span data-cpp-color="punctuation">::</span><span data-cpp-color="namespace">core</span><span data-cpp-color="punctuation">::</span><span data-cpp-color="namespace">policy</span><span data-cpp-color="punctuation">::</span><span data-cpp-color="type">History</span><span data-cpp-color="punctuation">::</span>KeepLast<span data-cpp-color="punctuation">(</span><span data-cpp-color="number">4</span><span data-cpp-color="punctuation">);</span></div>
 </div><!-- fragment --> </div><div class="dds-table-scroll"><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader" id="header-pub-methods"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>

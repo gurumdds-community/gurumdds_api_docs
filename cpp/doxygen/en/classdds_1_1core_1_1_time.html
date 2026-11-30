@@ -18,7 +18,8 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script src="search/searchdata.js" type="text/javascript"></script>
 <script src="search/search.js" type="text/javascript"></script>
-<script src="../theme.js" type="text/javascript"></script><link href="doxygen.css" rel="stylesheet" type="text/css"/>
+<script src="../theme.js" type="text/javascript"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css"/>
 <link href="ReferenceBranding.css" rel="stylesheet" type="text/css"/>
 <script defer="True" src="ReferenceUi.js"></script><link href="../en/classdds_1_1core_1_1_time.html" hreflang="en" rel="alternate"/><link href="../ko/classdds_1_1core_1_1_time.html" hreflang="ko" rel="alternate"/><link href="../language.css" rel="stylesheet"/><script defer="defer" src="../language.js"></script></head>
 <body>
@@ -116,8 +117,6 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('classdds_1_1co
 <div class="contents">
 
 <p class="dds-class-include"><code>#include &lt;gurumdds/cpp/core/Time.hpp&gt;</code></p>
-
-
 <a id="details" name="details"></a><h2 class="groupheader" id="header-details">Detailed Description</h2>
 <div class="textblock"><p>Represents a timestamp as seconds and nanoseconds. </p>
 <p>Set both components before reading a default-constructed timestamp. To retain fractions from an integer count, use <span class="tt"><a class="el" href="#a8061c34c5ca4c5f8cc221b35a0f2fc04" title="Creates a timestamp from microseconds.">from_microsecs()</a></span> or <span class="tt"><a class="el" href="#a0ef12bc07de049fba4d6ae576617d9c5" title="Creates a timestamp from milliseconds.">from_millisecs()</a></span>. The <span class="tt"><a class="el" href="#a84868bf0749743214e114a7ba1fcc770" title="Constructs a timestamp from the integral part of a seconds value.">from_secs(double)</a></span> overload currently drops the fractional part. Construct an explicit seconds and nanoseconds pair when finer precision is needed.</p>

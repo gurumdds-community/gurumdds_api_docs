@@ -1,7 +1,7 @@
 <map id="dds::sub::TSubscriber&lt; DELEGATE &gt;" name="dds::sub::TSubscriber&lt; DELEGATE &gt;">
-<area shape="rect" id="Node000001" target="_top" title="Owns readers and configures subscription defaults." alt="" coords="5,187,144,229"/>
-<area shape="rect" id="Node000002" href="$classdds_1_1core_1_1_t_entity.html" target="_top" title="Provides common operations on a DDS entity handle." alt="" coords="17,96,132,139"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="76,152,77,188,72,186,73,156"/>
-<area shape="rect" id="Node000003" href="$classdds_1_1core_1_1_reference.html" target="_top" title="Defines shared&#45;handle operations for DDS reference types." alt="" coords="8,5,141,48"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="75,60,77,97,72,96,74,66"/>
+<area shape="rect" id="Node000001" target="_top" title="Owns readers and configures subscription defaults." alt="" coords="5,181,155,221"/>
+<area shape="rect" id="Node000002" href="$classdds_1_1core_1_1_t_entity.html" target="_top" title="Provides common operations on a DDS entity handle." alt="" coords="17,93,143,133"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="83,147,83,181,77,181,77,147"/>
+<area shape="rect" id="Node000003" href="$classdds_1_1core_1_1_reference.html" target="_top" title="Defines shared&#45;handle operations for DDS reference types." alt="" coords="8,5,152,45"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="83,59,83,93,77,93,77,59"/>
 </map>
