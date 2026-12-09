@@ -26,15 +26,20 @@ jobs:
         steps:
             - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
               with:
-                  ref: main
+                  fetch-depth: 0
                   persist-credentials: false
 
             - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
 
             - name: Prepare static files
               run: |
-                  mkdir -p "$RUNNER_TEMP/site"
-                  rsync -a --exclude='/.git/' --exclude='/.github/' ./ "$RUNNER_TEMP/site/"
+                  site="$RUNNER_TEMP/site"
+                  mkdir -p "$site/cpp/doxygen"
+                  cp index.html .nojekyll "$site/"
+                  rsync -a --exclude='*.[Pp][Dd][Ff]' cpp/doxygen/ "$site/cpp/doxygen/"
+
+            - name: Generate C++ documentation metadata
+              run: python3 .github/scripts/generate_cpp_metadata.py "$RUNNER_TEMP/site/cpp/doxygen"
 
             - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
               with:
