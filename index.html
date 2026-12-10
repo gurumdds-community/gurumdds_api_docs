@@ -222,6 +222,16 @@
 						<p class="reference-description"
 							data-en="Use the GurumDDS C API to create topics, exchange samples, and configure QoS. Find function and data type definitions, usage conventions, tutorials, and examples."
 							data-ko="GurumDDS C API로 Topic을 만들고 sample을 주고받으며 QoS를 설정하는 방법을 설명합니다. 함수와 자료형의 정의, 사용 규칙, 튜토리얼, 예제를 제공합니다.">Use the GurumDDS C API to create topics, exchange samples, and configure QoS. Find function and data type definitions, usage conventions, tutorials, and examples.</p>
+						<dl class="metadata" data-metadata-url="c/doxygen/metadata.json" hidden>
+							<div>
+								<dt data-en="Reference version" data-ko="레퍼런스 버전">Reference version</dt>
+								<dd data-metadata="reference_version"></dd>
+							</div>
+							<div>
+								<dt data-en="Documentation updated" data-ko="문서 갱신일">Documentation updated</dt>
+								<dd data-metadata="last_modified"></dd>
+							</div>
+						</dl>
 					</div>
 					<nav class="reference-access" aria-labelledby="c_title c_access_label">
 						<p id="c_access_label" class="access-label" data-en="Open reference in" data-ko="레퍼런스 언어 선택">Open reference in</p>
@@ -235,7 +245,7 @@
 						<p class="reference-description"
 							data-en="Develop DDS applications in C++ using typed topics, publishers, subscribers, and QoS policies. Includes API definitions, usage conventions, tutorials, and code examples."
 							data-ko="타입을 지정한 Topic, Publisher, Subscriber, QoS 정책을 사용해 C++ DDS 애플리케이션을 개발할 수 있습니다. API 정의, 사용 규칙, 튜토리얼, 코드 예제를 포함합니다.">Develop DDS applications in C++ using typed topics, publishers, subscribers, and QoS policies. Includes API definitions, usage conventions, tutorials, and code examples.</p>
-						<dl class="metadata" id="reference_metadata" hidden>
+						<dl class="metadata" data-metadata-url="cpp/doxygen/metadata.json" hidden>
 							<div>
 								<dt data-en="Reference version" data-ko="레퍼런스 버전">Reference version</dt>
 								<dd data-metadata="reference_version"></dd>
@@ -311,19 +321,19 @@
 		});
 		theme_toggle.hidden = false;
 
-		async function load_reference_metadata()
+		async function load_reference_metadata(container)
 		{
 			if (location.protocol === "file:")
 				return;
 
 			try
 			{
-				const response = await fetch("cpp/doxygen/metadata.json", { cache: "no-cache" });
+				const response = await fetch(container.dataset.metadataUrl, { cache: "no-cache" });
 				if (!response.ok)
 					return;
 
 				const metadata = await response.json();
-				const container = document.getElementById("reference_metadata");
+
 				for (const field of container.querySelectorAll("[data-metadata]"))
 				{
 					const value = metadata?.[field.dataset.metadata];
@@ -372,7 +382,8 @@
 		});
 		set_language(saved_language === "ko" ? "ko" : "en");
 		document.getElementById("language_control").hidden = false;
-		load_reference_metadata();
+		for (const container of document.querySelectorAll("[data-metadata-url]"))
+			load_reference_metadata(container);
 	</script>
 </body>
 </html>

@@ -48,8 +48,8 @@ jobs:
                       rsync -a --exclude='*.[Pp][Dd][Ff]' "$source/" "$site/$source/"
                   done
 
-            - name: Generate C++ documentation metadata
-              run: python3 .github/scripts/generate_cpp_metadata.py "$RUNNER_TEMP/site/cpp/doxygen"
+            - name: Generate documentation metadata
+              run: python3 .github/scripts/generate_reference_metadata.py "$RUNNER_TEMP/site"
 
             - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
               with:
