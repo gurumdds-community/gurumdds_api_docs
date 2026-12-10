@@ -1,0 +1,430 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html lang="ko" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta content="text/xhtml;charset=utf-8" http-equiv="Content-Type"/>
+<meta content="IE=11" http-equiv="X-UA-Compatible"/>
+<meta content="Doxygen 1.18.0" name="generator"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>GurumDDS C API Reference: dds_PublicationBuiltinTopicData 구조체</title>
+<link href="gurum-networks-logo.png" rel="icon" type="image/x-icon"/>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script src="codefolding.js" type="text/javascript"></script>
+<script src="clipboard.js" type="text/javascript"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script src="navtreedata.js" type="text/javascript"></script>
+<script src="navtree.js" type="text/javascript"></script>
+<script src="cookie.js" type="text/javascript"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script src="search/searchdata.js" type="text/javascript"></script>
+<script src="search/search.js" type="text/javascript"></script>
+<script src="theme.js" type="text/javascript"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css"/>
+<link href="reference.css" rel="stylesheet" type="text/css"/>
+<link href="../en/structdds___publication_builtin_topic_data.html" hreflang="en" rel="alternate"/><link href="../ko/structdds___publication_builtin_topic_data.html" hreflang="ko" rel="alternate"/><script defer="defer" src="ReferenceUi.js"></script><script defer="defer" src="language.js"></script></head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellpadding="0" cellspacing="0">
+<tbody>
+<tr id="projectrow">
+
+<td id="projectalign">
+<div id="projectname">GurumDDS C API Reference<span id="projectnumber"> 3.2.36</span>
+</div>
+</td>
+<td class="doc-language-cell"><div class="doc-header-controls"><button aria-label="다크 모드" aria-pressed="false" class="doc-theme" type="button"></button><label class="doc-language"><select aria-label="문서 언어" data-current="1"><option lang="en" value="../en/structdds___publication_builtin_topic_data.html">English</option><option lang="ko" selected="selected" value="../ko/structdds___publication_builtin_topic_data.html">한국어</option></select></label></div></td></tr>
+</tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 다음에 의해 생성됨 :  Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script id="doxygen-config" type="application/json">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script src="menudata.js" type="text/javascript"></script>
+<script src="menu.js" type="text/javascript"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+<ul class="sm sm-dox" id="main-menu">
+<li id="searchBoxPos2">
+<div class="MSearchBoxInactive" id="MSearchBox">
+<span class="left">
+<span class="search-icon" id="MSearchSelect"><span class="search-icon-dropdown"></span></span>
+<input accesskey="S" id="MSearchField" placeholder="검색" type="text" value=""/>
+</span><span class="right">
+<a href="javascript:searchBox.CloseResultsWindow()" id="MSearchClose"><div class="close-icon" id="MSearchCloseImg"></div></a>
+</span>
+</div>
+</li>
+</ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div class="ui-resizable side-nav-resizable" id="side-nav">
+<div id="nav-tree">
+<div id="nav-tree-contents">
+<div class="sync" id="nav-sync"></div>
+</div>
+</div>
+<div class="ui-resizable-handle" id="splitbar">
+</div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('structdds___publication_builtin_topic_data.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">로딩중...</div>
+<div class="SRStatus" id="Searching">검색중...</div>
+<div class="SRStatus" id="NoMatches">일치하는것 없음</div>
+</div>
+</div>
+</div>
+</div>
+<div class="header">
+<div class="headertitle"><div class="title">dds_PublicationBuiltinTopicData 구조체</div></div>
+</div><!--header-->
+<div class="contents">
+<p><code>#include &lt;<a class="el" href="dcps_8h_source.html">dcps.h</a>&gt;</code></p>
+<div class="dds-table-scroll"><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader" id="header-pub-attribs"><a id="pub-attribs" name="pub-attribs"></a>
+데이터 필드</h2></td></tr>
+<tr class="memitem:af8e1c3b0c1c4548a950b33579e0e7322" id="r_af8e1c3b0c1c4548a950b33579e0e7322"><td class="memItemLeft"><a class="el" href="structdds___builtin_topic_key__t.html">dds_BuiltinTopicKey_t</a> </td><td class="memItemRight"><a class="el" href="#af8e1c3b0c1c4548a950b33579e0e7322">key</a></td></tr>
+<tr class="memitem:a41000a9ea8ae082c6bca4f26feb43102" id="r_a41000a9ea8ae082c6bca4f26feb43102"><td class="memItemLeft"><a class="el" href="structdds___builtin_topic_key__t.html">dds_BuiltinTopicKey_t</a> </td><td class="memItemRight"><a class="el" href="#a41000a9ea8ae082c6bca4f26feb43102">participant_key</a></td></tr>
+<tr class="memitem:a88a4fe41818b15cd04095a21fd140127" id="r_a88a4fe41818b15cd04095a21fd140127"><td class="memItemLeft">char </td><td class="memItemRight"><a class="el" href="#a88a4fe41818b15cd04095a21fd140127">topic_name</a> [256]</td></tr>
+<tr class="memitem:a44e7bc0be4fe19e1d878472fb6af0e0f" id="r_a44e7bc0be4fe19e1d878472fb6af0e0f"><td class="memItemLeft">char </td><td class="memItemRight"><a class="el" href="#a44e7bc0be4fe19e1d878472fb6af0e0f">type_name</a> [256]</td></tr>
+<tr class="memitem:a7c6ecedf6bb9f42d6a101d96e7f15f22" id="r_a7c6ecedf6bb9f42d6a101d96e7f15f22"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8c7069fec4d21349f0b30529f9b519ae">dds_TypeInformation</a> * </td><td class="memItemRight"><a class="el" href="#a7c6ecedf6bb9f42d6a101d96e7f15f22">type_information</a></td></tr>
+<tr class="memitem:a3cd8622d287e2b5c214f8c96ffe1f3cd" id="r_a3cd8622d287e2b5c214f8c96ffe1f3cd"><td class="memItemLeft"><a class="el" href="structdds___durability_qos_policy.html">dds_DurabilityQosPolicy</a> </td><td class="memItemRight"><a class="el" href="#a3cd8622d287e2b5c214f8c96ffe1f3cd">durability</a></td></tr>
+<tr class="memitem:a82427aa97bb506ca9263c960ad8e7cf3" id="r_a82427aa97bb506ca9263c960ad8e7cf3"><td class="memItemLeft"><a class="el" href="structdds___durability_service_qos_policy.html">dds_DurabilityServiceQosPolicy</a> </td><td class="memItemRight"><a class="el" href="#a82427aa97bb506ca9263c960ad8e7cf3">durability_service</a></td></tr>
+<tr class="memitem:a47d145310ea78c547bddb59bb48c5474" id="r_a47d145310ea78c547bddb59bb48c5474"><td class="memItemLeft"><a class="el" href="structdds___deadline_qos_policy.html">dds_DeadlineQosPolicy</a> </td><td class="memItemRight"><a class="el" href="#a47d145310ea78c547bddb59bb48c5474">deadline</a></td></tr>
+<tr class="memitem:aabfdcdcfdd2f85029a48f04beea472ee" id="r_aabfdcdcfdd2f85029a48f04beea472ee"><td class="memItemLeft"><a class="el" href="structdds___latency_budget_qos_policy.html">dds_LatencyBudgetQosPolicy</a> </td><td class="memItemRight"><a class="el" href="#aabfdcdcfdd2f85029a48f04beea472ee">latency_budget</a></td></tr>
+<tr class="memitem:a7469b7401973e86b1029db525099c0ad" id="r_a7469b7401973e86b1029db525099c0ad"><td class="memItemLeft"><a class="el" href="structdds___liveliness_qos_policy.html">dds_LivelinessQosPolicy</a> </td><td class="memItemRight"><a class="el" href="#a7469b7401973e86b1029db525099c0ad">liveliness</a></td></tr>
+<tr class="memitem:ac18146aa4e867a0271045122618df382" id="r_ac18146aa4e867a0271045122618df382"><td class="memItemLeft"><a class="el" href="structdds___reliability_qos_policy.html">dds_ReliabilityQosPolicy</a> </td><td class="memItemRight"><a class="el" href="#ac18146aa4e867a0271045122618df382">reliability</a></td></tr>
+<tr class="memitem:a9ad19552a7b3f43be74cd2c532c939d3" id="r_a9ad19552a7b3f43be74cd2c532c939d3"><td class="memItemLeft"><a class="el" href="structdds___lifespan_qos_policy.html">dds_LifespanQosPolicy</a> </td><td class="memItemRight"><a class="el" href="#a9ad19552a7b3f43be74cd2c532c939d3">lifespan</a></td></tr>
+<tr class="memitem:ad13e6eae2998c5a5343c8016dcabef2f" id="r_ad13e6eae2998c5a5343c8016dcabef2f"><td class="memItemLeft"><a class="el" href="structdds___user_data_qos_policy.html">dds_UserDataQosPolicy</a> </td><td class="memItemRight"><a class="el" href="#ad13e6eae2998c5a5343c8016dcabef2f">user_data</a></td></tr>
+<tr class="memitem:aca15dc4e7f353a27e2109aa1d4b5acf1" id="r_aca15dc4e7f353a27e2109aa1d4b5acf1"><td class="memItemLeft"><a class="el" href="structdds___ownership_qos_policy.html">dds_OwnershipQosPolicy</a> </td><td class="memItemRight"><a class="el" href="#aca15dc4e7f353a27e2109aa1d4b5acf1">ownership</a></td></tr>
+<tr class="memitem:a3aac73f8a7ffbabec94925194a98a033" id="r_a3aac73f8a7ffbabec94925194a98a033"><td class="memItemLeft"><a class="el" href="structdds___ownership_strength_qos_policy.html">dds_OwnershipStrengthQosPolicy</a> </td><td class="memItemRight"><a class="el" href="#a3aac73f8a7ffbabec94925194a98a033">ownership_strength</a></td></tr>
+<tr class="memitem:ae8ab29ee8c3c38ed486452f903146d36" id="r_ae8ab29ee8c3c38ed486452f903146d36"><td class="memItemLeft"><a class="el" href="structdds___destination_order_qos_policy.html">dds_DestinationOrderQosPolicy</a> </td><td class="memItemRight"><a class="el" href="#ae8ab29ee8c3c38ed486452f903146d36">destination_order</a></td></tr>
+<tr class="memitem:a60e12539c30f0d0814394edf53168bd0" id="r_a60e12539c30f0d0814394edf53168bd0"><td class="memItemLeft"><a class="el" href="structdds___presentation_qos_policy.html">dds_PresentationQosPolicy</a> </td><td class="memItemRight"><a class="el" href="#a60e12539c30f0d0814394edf53168bd0">presentation</a></td></tr>
+<tr class="memitem:a1c415272448d739a331a397f49c15f5c" id="r_a1c415272448d739a331a397f49c15f5c"><td class="memItemLeft"><a class="el" href="structdds___partition_qos_policy.html">dds_PartitionQosPolicy</a> </td><td class="memItemRight"><a class="el" href="#a1c415272448d739a331a397f49c15f5c">partition</a></td></tr>
+<tr class="memitem:a1da568303e0e0d3be63fb68865a30474" id="r_a1da568303e0e0d3be63fb68865a30474"><td class="memItemLeft"><a class="el" href="structdds___topic_data_qos_policy.html">dds_TopicDataQosPolicy</a> </td><td class="memItemRight"><a class="el" href="#a1da568303e0e0d3be63fb68865a30474">topic_data</a></td></tr>
+<tr class="memitem:a6f6fcccc745fb4c5887b4d2d4b30e771" id="r_a6f6fcccc745fb4c5887b4d2d4b30e771"><td class="memItemLeft"><a class="el" href="structdds___group_data_qos_policy.html">dds_GroupDataQosPolicy</a> </td><td class="memItemRight"><a class="el" href="#a6f6fcccc745fb4c5887b4d2d4b30e771">group_data</a></td></tr>
+<tr class="memitem:ab9a650983cf56ed7050df04fd5d43000" id="r_ab9a650983cf56ed7050df04fd5d43000"><td class="memItemLeft"><a class="el" href="structdds___data_representation_qos_policy.html">dds_DataRepresentationQosPolicy</a> </td><td class="memItemRight"><a class="el" href="#ab9a650983cf56ed7050df04fd5d43000">data_representation</a></td></tr>
+<tr class="memitem:a2cb798c01d085ac1da45e4e45715e2d9" id="r_a2cb798c01d085ac1da45e4e45715e2d9"><td class="memItemLeft"><a class="el" href="structdds___data_tag_qos_policy.html">dds_DataTagQosPolicy</a> </td><td class="memItemRight"><a class="el" href="#a2cb798c01d085ac1da45e4e45715e2d9">data_tags</a></td></tr>
+</table></div>
+<a id="doc-variable-members" name="doc-variable-members"></a><h2 class="groupheader" id="header-doc-variable-members">필드</h2>
+<a id="ab9a650983cf56ed7050df04fd5d43000" name="ab9a650983cf56ed7050df04fd5d43000"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab9a650983cf56ed7050df04fd5d43000">◆ </a></span>data_representation</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="structdds___data_representation_qos_policy.html">dds_DataRepresentationQosPolicy</a> dds_PublicationBuiltinTopicData::data_representation</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="a2cb798c01d085ac1da45e4e45715e2d9" name="a2cb798c01d085ac1da45e4e45715e2d9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2cb798c01d085ac1da45e4e45715e2d9">◆ </a></span>data_tags</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="structdds___data_tag_qos_policy.html">dds_DataTagQosPolicy</a> dds_PublicationBuiltinTopicData::data_tags</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="a47d145310ea78c547bddb59bb48c5474" name="a47d145310ea78c547bddb59bb48c5474"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a47d145310ea78c547bddb59bb48c5474">◆ </a></span>deadline</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="structdds___deadline_qos_policy.html">dds_DeadlineQosPolicy</a> dds_PublicationBuiltinTopicData::deadline</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="ae8ab29ee8c3c38ed486452f903146d36" name="ae8ab29ee8c3c38ed486452f903146d36"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae8ab29ee8c3c38ed486452f903146d36">◆ </a></span>destination_order</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="structdds___destination_order_qos_policy.html">dds_DestinationOrderQosPolicy</a> dds_PublicationBuiltinTopicData::destination_order</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="a3cd8622d287e2b5c214f8c96ffe1f3cd" name="a3cd8622d287e2b5c214f8c96ffe1f3cd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3cd8622d287e2b5c214f8c96ffe1f3cd">◆ </a></span>durability</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="structdds___durability_qos_policy.html">dds_DurabilityQosPolicy</a> dds_PublicationBuiltinTopicData::durability</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="a82427aa97bb506ca9263c960ad8e7cf3" name="a82427aa97bb506ca9263c960ad8e7cf3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a82427aa97bb506ca9263c960ad8e7cf3">◆ </a></span>durability_service</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="structdds___durability_service_qos_policy.html">dds_DurabilityServiceQosPolicy</a> dds_PublicationBuiltinTopicData::durability_service</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="a6f6fcccc745fb4c5887b4d2d4b30e771" name="a6f6fcccc745fb4c5887b4d2d4b30e771"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6f6fcccc745fb4c5887b4d2d4b30e771">◆ </a></span>group_data</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="structdds___group_data_qos_policy.html">dds_GroupDataQosPolicy</a> dds_PublicationBuiltinTopicData::group_data</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="af8e1c3b0c1c4548a950b33579e0e7322" name="af8e1c3b0c1c4548a950b33579e0e7322"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af8e1c3b0c1c4548a950b33579e0e7322">◆ </a></span>key</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="structdds___builtin_topic_key__t.html">dds_BuiltinTopicKey_t</a> dds_PublicationBuiltinTopicData::key</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="aabfdcdcfdd2f85029a48f04beea472ee" name="aabfdcdcfdd2f85029a48f04beea472ee"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aabfdcdcfdd2f85029a48f04beea472ee">◆ </a></span>latency_budget</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="structdds___latency_budget_qos_policy.html">dds_LatencyBudgetQosPolicy</a> dds_PublicationBuiltinTopicData::latency_budget</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="a9ad19552a7b3f43be74cd2c532c939d3" name="a9ad19552a7b3f43be74cd2c532c939d3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9ad19552a7b3f43be74cd2c532c939d3">◆ </a></span>lifespan</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="structdds___lifespan_qos_policy.html">dds_LifespanQosPolicy</a> dds_PublicationBuiltinTopicData::lifespan</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="a7469b7401973e86b1029db525099c0ad" name="a7469b7401973e86b1029db525099c0ad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7469b7401973e86b1029db525099c0ad">◆ </a></span>liveliness</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="structdds___liveliness_qos_policy.html">dds_LivelinessQosPolicy</a> dds_PublicationBuiltinTopicData::liveliness</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="aca15dc4e7f353a27e2109aa1d4b5acf1" name="aca15dc4e7f353a27e2109aa1d4b5acf1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aca15dc4e7f353a27e2109aa1d4b5acf1">◆ </a></span>ownership</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="structdds___ownership_qos_policy.html">dds_OwnershipQosPolicy</a> dds_PublicationBuiltinTopicData::ownership</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="a3aac73f8a7ffbabec94925194a98a033" name="a3aac73f8a7ffbabec94925194a98a033"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3aac73f8a7ffbabec94925194a98a033">◆ </a></span>ownership_strength</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="structdds___ownership_strength_qos_policy.html">dds_OwnershipStrengthQosPolicy</a> dds_PublicationBuiltinTopicData::ownership_strength</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="a41000a9ea8ae082c6bca4f26feb43102" name="a41000a9ea8ae082c6bca4f26feb43102"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a41000a9ea8ae082c6bca4f26feb43102">◆ </a></span>participant_key</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="structdds___builtin_topic_key__t.html">dds_BuiltinTopicKey_t</a> dds_PublicationBuiltinTopicData::participant_key</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="a1c415272448d739a331a397f49c15f5c" name="a1c415272448d739a331a397f49c15f5c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1c415272448d739a331a397f49c15f5c">◆ </a></span>partition</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="structdds___partition_qos_policy.html">dds_PartitionQosPolicy</a> dds_PublicationBuiltinTopicData::partition</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="a60e12539c30f0d0814394edf53168bd0" name="a60e12539c30f0d0814394edf53168bd0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a60e12539c30f0d0814394edf53168bd0">◆ </a></span>presentation</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="structdds___presentation_qos_policy.html">dds_PresentationQosPolicy</a> dds_PublicationBuiltinTopicData::presentation</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="ac18146aa4e867a0271045122618df382" name="ac18146aa4e867a0271045122618df382"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac18146aa4e867a0271045122618df382">◆ </a></span>reliability</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="structdds___reliability_qos_policy.html">dds_ReliabilityQosPolicy</a> dds_PublicationBuiltinTopicData::reliability</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="a1da568303e0e0d3be63fb68865a30474" name="a1da568303e0e0d3be63fb68865a30474"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1da568303e0e0d3be63fb68865a30474">◆ </a></span>topic_data</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="structdds___topic_data_qos_policy.html">dds_TopicDataQosPolicy</a> dds_PublicationBuiltinTopicData::topic_data</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="a88a4fe41818b15cd04095a21fd140127" name="a88a4fe41818b15cd04095a21fd140127"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a88a4fe41818b15cd04095a21fd140127">◆ </a></span>topic_name</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname">char dds_PublicationBuiltinTopicData::topic_name[256]</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="a7c6ecedf6bb9f42d6a101d96e7f15f22" name="a7c6ecedf6bb9f42d6a101d96e7f15f22"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7c6ecedf6bb9f42d6a101d96e7f15f22">◆ </a></span>type_information</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8c7069fec4d21349f0b30529f9b519ae">dds_TypeInformation</a>* dds_PublicationBuiltinTopicData::type_information</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="a44e7bc0be4fe19e1d878472fb6af0e0f" name="a44e7bc0be4fe19e1d878472fb6af0e0f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a44e7bc0be4fe19e1d878472fb6af0e0f">◆ </a></span>type_name</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname">char dds_PublicationBuiltinTopicData::type_name[256]</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="ad13e6eae2998c5a5343c8016dcabef2f" name="ad13e6eae2998c5a5343c8016dcabef2f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad13e6eae2998c5a5343c8016dcabef2f">◆ </a></span>user_data</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="structdds___user_data_qos_policy.html">dds_UserDataQosPolicy</a> dds_PublicationBuiltinTopicData::user_data</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<hr/>이 구조체에 대한 문서화 페이지는 다음의 파일로부터 생성되었습니다.:<ul>
+<li><a class="el" href="dcps_8h_source.html">dcps.h</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div class="page-nav-panel" id="page-nav">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div class="navpath" id="nav-path"><!-- id is needed for treeview function! -->
+<ul>
+<li class="navelem"><a href="structdds___publication_builtin_topic_data.html">dds_PublicationBuiltinTopicData</a></li>
+<li class="footer">다음에 의해 생성됨 :  <a href="https://www.doxygen.org/index.html"><img alt="doxygen" class="footer" height="31" src="doxygen.svg" width="104"/></a> 1.18.0 </li>
+</ul>
+</div>
+</body>
+</html>

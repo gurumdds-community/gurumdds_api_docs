@@ -1,0 +1,197 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html lang="ko" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta content="text/xhtml;charset=utf-8" http-equiv="Content-Type"/>
+<meta content="IE=11" http-equiv="X-UA-Compatible"/>
+<meta content="Doxygen 1.18.0" name="generator"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>GurumDDS C API Reference: xml.h 소스 파일</title>
+<link href="gurum-networks-logo.png" rel="icon" type="image/x-icon"/>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script src="codefolding.js" type="text/javascript"></script>
+<script src="clipboard.js" type="text/javascript"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script src="navtreedata.js" type="text/javascript"></script>
+<script src="navtree.js" type="text/javascript"></script>
+<script src="cookie.js" type="text/javascript"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script src="search/searchdata.js" type="text/javascript"></script>
+<script src="search/search.js" type="text/javascript"></script>
+<script src="theme.js" type="text/javascript"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css"/>
+<link href="reference.css" rel="stylesheet" type="text/css"/>
+<link href="../en/xml_8h_source.html" hreflang="en" rel="alternate"/><link href="../ko/xml_8h_source.html" hreflang="ko" rel="alternate"/><script defer="defer" src="ReferenceUi.js"></script><script defer="defer" src="language.js"></script></head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellpadding="0" cellspacing="0">
+<tbody>
+<tr id="projectrow">
+
+<td id="projectalign">
+<div id="projectname">GurumDDS C API Reference<span id="projectnumber"> 3.2.36</span>
+</div>
+</td>
+<td class="doc-language-cell"><div class="doc-header-controls"><button aria-label="다크 모드" aria-pressed="false" class="doc-theme" type="button"></button><label class="doc-language"><select aria-label="문서 언어" data-current="1"><option lang="en" value="../en/xml_8h_source.html">English</option><option lang="ko" selected="selected" value="../ko/xml_8h_source.html">한국어</option></select></label></div></td></tr>
+</tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 다음에 의해 생성됨 :  Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script id="doxygen-config" type="application/json">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script src="menudata.js" type="text/javascript"></script>
+<script src="menu.js" type="text/javascript"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+<ul class="sm sm-dox" id="main-menu">
+<li id="searchBoxPos2">
+<div class="MSearchBoxInactive" id="MSearchBox">
+<span class="left">
+<span class="search-icon" id="MSearchSelect"><span class="search-icon-dropdown"></span></span>
+<input accesskey="S" id="MSearchField" placeholder="검색" type="text" value=""/>
+</span><span class="right">
+<a href="javascript:searchBox.CloseResultsWindow()" id="MSearchClose"><div class="close-icon" id="MSearchCloseImg"></div></a>
+</span>
+</div>
+</li>
+</ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div class="ui-resizable side-nav-resizable" id="side-nav">
+<div id="nav-tree">
+<div id="nav-tree-contents">
+<div class="sync" id="nav-sync"></div>
+</div>
+</div>
+<div class="ui-resizable-handle" id="splitbar">
+</div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('xml_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">로딩중...</div>
+<div class="SRStatus" id="Searching">검색중...</div>
+<div class="SRStatus" id="NoMatches">일치하는것 없음</div>
+</div>
+</div>
+</div>
+</div>
+<div class="header">
+<div class="headertitle"><div class="title">xml.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="xml_8h.html">이 파일의 문서화 페이지로 가기</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#ifndef __GURUMDDS_XML_H__</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#define __GURUMDDS_XML_H__</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span> </div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;gurumdds/dcps.h&gt;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#ifdef __cplusplus</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="keyword">extern</span> <span class="stringliteral">"C"</span> {</div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span></div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno"><a class="line" href="group__c__xml.html#ga2496fdb7abaafa5435585fa2e077bdff">   26</a></span><a class="code hl_define" href="dcps_8h.html#a8ff8d6a1dc8cb2bac0cf04a50f430283">GURUMDDS_C_DLLAPI</a> <a class="code hl_typedef" href="dcps_8h.html#ae4f7a81b1442db057413d98c4d45a8e5">dds_InstanceHandleSeq</a>* <a class="code hl_function" href="group__c__xml.html#ga2496fdb7abaafa5435585fa2e077bdff">dds_xml_Application_create</a>(<a class="code hl_typedef" href="dcps_8h.html#a1e1bca3a54fdec79250ca161021d8b65">dds_DomainParticipantFactory</a>* dpf, <span class="keyword">const</span> <span class="keywordtype">char</span>* xml_path, <span class="keyword">const</span> <span class="keywordtype">char</span>* name_expr);</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span></div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno"><a class="line" href="group__c__xml.html#ga2ebbaf389abfc9f51b3aaf1a97f9111d">   40</a></span><a class="code hl_define" href="dcps_8h.html#a8ff8d6a1dc8cb2bac0cf04a50f430283">GURUMDDS_C_DLLAPI</a> <a class="code hl_typedef" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> <a class="code hl_function" href="group__c__xml.html#ga2ebbaf389abfc9f51b3aaf1a97f9111d">dds_xml_QosProfile_get_participant_qos</a>(<a class="code hl_typedef" href="dcps_8h.html#a1e1bca3a54fdec79250ca161021d8b65">dds_DomainParticipantFactory</a>* dpf, <span class="keyword">const</span> <span class="keywordtype">char</span>* xml_path, <span class="keyword">const</span> <span class="keywordtype">char</span>* name_expr, <a class="code hl_struct" href="structdds___domain_participant_qos.html">dds_DomainParticipantQos</a>* qos);</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span></div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno"><a class="line" href="group__c__xml.html#gaca3bd73b83a589a499a33f911a7a97e0">   45</a></span><a class="code hl_define" href="dcps_8h.html#a8ff8d6a1dc8cb2bac0cf04a50f430283">GURUMDDS_C_DLLAPI</a> <a class="code hl_typedef" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> <a class="code hl_function" href="group__c__xml.html#gaca3bd73b83a589a499a33f911a7a97e0">dds_xml_QosProfile_get_topic_qos</a>(<a class="code hl_typedef" href="dcps_8h.html#a1e1bca3a54fdec79250ca161021d8b65">dds_DomainParticipantFactory</a>* dpf, <span class="keyword">const</span> <span class="keywordtype">char</span>* xml_path, <span class="keyword">const</span> <span class="keywordtype">char</span>* name_expr, <a class="code hl_struct" href="structdds___topic_qos.html">dds_TopicQos</a>* qos);</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span></div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="group__c__xml.html#gaa8c452a48ad33991ca67b4beaf6e50a6">   50</a></span><a class="code hl_define" href="dcps_8h.html#a8ff8d6a1dc8cb2bac0cf04a50f430283">GURUMDDS_C_DLLAPI</a> <a class="code hl_typedef" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> <a class="code hl_function" href="group__c__xml.html#gaa8c452a48ad33991ca67b4beaf6e50a6">dds_xml_QosProfile_get_publisher_qos</a>(<a class="code hl_typedef" href="dcps_8h.html#a1e1bca3a54fdec79250ca161021d8b65">dds_DomainParticipantFactory</a>* dpf, <span class="keyword">const</span> <span class="keywordtype">char</span>* xml_path, <span class="keyword">const</span> <span class="keywordtype">char</span>* name_expr, <a class="code hl_struct" href="structdds___publisher_qos.html">dds_PublisherQos</a>* qos);</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span></div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno"><a class="line" href="group__c__xml.html#ga6fd210331c38c7d417da6f04169c9d7f">   55</a></span><a class="code hl_define" href="dcps_8h.html#a8ff8d6a1dc8cb2bac0cf04a50f430283">GURUMDDS_C_DLLAPI</a> <a class="code hl_typedef" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> <a class="code hl_function" href="group__c__xml.html#ga6fd210331c38c7d417da6f04169c9d7f">dds_xml_QosProfile_get_subscriber_qos</a>(<a class="code hl_typedef" href="dcps_8h.html#a1e1bca3a54fdec79250ca161021d8b65">dds_DomainParticipantFactory</a>* dpf, <span class="keyword">const</span> <span class="keywordtype">char</span>* xml_path, <span class="keyword">const</span> <span class="keywordtype">char</span>* name_expr, <a class="code hl_struct" href="structdds___subscriber_qos.html">dds_SubscriberQos</a>* qos);</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span></div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno"><a class="line" href="group__c__xml.html#ga00de858dc7518af96bf0cc95130ba736">   68</a></span><a class="code hl_define" href="dcps_8h.html#a8ff8d6a1dc8cb2bac0cf04a50f430283">GURUMDDS_C_DLLAPI</a> <a class="code hl_typedef" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> <a class="code hl_function" href="group__c__xml.html#ga00de858dc7518af96bf0cc95130ba736">dds_xml_QosProfile_get_datawriter_qos</a>(<a class="code hl_typedef" href="dcps_8h.html#a1e1bca3a54fdec79250ca161021d8b65">dds_DomainParticipantFactory</a>* dpf, <span class="keyword">const</span> <span class="keywordtype">char</span>* xml_path, <span class="keyword">const</span> <span class="keywordtype">char</span>* name_expr, <a class="code hl_struct" href="structdds___data_writer_qos.html">dds_DataWriterQos</a>* qos);</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span></div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno"><a class="line" href="group__c__xml.html#ga1b401466fc752bb963ce9571224a98d4">   81</a></span><a class="code hl_define" href="dcps_8h.html#a8ff8d6a1dc8cb2bac0cf04a50f430283">GURUMDDS_C_DLLAPI</a> <a class="code hl_typedef" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> <a class="code hl_function" href="group__c__xml.html#ga1b401466fc752bb963ce9571224a98d4">dds_xml_QosProfile_get_datareader_qos</a>(<a class="code hl_typedef" href="dcps_8h.html#a1e1bca3a54fdec79250ca161021d8b65">dds_DomainParticipantFactory</a>* dpf, <span class="keyword">const</span> <span class="keywordtype">char</span>* xml_path, <span class="keyword">const</span> <span class="keywordtype">char</span>* name_expr, <a class="code hl_struct" href="structdds___data_reader_qos.html">dds_DataReaderQos</a>* qos);</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span></div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno"><a class="line" href="group__c__xml.html#ga326f7c05ed61c2255b2f4adfae22d408">   93</a></span><a class="code hl_define" href="dcps_8h.html#a8ff8d6a1dc8cb2bac0cf04a50f430283">GURUMDDS_C_DLLAPI</a> <a class="code hl_typedef" href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2">dds_Topic</a>* <a class="code hl_function" href="group__c__xml.html#ga326f7c05ed61c2255b2f4adfae22d408">dds_xml_create_topic</a>(<a class="code hl_typedef" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a>* participant, <span class="keyword">const</span> <span class="keywordtype">char</span>* topic_xml_expr, <span class="keyword">const</span> <span class="keywordtype">char</span>* qos_lib_xml_expr);</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno"><a class="line" href="group__c__xml.html#gadcbcbdfbfc4970ac4bfad0784f298788">  104</a></span><a class="code hl_define" href="dcps_8h.html#a8ff8d6a1dc8cb2bac0cf04a50f430283">GURUMDDS_C_DLLAPI</a> <a class="code hl_typedef" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> <a class="code hl_function" href="group__c__xml.html#gadcbcbdfbfc4970ac4bfad0784f298788">dds_xml_register_type</a>(<a class="code hl_typedef" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a>* participant, <span class="keyword">const</span> <span class="keywordtype">char</span>* register_type_xml_expr, <span class="keyword">const</span> <span class="keywordtype">char</span>* types_xml_expr);</div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno"><a class="line" href="group__c__xml.html#ga52b9b5fe8beab28510aa6f24d1efc72c">  115</a></span><a class="code hl_define" href="dcps_8h.html#a8ff8d6a1dc8cb2bac0cf04a50f430283">GURUMDDS_C_DLLAPI</a> <a class="code hl_typedef" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a>* <a class="code hl_function" href="group__c__xml.html#ga52b9b5fe8beab28510aa6f24d1efc72c">dds_xml_create_datawriter</a>(<a class="code hl_typedef" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a>* publisher, <span class="keyword">const</span> <span class="keywordtype">char</span>* dw_xml_expr, <span class="keyword">const</span> <span class="keywordtype">char</span>* qos_lib_xml_expr);</div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno"><a class="line" href="group__c__xml.html#gadd04f01eedd2b5d37453fc45d157f5ed">  125</a></span><a class="code hl_define" href="dcps_8h.html#a8ff8d6a1dc8cb2bac0cf04a50f430283">GURUMDDS_C_DLLAPI</a> <a class="code hl_typedef" href="dcps_8h.html#a2461629f0e081c38b7a2931bf76b6750">dds_DataReader</a>* <a class="code hl_function" href="group__c__xml.html#gadd04f01eedd2b5d37453fc45d157f5ed">dds_xml_create_datareader</a>(<a class="code hl_typedef" href="dcps_8h.html#a9d9aee711d083c809fd118fd18837639">dds_Subscriber</a>* subscriber, <span class="keyword">const</span> <span class="keywordtype">char</span>* dr_xml_expr, <span class="keyword">const</span> <span class="keywordtype">char</span>* qos_lib_xml_expr);</div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno"><a class="line" href="group__c__xml.html#ga5b0c87b86c52a3841bf581a13da9b245">  136</a></span><a class="code hl_define" href="dcps_8h.html#a8ff8d6a1dc8cb2bac0cf04a50f430283">GURUMDDS_C_DLLAPI</a> <a class="code hl_typedef" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a>* <a class="code hl_function" href="group__c__xml.html#ga5b0c87b86c52a3841bf581a13da9b245">dds_xml_create_publisher</a>(<a class="code hl_typedef" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a>* participant, <span class="keyword">const</span> <span class="keywordtype">char</span>* pub_xml_expr, <span class="keyword">const</span> <span class="keywordtype">char</span>* qos_lib_xml_expr);</div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno"><a class="line" href="group__c__xml.html#gaed15444154477f650fb13c8dbeff1cd4">  147</a></span><a class="code hl_define" href="dcps_8h.html#a8ff8d6a1dc8cb2bac0cf04a50f430283">GURUMDDS_C_DLLAPI</a> <a class="code hl_typedef" href="dcps_8h.html#a9d9aee711d083c809fd118fd18837639">dds_Subscriber</a>* <a class="code hl_function" href="group__c__xml.html#gaed15444154477f650fb13c8dbeff1cd4">dds_xml_create_subscriber</a>(<a class="code hl_typedef" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a>* participant, <span class="keyword">const</span> <span class="keywordtype">char</span>* sub_xml_expr, <span class="keyword">const</span> <span class="keywordtype">char</span>* qos_lib_xml_expr);</div>
+<div class="line"><a id="l00160" name="l00160"></a><span class="lineno"><a class="line" href="group__c__xml.html#gab46b3d9dc69515448aa15c8f4e44b216">  160</a></span><a class="code hl_define" href="dcps_8h.html#a8ff8d6a1dc8cb2bac0cf04a50f430283">GURUMDDS_C_DLLAPI</a> <a class="code hl_typedef" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a>* <a class="code hl_function" href="group__c__xml.html#gab46b3d9dc69515448aa15c8f4e44b216">dds_xml_create_participant</a>(<span class="keyword">const</span> <span class="keywordtype">char</span>* dp_xml_expr, <span class="keyword">const</span> <span class="keywordtype">char</span>* types_xml_expr, <span class="keyword">const</span> <span class="keywordtype">char</span>* domain_lib_xml_expr, <span class="keyword">const</span> <span class="keywordtype">char</span>* dp_lib_xml_expr, <span class="keyword">const</span> <span class="keywordtype">char</span>* qos_lib_xml_expr);</div>
+<div class="line"><a id="l00170" name="l00170"></a><span class="lineno"><a class="line" href="group__c__xml.html#ga197e9d0a4d475b997d1ada180c074dbc">  170</a></span><a class="code hl_define" href="dcps_8h.html#a8ff8d6a1dc8cb2bac0cf04a50f430283">GURUMDDS_C_DLLAPI</a> <a class="code hl_typedef" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> <a class="code hl_function" href="group__c__xml.html#ga197e9d0a4d475b997d1ada180c074dbc">dds_xml_validate</a>(<span class="keyword">const</span> <span class="keywordtype">char</span>* xml_expr);</div>
+<div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span> </div>
+<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span><span class="preprocessor">#ifdef __cplusplus</span></div>
+<div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span>}</div>
+<div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span> </div>
+<div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span><span class="preprocessor">#endif </span><span class="comment">/* __GURUMDDS_XML_H__ */</span><span class="preprocessor"></span></div>
+<div class="ttc" id="adcps_8h_html_a1c51b7613fc6223d8a349b4a9a369ad0"><div class="ttname"><a href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a></div><div class="ttdeci">struct _dds_Publisher dds_Publisher</div><div class="ttdoc">Publisher is the object responsible for the actual dissemination of publications</div><div class="ttdef"><b>정의</b> dcps.h:311</div></div>
+<div class="ttc" id="adcps_8h_html_a1e1bca3a54fdec79250ca161021d8b65"><div class="ttname"><a href="dcps_8h.html#a1e1bca3a54fdec79250ca161021d8b65">dds_DomainParticipantFactory</a></div><div class="ttdeci">struct _dds_DomainParticipantFactory dds_DomainParticipantFactory</div><div class="ttdoc">DomainParticipantFactory allow the creation and destruction of DomainParticipant objects.</div><div class="ttdef"><b>정의</b> dcps.h:1913</div></div>
+<div class="ttc" id="adcps_8h_html_a202022e275e53ac7b1b40824fb55ed71"><div class="ttname"><a href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a></div><div class="ttdeci">struct _dds_DomainParticipant dds_DomainParticipant</div><div class="ttdoc">DomainParticipant represents the participation of the application on a communication plane</div><div class="ttdef"><b>정의</b> dcps.h:1390</div></div>
+<div class="ttc" id="adcps_8h_html_a2461629f0e081c38b7a2931bf76b6750"><div class="ttname"><a href="dcps_8h.html#a2461629f0e081c38b7a2931bf76b6750">dds_DataReader</a></div><div class="ttdeci">struct _dds_DataReader dds_DataReader</div><div class="ttdoc">A DataReader allows the application to make a subscription</div><div class="ttdef"><b>정의</b> dcps.h:320</div></div>
+<div class="ttc" id="adcps_8h_html_a3ef1e3cabf3729502daef1706c3deeb2"><div class="ttname"><a href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2">dds_Topic</a></div><div class="ttdeci">struct _dds_Topic dds_Topic</div><div class="ttdoc">Topic is the most basic description of the data to be published and subscribed</div><div class="ttdef"><b>정의</b> dcps.h:302</div></div>
+<div class="ttc" id="adcps_8h_html_a8676975ab115c06d348823d543db5ae1"><div class="ttname"><a href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a></div><div class="ttdeci">int32_t dds_ReturnCode_t</div><div class="ttdef"><b>정의</b> dcps.h:87</div></div>
+<div class="ttc" id="adcps_8h_html_a8ff8d6a1dc8cb2bac0cf04a50f430283"><div class="ttname"><a href="dcps_8h.html#a8ff8d6a1dc8cb2bac0cf04a50f430283">GURUMDDS_C_DLLAPI</a></div><div class="ttdeci">#define GURUMDDS_C_DLLAPI</div><div class="ttdef"><b>정의</b> dcps.h:17</div></div>
+<div class="ttc" id="adcps_8h_html_a9d9aee711d083c809fd118fd18837639"><div class="ttname"><a href="dcps_8h.html#a9d9aee711d083c809fd118fd18837639">dds_Subscriber</a></div><div class="ttdeci">struct _dds_Subscriber dds_Subscriber</div><div class="ttdoc">A Subscriber is the object responsible for the actual reception of the data resulting from its subscr...</div><div class="ttdef"><b>정의</b> dcps.h:317</div></div>
+<div class="ttc" id="adcps_8h_html_ae4f7a81b1442db057413d98c4d45a8e5"><div class="ttname"><a href="dcps_8h.html#ae4f7a81b1442db057413d98c4d45a8e5">dds_InstanceHandleSeq</a></div><div class="ttdeci">struct dds_InstanceHandleSeq dds_InstanceHandleSeq</div><div class="ttdef"><b>정의</b> dcps.h:68</div></div>
+<div class="ttc" id="adcps_8h_html_aef050d156bdedb8420512d768ee2056a"><div class="ttname"><a href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a></div><div class="ttdeci">struct _dds_DataWriter dds_DataWriter</div><div class="ttdoc">DataWriter allows the application to set the value of the data to be published under a given Topic</div><div class="ttdef"><b>정의</b> dcps.h:314</div></div>
+<div class="ttc" id="agroup__c__xml_html_ga00de858dc7518af96bf0cc95130ba736"><div class="ttname"><a href="group__c__xml.html#ga00de858dc7518af96bf0cc95130ba736">dds_xml_QosProfile_get_datawriter_qos</a></div><div class="ttdeci">dds_ReturnCode_t dds_xml_QosProfile_get_datawriter_qos(dds_DomainParticipantFactory *dpf, const char *xml_path, const char *name_expr, dds_DataWriterQos *qos)</div><div class="ttdoc">이름으로 찾은 XML profile을 DataWriter QoS에 적용합니다.</div></div>
+<div class="ttc" id="agroup__c__xml_html_ga197e9d0a4d475b997d1ada180c074dbc"><div class="ttname"><a href="group__c__xml.html#ga197e9d0a4d475b997d1ada180c074dbc">dds_xml_validate</a></div><div class="ttdeci">dds_ReturnCode_t dds_xml_validate(const char *xml_expr)</div><div class="ttdoc">문자열로 받은 DDS XML 문서를 검증합니다.</div></div>
+<div class="ttc" id="agroup__c__xml_html_ga1b401466fc752bb963ce9571224a98d4"><div class="ttname"><a href="group__c__xml.html#ga1b401466fc752bb963ce9571224a98d4">dds_xml_QosProfile_get_datareader_qos</a></div><div class="ttdeci">dds_ReturnCode_t dds_xml_QosProfile_get_datareader_qos(dds_DomainParticipantFactory *dpf, const char *xml_path, const char *name_expr, dds_DataReaderQos *qos)</div><div class="ttdoc">이름으로 찾은 XML profile을 DataReader QoS에 적용합니다.</div></div>
+<div class="ttc" id="agroup__c__xml_html_ga2496fdb7abaafa5435585fa2e077bdff"><div class="ttname"><a href="group__c__xml.html#ga2496fdb7abaafa5435585fa2e077bdff">dds_xml_Application_create</a></div><div class="ttdeci">dds_InstanceHandleSeq * dds_xml_Application_create(dds_DomainParticipantFactory *dpf, const char *xml_path, const char *name_expr)</div><div class="ttdoc">Create DDS XML Application Context</div></div>
+<div class="ttc" id="agroup__c__xml_html_ga2ebbaf389abfc9f51b3aaf1a97f9111d"><div class="ttname"><a href="group__c__xml.html#ga2ebbaf389abfc9f51b3aaf1a97f9111d">dds_xml_QosProfile_get_participant_qos</a></div><div class="ttdeci">dds_ReturnCode_t dds_xml_QosProfile_get_participant_qos(dds_DomainParticipantFactory *dpf, const char *xml_path, const char *name_expr, dds_DomainParticipantQos *qos)</div><div class="ttdoc">Retrieves the value of DomainParticipant QoS policies from the QoS Profile in DDS XML</div></div>
+<div class="ttc" id="agroup__c__xml_html_ga326f7c05ed61c2255b2f4adfae22d408"><div class="ttname"><a href="group__c__xml.html#ga326f7c05ed61c2255b2f4adfae22d408">dds_xml_create_topic</a></div><div class="ttdeci">dds_Topic * dds_xml_create_topic(dds_DomainParticipant *participant, const char *topic_xml_expr, const char *qos_lib_xml_expr)</div><div class="ttdoc">Creates a Topic from DDS XML text.</div></div>
+<div class="ttc" id="agroup__c__xml_html_ga52b9b5fe8beab28510aa6f24d1efc72c"><div class="ttname"><a href="group__c__xml.html#ga52b9b5fe8beab28510aa6f24d1efc72c">dds_xml_create_datawriter</a></div><div class="ttdeci">dds_DataWriter * dds_xml_create_datawriter(dds_Publisher *publisher, const char *dw_xml_expr, const char *qos_lib_xml_expr)</div><div class="ttdoc">Creates a DataWriter from DDS XML text.</div></div>
+<div class="ttc" id="agroup__c__xml_html_ga5b0c87b86c52a3841bf581a13da9b245"><div class="ttname"><a href="group__c__xml.html#ga5b0c87b86c52a3841bf581a13da9b245">dds_xml_create_publisher</a></div><div class="ttdeci">dds_Publisher * dds_xml_create_publisher(dds_DomainParticipant *participant, const char *pub_xml_expr, const char *qos_lib_xml_expr)</div><div class="ttdoc">Creates a Publisher from DDS XML text.</div></div>
+<div class="ttc" id="agroup__c__xml_html_ga6fd210331c38c7d417da6f04169c9d7f"><div class="ttname"><a href="group__c__xml.html#ga6fd210331c38c7d417da6f04169c9d7f">dds_xml_QosProfile_get_subscriber_qos</a></div><div class="ttdeci">dds_ReturnCode_t dds_xml_QosProfile_get_subscriber_qos(dds_DomainParticipantFactory *dpf, const char *xml_path, const char *name_expr, dds_SubscriberQos *qos)</div></div>
+<div class="ttc" id="agroup__c__xml_html_gaa8c452a48ad33991ca67b4beaf6e50a6"><div class="ttname"><a href="group__c__xml.html#gaa8c452a48ad33991ca67b4beaf6e50a6">dds_xml_QosProfile_get_publisher_qos</a></div><div class="ttdeci">dds_ReturnCode_t dds_xml_QosProfile_get_publisher_qos(dds_DomainParticipantFactory *dpf, const char *xml_path, const char *name_expr, dds_PublisherQos *qos)</div></div>
+<div class="ttc" id="agroup__c__xml_html_gab46b3d9dc69515448aa15c8f4e44b216"><div class="ttname"><a href="group__c__xml.html#gab46b3d9dc69515448aa15c8f4e44b216">dds_xml_create_participant</a></div><div class="ttdeci">dds_DomainParticipant * dds_xml_create_participant(const char *dp_xml_expr, const char *types_xml_expr, const char *domain_lib_xml_expr, const char *dp_lib_xml_expr, const char *qos_lib_xml_expr)</div><div class="ttdoc">Creates a DomainParticipant from DDS XML text.</div></div>
+<div class="ttc" id="agroup__c__xml_html_gaca3bd73b83a589a499a33f911a7a97e0"><div class="ttname"><a href="group__c__xml.html#gaca3bd73b83a589a499a33f911a7a97e0">dds_xml_QosProfile_get_topic_qos</a></div><div class="ttdeci">dds_ReturnCode_t dds_xml_QosProfile_get_topic_qos(dds_DomainParticipantFactory *dpf, const char *xml_path, const char *name_expr, dds_TopicQos *qos)</div></div>
+<div class="ttc" id="agroup__c__xml_html_gadcbcbdfbfc4970ac4bfad0784f298788"><div class="ttname"><a href="group__c__xml.html#gadcbcbdfbfc4970ac4bfad0784f298788">dds_xml_register_type</a></div><div class="ttdeci">dds_ReturnCode_t dds_xml_register_type(dds_DomainParticipant *participant, const char *register_type_xml_expr, const char *types_xml_expr)</div><div class="ttdoc">Registers a type with a DomainParticipant using DDS XML text.</div></div>
+<div class="ttc" id="agroup__c__xml_html_gadd04f01eedd2b5d37453fc45d157f5ed"><div class="ttname"><a href="group__c__xml.html#gadd04f01eedd2b5d37453fc45d157f5ed">dds_xml_create_datareader</a></div><div class="ttdeci">dds_DataReader * dds_xml_create_datareader(dds_Subscriber *subscriber, const char *dr_xml_expr, const char *qos_lib_xml_expr)</div><div class="ttdoc">DDS XML 문자열로 DataReader를 생성합니다.</div></div>
+<div class="ttc" id="agroup__c__xml_html_gaed15444154477f650fb13c8dbeff1cd4"><div class="ttname"><a href="group__c__xml.html#gaed15444154477f650fb13c8dbeff1cd4">dds_xml_create_subscriber</a></div><div class="ttdeci">dds_Subscriber * dds_xml_create_subscriber(dds_DomainParticipant *participant, const char *sub_xml_expr, const char *qos_lib_xml_expr)</div><div class="ttdoc">Creates a Subscriber from DDS XML text.</div></div>
+<div class="ttc" id="astructdds___data_reader_qos_html"><div class="ttname"><a href="structdds___data_reader_qos.html">dds_DataReaderQos</a></div><div class="ttdef"><b>정의</b> dcps.h:1093</div></div>
+<div class="ttc" id="astructdds___data_writer_qos_html"><div class="ttname"><a href="structdds___data_writer_qos.html">dds_DataWriterQos</a></div><div class="ttdef"><b>정의</b> dcps.h:1065</div></div>
+<div class="ttc" id="astructdds___domain_participant_qos_html"><div class="ttname"><a href="structdds___domain_participant_qos.html">dds_DomainParticipantQos</a></div><div class="ttdef"><b>정의</b> dcps.h:1042</div></div>
+<div class="ttc" id="astructdds___publisher_qos_html"><div class="ttname"><a href="structdds___publisher_qos.html">dds_PublisherQos</a></div><div class="ttdef"><b>정의</b> dcps.h:1086</div></div>
+<div class="ttc" id="astructdds___subscriber_qos_html"><div class="ttname"><a href="structdds___subscriber_qos.html">dds_SubscriberQos</a></div><div class="ttdef"><b>정의</b> dcps.h:1112</div></div>
+<div class="ttc" id="astructdds___topic_qos_html"><div class="ttname"><a href="structdds___topic_qos.html">dds_TopicQos</a></div><div class="ttdef"><b>정의</b> dcps.h:1048</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div class="navpath" id="nav-path"><!-- id is needed for treeview function! -->
+<ul>
+<li class="navelem"><a href="dir_d988cb8821cca0cc62db390e74d48ee5.html">gurumdds-api-docs</a></li><li class="navelem"><a href="dir_8d24c4f4213ac9bbc686608edf20ca6d.html">c</a></li><li class="navelem"><a href="dir_e31300a03d10eb2167e4b7bce989a464.html">doxygen</a></li><li class="navelem"><a href="dir_be5d7419b925584ee3ea230ec99f52f8.html">c-reference-57w336rp</a></li><li class="navelem"><a href="dir_959311ce0c45d82aa9dd8773c51ad008.html">include</a></li><li class="navelem"><a href="xml_8h.html">xml.h</a></li>
+<li class="footer">다음에 의해 생성됨 :  <a href="https://www.doxygen.org/index.html"><img alt="doxygen" class="footer" height="31" src="doxygen.svg" width="104"/></a> 1.18.0 </li>
+</ul>
+</div>
+</body>
+</html>

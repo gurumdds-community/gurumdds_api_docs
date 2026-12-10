@@ -32,7 +32,7 @@
    <div id="projectname">GurumDDS C++ API Reference<span id="projectnumber"> 1.3.2</span>
    </div>
   </td>
- <td class="doc-language-cell"><div class="doc-header-controls"><button aria-pressed="false" class="doc-theme" type="button">Dark mode</button><label class="doc-language"><select aria-label="Documentation language" data-current="0"><option lang="en" selected="selected" value="../en/dds_example_legacy_keyed.html">English</option><option lang="en" value="../ko/dds_example_legacy_keyed.html">Korean</option></select></label></div></td></tr>
+ <td class="doc-language-cell"><div class="doc-header-controls"><button aria-pressed="false" class="doc-theme" type="button">Dark mode</button><label class="doc-language"><select aria-label="Documentation language" data-current="0"><option lang="en" selected="selected" value="../en/dds_example_legacy_keyed.html">English</option><option lang="ko" value="../ko/dds_example_legacy_keyed.html">한국어</option></select></label></div></td></tr>
  </tbody>
 </table>
 </div>
@@ -115,8 +115,14 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('dds_example_le
   <div class="headertitle"><div class="title" id="dds_example_legacy_keyed">Keyed Publisher and Subscriber </div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><p>Reads unread samples, looks up their handles, inspects instance state changes, and takes samples for one instance</p>
-<p>See <a class="el" href="group__dds__subscription.html#receiving_guide" title="Receive and select samples">Receive and select samples</a> for the expected instance state sequence.</p>
+<div class="textblock"><p>Reads unread samples, looks up their handles, inspects instance state changes, and takes samples for one instance.</p>
+<h1 class="doxsection"><a class="anchor" id="dds_example_legacy_keyed_run"></a>
+Run the example</h1>
+<p>Follow <a class="el" href="dds_examples_legacy.html" title="Legacy">Legacy</a> for setup. Build both targets and run the Subscriber before the Publisher, in separate terminals.</p>
+<div class="fragment"><div class="line">cmake --build build/examples --target example_cpp_helloworld_keyed_subscriber example_cpp_helloworld_keyed_publisher</div>
+<div class="line">./build/examples/bin/example_cpp_helloworld_keyed_subscriber</div>
+<div class="line">./build/examples/bin/example_cpp_helloworld_keyed_publisher</div>
+</div><!-- fragment --><p>Look for <span class="tt">key: 1</span> with <span class="tt">ALIVE</span>, <span class="tt">NOT_ALIVE_DISPOSED</span>, and <span class="tt">NOT_ALIVE_NO_WRITERS</span> on the Subscriber when it observes the whole sequence. After a <span class="tt">NOT_ALIVE_NO_WRITERS</span> notification, the Subscriber stops polling and takes records for the last handle it looked up. See <a class="el" href="group__dds__subscription.html#receiving_keyed" title="Follow an instance through disposal and unregister">Follow an instance through disposal and unregister</a> for the expected sequence and its assumptions.</p>
 <h1 class="doxsection"><a class="anchor" id="dds_example_legacy_keyed_idl"></a>
 HelloWorld.idl</h1>
 <div class="fragment"><div class="line">module Hello {</div>

@@ -32,7 +32,7 @@
    <div id="projectname">GurumDDS C++ API Reference<span id="projectnumber"> 1.3.2</span>
    </div>
   </td>
- <td class="doc-language-cell"><div class="doc-header-controls"><button aria-pressed="false" class="doc-theme" type="button">Dark mode</button><label class="doc-language"><select aria-label="Documentation language" data-current="0"><option lang="en" selected="selected" value="../en/group__dds__domain.html">English</option><option lang="en" value="../ko/group__dds__domain.html">Korean</option></select></label></div></td></tr>
+ <td class="doc-language-cell"><div class="doc-header-controls"><button aria-pressed="false" class="doc-theme" type="button">Dark mode</button><label class="doc-language"><select aria-label="Documentation language" data-current="0"><option lang="en" selected="selected" value="../en/group__dds__domain.html">English</option><option lang="ko" value="../ko/group__dds__domain.html">한국어</option></select></label></div></td></tr>
  </tbody>
 </table>
 </div>
@@ -128,7 +128,7 @@ Choose a build path</h2>
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">Build path  </th><th class="markdownTableHeadNone">Requirements  </th><th class="markdownTableHeadNone">Starting point  </th></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">C++ binding source  </td><td class="markdownTableBodyNone">GCC with C++11, CMake 3.13 or later, Conan 1.x, and access to <span class="tt">dds/3.2.36@gurumnet/stable</span>.  </td><td class="markdownTableBodyNone"><a class="el" href="#getting_started_build" title="Build the C++ binding and run a reliable round trip on Linux">Build the C++ binding and run a reliable round trip on Linux</a>  </td></tr>
+<td class="markdownTableBodyNone">C++ binding source  </td><td class="markdownTableBodyNone">GCC with C++11, CMake 3.13 or later, Conan 1.x, and access to <span class="tt">dds/3.2.36@gurumnet/stable</span>.  </td><td class="markdownTableBodyNone"><a class="el" href="#getting_started_build" title="Build the C++ binding on Linux">Build the C++ binding on Linux</a>  </td></tr>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">Application with an installed SDK  </td><td class="markdownTableBodyNone">A C++11 compiler, CMake 3.18 or later, GurumIDL, and the native SDK and C++ binding.  </td><td class="markdownTableBodyNone"><a class="el" href="#installed_cpp_project" title="Build against an installed SDK">Build against an installed SDK</a>  </td></tr>
 <tr class="markdownTableRowOdd">
@@ -136,28 +136,27 @@ Choose a build path</h2>
 </table></div>
 <p>This reference describes C++ binding 1.3.2. Match the architecture and compiler ABI of the SDK, binding, and application. Set up any license required by your SDK before running the programs.</p>
 <h2 class="doxsection"><a class="anchor" id="getting_started_build"></a>
-Build the C++ binding and run a reliable round trip on Linux</h2>
+Build the C++ binding on Linux</h2>
 <p>Use a Conan 1 profile that matches your GCC version, architecture, and C++ standard library ABI. Run these commands from the C++ binding repository root. Replace <span class="tt">gcc-release</span> with your profile name.</p>
-<div class="fragment"><div class="line">conan install . -if build/tutorials --build=missing -pr gcc-release -s build_type=Release</div>
-<div class="line">cmake -S . -B build/tutorials -DCMAKE_BUILD_TYPE=Release -DBUILD_EXAMPLE=ON</div>
-<div class="line">cmake --build build/tutorials --target example_cpp_programming_howto</div>
-<div class="line">./build/tutorials/bin/example_cpp_programming_howto</div>
+<div class="fragment"><div class="line">conan install . -if build/examples --build=missing -pr gcc-release -s build_type=Release</div>
+<div class="line">cmake -S . -B build/examples -DCMAKE_BUILD_TYPE=Release -DBUILD_EXAMPLE=ON</div>
+<div class="line">cmake --build build/examples --target gurumdds_psm_cxx</div>
 </div><!-- fragment --><p>With CMake 4, add <span class="tt">-DCMAKE_POLICY_VERSION_MINIMUM=3.5</span> to the configure command for the repository's older CMake files.</p>
 <p>If the loader cannot find a shared library, add the directories containing <span class="tt">libgurumdds.so</span> and <span class="tt">libgurumdds_psm_cxx.so</span> to <span class="tt">LD_LIBRARY_PATH</span>. The Release build also copies the binding and headers into <span class="tt">output/lib</span> and <span class="tt">output/include</span> for use by a separate project.</p>
-<p>The program creates both endpoints in one process, waits for a match, and verifies one read and one take. It prints the following line. See <a class="el" href="group__dds__tutorial__reader.html#dds_tutorial_src_reliable_receive" title="Reliable send and receive">Reliable send and receive</a> for the code.</p>
-<div class="fragment"><div class="line">Received: Hello from the how-to</div>
-</div><!-- fragment --><h2 class="doxsection"><a class="anchor" id="getting_started_run"></a>
+<h2 class="doxsection"><a class="anchor" id="getting_started_run"></a>
 Run the two-process example on Linux</h2>
 <p>Build the legacy Publisher and Subscriber in the same build directory.</p>
-<div class="fragment"><div class="line">cmake --build build/tutorials --target sub_cpp pub_cpp</div>
-</div><!-- fragment --><p>Run the Subscriber in one terminal.</p>
-<div class="fragment"><div class="line">./build/tutorials/bin/sub_cpp</div>
+<div class="fragment"><div class="line">cmake --build build/examples --target sub_cpp pub_cpp</div>
+</div><!-- fragment --><p>From the C++ binding repository root, start the Subscriber in one terminal.</p>
+<div class="fragment"><div class="line">./build/examples/bin/sub_cpp</div>
 </div><!-- fragment --><p>Run the Publisher from the repository root in a second terminal with the same SDK runtime setup.</p>
-<div class="fragment"><div class="line">./build/tutorials/bin/pub_cpp</div>
-</div><!-- fragment --><p>Both processes join domain 0 and use the <span class="tt">HelloWorld</span> Topic. The Subscriber prints <span class="tt">Hello!</span> when it receives the sample. The legacy Publisher waits 500 ms and writes once. See <a class="el" href="group__dds__qos.html#matching_guide" title="Diagnose a writer and reader that do not exchange data">Diagnose a writer and reader that do not exchange data</a> if discovery takes longer. See <a class="el" href="dds_example_legacy_pub.html" title="Hello World Publisher">Hello World Publisher</a> and <a class="el" href="dds_example_legacy_sub.html" title="Hello World Subscriber">Hello World Subscriber</a> for the source.</p>
+<div class="fragment"><div class="line">./build/examples/bin/pub_cpp</div>
+</div><!-- fragment --><p>Both processes join domain 0 and use the <span class="tt">HelloWorld</span> Topic. On success, the Subscriber prints <span class="tt">Received:</span>, <span class="tt">userId : 0</span>, and <span class="tt">message: Hello!</span>, then exits after processing the batch.</p>
+<p>The Legacy Publisher prints <span class="tt">Sending:</span> before writing, sleeps for 500 ms, writes once, and exits. It does not check for a match or retry. If discovery has not matched the endpoints by the time of the write, the Subscriber can keep polling with no output. Leave it running and rerun the Publisher to send a fresh sample, or press Ctrl+C in the Subscriber terminal to stop it.</p>
+<p>These programs do not log match counts. If the retry still fails, use the checks in <a class="el" href="group__dds__qos.html#matching_guide" title="Diagnose a writer and reader that do not exchange data">Diagnose a writer and reader that do not exchange data</a> with both endpoints alive: inspect <span class="tt">publication_matched_status().current_count()</span> on the writer or <span class="tt">subscription_matched_status().current_count()</span> on the reader. If the count is zero, check the domain ID, topic name and type, and QoS compatibility. If the count is positive, send a fresh sample and follow <a class="el" href="group__dds__subscription.html#receiving_empty" title="Diagnose an empty result">Diagnose an empty result</a>. A zero count after the one-shot Publisher exits does not tell you whether it matched before writing. See <a class="el" href="dds_example_legacy_pub.html" title="Hello World Publisher">Hello World Publisher</a> and <a class="el" href="dds_example_legacy_sub.html" title="Hello World Subscriber">Hello World Subscriber</a> for the source.</p>
 <h2 class="doxsection"><a class="anchor" id="installed_cpp_project"></a>
 Build against an installed SDK</h2>
-<p>Start with <a class="el" href="group__dds__tutorial__idl__example.html" title="Generate and use C++ code from IDL">Generate and use C++ code from IDL</a> to generate a C++ type and register a Topic. Its CMake project uses <span class="tt">GURUMDDS_ROOT</span> for the native SDK and <span class="tt">GURUMDDS_CXX_ROOT</span> for the C++ binding. It compiles the generated type-support source and links the two libraries. If your application already has generated type support, use the same include and link settings.</p>
+<p>Start with <a class="el" href="group__dds__tutorial__idl__example.html" title="Generate and use C++ code from IDL">Generate and use C++ code from IDL</a> to generate a C++ type and register a Topic. Its CMake project uses <span class="tt">GURUMDDS_ROOT</span> for the native SDK and <span class="tt">GURUMDDS_CXX_ROOT</span> for the C++ binding. It compiles the generated type-support source and links the two libraries. It creates a Topic and prints the registered type; it does not send or receive samples. If your application already has generated type support, use the same include and link settings.</p>
 <p>To verify communication with an installed SDK, build <a class="el" href="dds_example_new_helloworld.html" title="Hello World">Hello World</a> with a C++17 compiler and run its Subscriber and Publisher. The Subscriber prints <span class="tt">Received HelloWorld</span> and the payload. </p>
 </div><div class="dds-table-scroll"><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader" id="header-nested-classes"><a id="nested-classes" name="nested-classes"></a>

@@ -1,0 +1,339 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html lang="ko" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta content="text/xhtml;charset=utf-8" http-equiv="Content-Type"/>
+<meta content="IE=11" http-equiv="X-UA-Compatible"/>
+<meta content="Doxygen 1.18.0" name="generator"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>GurumDDS C API Reference: _dds_TypeSupport_ops 구조체</title>
+<link href="gurum-networks-logo.png" rel="icon" type="image/x-icon"/>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script src="codefolding.js" type="text/javascript"></script>
+<script src="clipboard.js" type="text/javascript"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script src="navtreedata.js" type="text/javascript"></script>
+<script src="navtree.js" type="text/javascript"></script>
+<script src="cookie.js" type="text/javascript"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script src="search/searchdata.js" type="text/javascript"></script>
+<script src="search/search.js" type="text/javascript"></script>
+<script src="theme.js" type="text/javascript"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css"/>
+<link href="reference.css" rel="stylesheet" type="text/css"/>
+<link href="../en/struct__dds___type_support__ops.html" hreflang="en" rel="alternate"/><link href="../ko/struct__dds___type_support__ops.html" hreflang="ko" rel="alternate"/><script defer="defer" src="ReferenceUi.js"></script><script defer="defer" src="language.js"></script></head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellpadding="0" cellspacing="0">
+<tbody>
+<tr id="projectrow">
+
+<td id="projectalign">
+<div id="projectname">GurumDDS C API Reference<span id="projectnumber"> 3.2.36</span>
+</div>
+</td>
+<td class="doc-language-cell"><div class="doc-header-controls"><button aria-label="다크 모드" aria-pressed="false" class="doc-theme" type="button"></button><label class="doc-language"><select aria-label="문서 언어" data-current="1"><option lang="en" value="../en/struct__dds___type_support__ops.html">English</option><option lang="ko" selected="selected" value="../ko/struct__dds___type_support__ops.html">한국어</option></select></label></div></td></tr>
+</tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 다음에 의해 생성됨 :  Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script id="doxygen-config" type="application/json">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script src="menudata.js" type="text/javascript"></script>
+<script src="menu.js" type="text/javascript"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+<ul class="sm sm-dox" id="main-menu">
+<li id="searchBoxPos2">
+<div class="MSearchBoxInactive" id="MSearchBox">
+<span class="left">
+<span class="search-icon" id="MSearchSelect"><span class="search-icon-dropdown"></span></span>
+<input accesskey="S" id="MSearchField" placeholder="검색" type="text" value=""/>
+</span><span class="right">
+<a href="javascript:searchBox.CloseResultsWindow()" id="MSearchClose"><div class="close-icon" id="MSearchCloseImg"></div></a>
+</span>
+</div>
+</li>
+</ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div class="ui-resizable side-nav-resizable" id="side-nav">
+<div id="nav-tree">
+<div id="nav-tree-contents">
+<div class="sync" id="nav-sync"></div>
+</div>
+</div>
+<div class="ui-resizable-handle" id="splitbar">
+</div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('struct__dds___type_support__ops.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">로딩중...</div>
+<div class="SRStatus" id="Searching">검색중...</div>
+<div class="SRStatus" id="NoMatches">일치하는것 없음</div>
+</div>
+</div>
+</div>
+</div>
+<div class="header">
+<div class="headertitle"><div class="title">_dds_TypeSupport_ops 구조체</div></div>
+</div><!--header-->
+<div class="contents">
+<p><code>#include &lt;<a class="el" href="typesupport_8h_source.html">typesupport.h</a>&gt;</code></p>
+<div class="dds-table-scroll"><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader" id="header-pub-attribs"><a id="pub-attribs" name="pub-attribs"></a>
+데이터 필드</h2></td></tr>
+<tr class="memitem:afa56cfb3dddec726c39e082330cea1f1" id="r_afa56cfb3dddec726c39e082330cea1f1"><td class="memItemLeft">void * </td><td class="memItemRight"><a class="el" href="#afa56cfb3dddec726c39e082330cea1f1">context</a></td></tr>
+<tr class="memitem:a03deb3a16ecf8060128efabe3d073eda" id="r_a03deb3a16ecf8060128efabe3d073eda"><td class="memItemLeft">void *(*) </td><td class="memItemRight"><a class="el" href="#a03deb3a16ecf8060128efabe3d073eda">alloc</a> (void *<a class="el" href="#afa56cfb3dddec726c39e082330cea1f1">context</a>)</td></tr>
+<tr class="memitem:a3e137caf43ea70f9b964b0204fc2e121" id="r_a3e137caf43ea70f9b964b0204fc2e121"><td class="memItemLeft">void(*) </td><td class="memItemRight"><a class="el" href="#a3e137caf43ea70f9b964b0204fc2e121">free</a> (void *<a class="el" href="#afa56cfb3dddec726c39e082330cea1f1">context</a>, void *data)</td></tr>
+<tr class="memitem:a58997d999276f9e0838e5681ba297294" id="r_a58997d999276f9e0838e5681ba297294"><td class="memItemLeft">void(*) </td><td class="memItemRight"><a class="el" href="#a58997d999276f9e0838e5681ba297294">clear</a> (void *<a class="el" href="#afa56cfb3dddec726c39e082330cea1f1">context</a>, void *data)</td></tr>
+<tr class="memitem:a3b5d901efba1e77a189e73ad390816f0" id="r_a3b5d901efba1e77a189e73ad390816f0"><td class="memItemLeft">size_t(*) </td><td class="memItemRight"><a class="el" href="#a3b5d901efba1e77a189e73ad390816f0">get_size</a> (void *<a class="el" href="#afa56cfb3dddec726c39e082330cea1f1">context</a>)</td></tr>
+<tr class="memitem:af0bb97eeebd008658e5eb0af0e8efe15" id="r_af0bb97eeebd008658e5eb0af0e8efe15"><td class="memItemLeft">size_t(*) </td><td class="memItemRight"><a class="el" href="#af0bb97eeebd008658e5eb0af0e8efe15">get_serialized_size</a> (void *<a class="el" href="#afa56cfb3dddec726c39e082330cea1f1">context</a>, void *data)</td></tr>
+<tr class="memitem:a15e559a37a6fee4e3002d01269494ee1" id="r_a15e559a37a6fee4e3002d01269494ee1"><td class="memItemLeft">size_t(*) </td><td class="memItemRight"><a class="el" href="#a15e559a37a6fee4e3002d01269494ee1">get_serialized_size_w_repr_id</a> (void *<a class="el" href="#afa56cfb3dddec726c39e082330cea1f1">context</a>, void *data, int16_t repr_id)</td></tr>
+<tr class="memitem:a91d86dd888c4e8a465ced675baff3355" id="r_a91d86dd888c4e8a465ced675baff3355"><td class="memItemLeft">void *(*) </td><td class="memItemRight"><a class="el" href="#a91d86dd888c4e8a465ced675baff3355">serialize</a> (void *<a class="el" href="#afa56cfb3dddec726c39e082330cea1f1">context</a>, void *data, size_t *serialized_size)</td></tr>
+<tr class="memitem:abce3777a6ac723f5a3d899cf9bafdf84" id="r_abce3777a6ac723f5a3d899cf9bafdf84"><td class="memItemLeft">void *(*) </td><td class="memItemRight"><a class="el" href="#abce3777a6ac723f5a3d899cf9bafdf84">serialize_w_repr_id</a> (void *<a class="el" href="#afa56cfb3dddec726c39e082330cea1f1">context</a>, void *data, size_t *serialized_size, int16_t repr_id)</td></tr>
+<tr class="memitem:ad52e1e390e6c946ea7be909b339ca30d" id="r_ad52e1e390e6c946ea7be909b339ca30d"><td class="memItemLeft">size_t(*) </td><td class="memItemRight"><a class="el" href="#ad52e1e390e6c946ea7be909b339ca30d">serialize_direct</a> (void *<a class="el" href="#afa56cfb3dddec726c39e082330cea1f1">context</a>, void *data, void *buffer, size_t buffer_size)</td></tr>
+<tr class="memitem:a9e6c9335d670c6153735746805a84bc4" id="r_a9e6c9335d670c6153735746805a84bc4"><td class="memItemLeft">size_t(*) </td><td class="memItemRight"><a class="el" href="#a9e6c9335d670c6153735746805a84bc4">serialize_direct_w_repr_id</a> (void *<a class="el" href="#afa56cfb3dddec726c39e082330cea1f1">context</a>, void *data, void *buffer, size_t buffer_size, int16_t repr_id)</td></tr>
+<tr class="memitem:a5d137c640f92c2526f36e6b6eed1d7d5" id="r_a5d137c640f92c2526f36e6b6eed1d7d5"><td class="memItemLeft">void *(*) </td><td class="memItemRight"><a class="el" href="#a5d137c640f92c2526f36e6b6eed1d7d5">deserialize</a> (void *<a class="el" href="#afa56cfb3dddec726c39e082330cea1f1">context</a>, void *input, size_t input_size)</td></tr>
+<tr class="memitem:aaf310fadf0795229d627f284059e3542" id="r_aaf310fadf0795229d627f284059e3542"><td class="memItemLeft">bool(*) </td><td class="memItemRight"><a class="el" href="#aaf310fadf0795229d627f284059e3542">deserialize_direct</a> (void *<a class="el" href="#afa56cfb3dddec726c39e082330cea1f1">context</a>, void *buffer, size_t buffer_size, void *data)</td></tr>
+<tr class="memitem:a79c8c520e3d5accc78ed4cd18fe8ab45" id="r_a79c8c520e3d5accc78ed4cd18fe8ab45"><td class="memItemLeft">void(*) </td><td class="memItemRight"><a class="el" href="#a79c8c520e3d5accc78ed4cd18fe8ab45">extract_key</a> (void *<a class="el" href="#afa56cfb3dddec726c39e082330cea1f1">context</a>, const void *instance_data, uint8_t *key_out, bool force_md5)</td></tr>
+<tr class="memitem:ab4b03be26f888c19ba4be5b4facee30e" id="r_ab4b03be26f888c19ba4be5b4facee30e"><td class="memItemLeft">void(*) </td><td class="memItemRight"><a class="el" href="#ab4b03be26f888c19ba4be5b4facee30e">extract_key_holder</a> (void *<a class="el" href="#afa56cfb3dddec726c39e082330cea1f1">context</a>, const void *instance_data, void *key_holder)</td></tr>
+</table></div>
+<a id="doc-variable-members" name="doc-variable-members"></a><h2 class="groupheader" id="header-doc-variable-members">필드</h2>
+<a id="a03deb3a16ecf8060128efabe3d073eda" name="a03deb3a16ecf8060128efabe3d073eda"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a03deb3a16ecf8060128efabe3d073eda">◆ </a></span>alloc</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname">void *(*) _dds_TypeSupport_ops::alloc(void *<a class="el" href="#afa56cfb3dddec726c39e082330cea1f1">context</a>)</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="a58997d999276f9e0838e5681ba297294" name="a58997d999276f9e0838e5681ba297294"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a58997d999276f9e0838e5681ba297294">◆ </a></span>clear</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname">void(*) _dds_TypeSupport_ops::clear(void *<a class="el" href="#afa56cfb3dddec726c39e082330cea1f1">context</a>, void *data)</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="afa56cfb3dddec726c39e082330cea1f1" name="afa56cfb3dddec726c39e082330cea1f1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afa56cfb3dddec726c39e082330cea1f1">◆ </a></span>context</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname">void* _dds_TypeSupport_ops::context</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="a5d137c640f92c2526f36e6b6eed1d7d5" name="a5d137c640f92c2526f36e6b6eed1d7d5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5d137c640f92c2526f36e6b6eed1d7d5">◆ </a></span>deserialize</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname">void *(*) _dds_TypeSupport_ops::deserialize(void *<a class="el" href="#afa56cfb3dddec726c39e082330cea1f1">context</a>, void *input, size_t input_size)</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="aaf310fadf0795229d627f284059e3542" name="aaf310fadf0795229d627f284059e3542"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaf310fadf0795229d627f284059e3542">◆ </a></span>deserialize_direct</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname">bool(*) _dds_TypeSupport_ops::deserialize_direct(void *<a class="el" href="#afa56cfb3dddec726c39e082330cea1f1">context</a>, void *buffer, size_t buffer_size, void *data)</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="a79c8c520e3d5accc78ed4cd18fe8ab45" name="a79c8c520e3d5accc78ed4cd18fe8ab45"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a79c8c520e3d5accc78ed4cd18fe8ab45">◆ </a></span>extract_key</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname">void(*) _dds_TypeSupport_ops::extract_key(void *<a class="el" href="#afa56cfb3dddec726c39e082330cea1f1">context</a>, const void *instance_data, uint8_t *key_out, bool force_md5)</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="ab4b03be26f888c19ba4be5b4facee30e" name="ab4b03be26f888c19ba4be5b4facee30e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab4b03be26f888c19ba4be5b4facee30e">◆ </a></span>extract_key_holder</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname">void(*) _dds_TypeSupport_ops::extract_key_holder(void *<a class="el" href="#afa56cfb3dddec726c39e082330cea1f1">context</a>, const void *instance_data, void *key_holder)</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="a3e137caf43ea70f9b964b0204fc2e121" name="a3e137caf43ea70f9b964b0204fc2e121"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3e137caf43ea70f9b964b0204fc2e121">◆ </a></span>free</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname">void(*) _dds_TypeSupport_ops::free(void *<a class="el" href="#afa56cfb3dddec726c39e082330cea1f1">context</a>, void *data)</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="af0bb97eeebd008658e5eb0af0e8efe15" name="af0bb97eeebd008658e5eb0af0e8efe15"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af0bb97eeebd008658e5eb0af0e8efe15">◆ </a></span>get_serialized_size</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname">size_t(*) _dds_TypeSupport_ops::get_serialized_size(void *<a class="el" href="#afa56cfb3dddec726c39e082330cea1f1">context</a>, void *data)</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="a15e559a37a6fee4e3002d01269494ee1" name="a15e559a37a6fee4e3002d01269494ee1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a15e559a37a6fee4e3002d01269494ee1">◆ </a></span>get_serialized_size_w_repr_id</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname">size_t(*) _dds_TypeSupport_ops::get_serialized_size_w_repr_id(void *<a class="el" href="#afa56cfb3dddec726c39e082330cea1f1">context</a>, void *data, int16_t repr_id)</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="a3b5d901efba1e77a189e73ad390816f0" name="a3b5d901efba1e77a189e73ad390816f0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3b5d901efba1e77a189e73ad390816f0">◆ </a></span>get_size</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname">size_t(*) _dds_TypeSupport_ops::get_size(void *<a class="el" href="#afa56cfb3dddec726c39e082330cea1f1">context</a>)</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="a91d86dd888c4e8a465ced675baff3355" name="a91d86dd888c4e8a465ced675baff3355"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a91d86dd888c4e8a465ced675baff3355">◆ </a></span>serialize</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname">void *(*) _dds_TypeSupport_ops::serialize(void *<a class="el" href="#afa56cfb3dddec726c39e082330cea1f1">context</a>, void *data, size_t *serialized_size)</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="ad52e1e390e6c946ea7be909b339ca30d" name="ad52e1e390e6c946ea7be909b339ca30d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad52e1e390e6c946ea7be909b339ca30d">◆ </a></span>serialize_direct</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname">size_t(*) _dds_TypeSupport_ops::serialize_direct(void *<a class="el" href="#afa56cfb3dddec726c39e082330cea1f1">context</a>, void *data, void *buffer, size_t buffer_size)</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="a9e6c9335d670c6153735746805a84bc4" name="a9e6c9335d670c6153735746805a84bc4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9e6c9335d670c6153735746805a84bc4">◆ </a></span>serialize_direct_w_repr_id</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname">size_t(*) _dds_TypeSupport_ops::serialize_direct_w_repr_id(void *<a class="el" href="#afa56cfb3dddec726c39e082330cea1f1">context</a>, void *data, void *buffer, size_t buffer_size, int16_t repr_id)</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="abce3777a6ac723f5a3d899cf9bafdf84" name="abce3777a6ac723f5a3d899cf9bafdf84"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abce3777a6ac723f5a3d899cf9bafdf84">◆ </a></span>serialize_w_repr_id</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname">void *(*) _dds_TypeSupport_ops::serialize_w_repr_id(void *<a class="el" href="#afa56cfb3dddec726c39e082330cea1f1">context</a>, void *data, size_t *serialized_size, int16_t repr_id)</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<hr/>이 구조체에 대한 문서화 페이지는 다음의 파일로부터 생성되었습니다.:<ul>
+<li><a class="el" href="typesupport_8h_source.html">typesupport.h</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div class="page-nav-panel" id="page-nav">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div class="navpath" id="nav-path"><!-- id is needed for treeview function! -->
+<ul>
+<li class="navelem"><a href="struct__dds___type_support__ops.html">_dds_TypeSupport_ops</a></li>
+<li class="footer">다음에 의해 생성됨 :  <a href="https://www.doxygen.org/index.html"><img alt="doxygen" class="footer" height="31" src="doxygen.svg" width="104"/></a> 1.18.0 </li>
+</ul>
+</div>
+</body>
+</html>

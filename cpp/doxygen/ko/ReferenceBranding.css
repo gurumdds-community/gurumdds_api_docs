@@ -14,13 +14,12 @@
     background-color: light-dark(#FFFFFF, #1E1E1E);
 }
 
-html.dark-mode .dds-cpp-code,
-.poxy-theme-dark .dds-cpp-code {
+html.dark-mode .dds-cpp-code {
     color-scheme: dark;
 }
 
 @media (prefers-color-scheme: dark) {
-    html:not(.light-mode, .dark-mode, .poxy-theme-light) .dds-cpp-code {
+    html:not(.light-mode, .dark-mode) .dds-cpp-code {
         color-scheme: dark;
     }
 }

@@ -1,0 +1,889 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html lang="ko" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta content="text/xhtml;charset=utf-8" http-equiv="Content-Type"/>
+<meta content="IE=11" http-equiv="X-UA-Compatible"/>
+<meta content="Doxygen 1.18.0" name="generator"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>GurumDDS C API Reference: WaitSet and Conditions</title>
+<link href="gurum-networks-logo.png" rel="icon" type="image/x-icon"/>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script src="codefolding.js" type="text/javascript"></script>
+<script src="clipboard.js" type="text/javascript"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script src="navtreedata.js" type="text/javascript"></script>
+<script src="navtree.js" type="text/javascript"></script>
+<script src="cookie.js" type="text/javascript"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script src="search/searchdata.js" type="text/javascript"></script>
+<script src="search/search.js" type="text/javascript"></script>
+<script src="theme.js" type="text/javascript"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css"/>
+<link href="reference.css" rel="stylesheet" type="text/css"/>
+<link href="../en/group__c__conditions.html" hreflang="en" rel="alternate"/><link href="../ko/group__c__conditions.html" hreflang="ko" rel="alternate"/><script defer="defer" src="ReferenceUi.js"></script><script defer="defer" src="language.js"></script></head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellpadding="0" cellspacing="0">
+<tbody>
+<tr id="projectrow">
+
+<td id="projectalign">
+<div id="projectname">GurumDDS C API Reference<span id="projectnumber"> 3.2.36</span>
+</div>
+</td>
+<td class="doc-language-cell"><div class="doc-header-controls"><button aria-label="다크 모드" aria-pressed="false" class="doc-theme" type="button"></button><label class="doc-language"><select aria-label="문서 언어" data-current="1"><option lang="en" value="../en/group__c__conditions.html">English</option><option lang="ko" selected="selected" value="../ko/group__c__conditions.html">한국어</option></select></label></div></td></tr>
+</tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 다음에 의해 생성됨 :  Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script id="doxygen-config" type="application/json">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script src="menudata.js" type="text/javascript"></script>
+<script src="menu.js" type="text/javascript"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+<ul class="sm sm-dox" id="main-menu">
+<li id="searchBoxPos2">
+<div class="MSearchBoxInactive" id="MSearchBox">
+<span class="left">
+<span class="search-icon" id="MSearchSelect"><span class="search-icon-dropdown"></span></span>
+<input accesskey="S" id="MSearchField" placeholder="검색" type="text" value=""/>
+</span><span class="right">
+<a href="javascript:searchBox.CloseResultsWindow()" id="MSearchClose"><div class="close-icon" id="MSearchCloseImg"></div></a>
+</span>
+</div>
+</li>
+</ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div class="ui-resizable side-nav-resizable" id="side-nav">
+<div id="nav-tree">
+<div id="nav-tree-contents">
+<div class="sync" id="nav-sync"></div>
+</div>
+</div>
+<div class="ui-resizable-handle" id="splitbar">
+</div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('group__c__conditions.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">로딩중...</div>
+<div class="SRStatus" id="Searching">검색중...</div>
+<div class="SRStatus" id="NoMatches">일치하는것 없음</div>
+</div>
+</div>
+</div>
+</div>
+<div class="header">
+<div class="headertitle"><div class="title">WaitSet and Conditions <div class="ingroups"><a class="el" href="group__c__api.html">API 모듈</a></div></div></div>
+</div><!--header-->
+<div class="contents">
+<a id="details" name="details"></a><h2 class="groupheader" id="header-details">상세 설명</h2>
+<div class="textblock"><p>Condition을 WaitSet에 연결하면 반복 조회 없이 활동을 기다릴 수 있습니다. </p>
+<p>애플리케이션은 <a class="el" href="#ga9bac83a285a6a98b85f93cefe53dfe59" title="Sets the trigger_value of the GuardCondition">dds_GuardCondition_set_trigger_value()</a>로 GuardCondition을 제어합니다.</p>
+<p>StatusCondition은 mask에 지정한 통신 상태만 확인합니다. 데이터 도착만 기다리려면 dds_DATA_AVAILABLE_STATUS를 활성화합니다. 수신 루프를 끝내는 등 데이터와 별개로 WaitSet을 깨울 때는 GuardCondition을 사용합니다. 어떤 Condition이 활성화됐는지 확인하고, 스레드가 대기 중이면 관련 객체를 삭제하지 않습니다. </p>
+</div><div class="dds-table-scroll"><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader" id="header-func-members"><a id="func-members" name="func-members"></a>
+함수</h2></td></tr>
+<tr class="memitem:ga98ea1b5daf23ab45e1a555e7a24ccf06" id="r_ga98ea1b5daf23ab45e1a555e7a24ccf06"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a84d52e4ac0c3cb84c571eb9f302d175d">dds_WaitSet</a> * </td><td class="memItemRight"><a class="el" href="#ga98ea1b5daf23ab45e1a555e7a24ccf06">dds_WaitSet_create</a> (void)</td></tr>
+<tr class="memdesc:ga98ea1b5daf23ab45e1a555e7a24ccf06"><td class="mdescLeft"> </td><td class="mdescRight">Create a WaitSet  <br/></td></tr>
+<tr class="memitem:gab6b143f9da6055962901edfa30cafa7c" id="r_gab6b143f9da6055962901edfa30cafa7c"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#gab6b143f9da6055962901edfa30cafa7c">dds_WaitSet_delete</a> (<a class="el" href="dcps_8h.html#a84d52e4ac0c3cb84c571eb9f302d175d">dds_WaitSet</a> *self)</td></tr>
+<tr class="memdesc:gab6b143f9da6055962901edfa30cafa7c"><td class="mdescLeft"> </td><td class="mdescRight">Delete a WaitSet  <br/></td></tr>
+<tr class="memitem:gaaee843d24fbaa00da3c69d7efb7fab21" id="r_gaaee843d24fbaa00da3c69d7efb7fab21"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#gaaee843d24fbaa00da3c69d7efb7fab21">dds_WaitSet_attach_condition</a> (<a class="el" href="dcps_8h.html#a84d52e4ac0c3cb84c571eb9f302d175d">dds_WaitSet</a> *self, <a class="el" href="dcps_8h.html#a7eb501c6bc924ee26f380a32e6976c70">dds_Condition</a> *cond)</td></tr>
+<tr class="memdesc:gaaee843d24fbaa00da3c69d7efb7fab21"><td class="mdescLeft"> </td><td class="mdescRight">WaitSet에 Condition을 연결합니다.  <br/></td></tr>
+<tr class="memitem:ga7b79581624e5034606febe41bd210d2b" id="r_ga7b79581624e5034606febe41bd210d2b"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga7b79581624e5034606febe41bd210d2b">dds_WaitSet_detach_condition</a> (<a class="el" href="dcps_8h.html#a84d52e4ac0c3cb84c571eb9f302d175d">dds_WaitSet</a> *self, <a class="el" href="dcps_8h.html#a7eb501c6bc924ee26f380a32e6976c70">dds_Condition</a> *cond)</td></tr>
+<tr class="memdesc:ga7b79581624e5034606febe41bd210d2b"><td class="mdescLeft"> </td><td class="mdescRight">WaitSet에서 Condition 연결을 해제합니다.  <br/></td></tr>
+<tr class="memitem:gab6e7d3ed8cd486093e42198e3bbb8224" id="r_gab6e7d3ed8cd486093e42198e3bbb8224"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#gab6e7d3ed8cd486093e42198e3bbb8224">dds_WaitSet_wait</a> (<a class="el" href="dcps_8h.html#a84d52e4ac0c3cb84c571eb9f302d175d">dds_WaitSet</a> *self, <a class="el" href="dcps_8h.html#a791e22ae2b5c9a3116426cb2731616bb">dds_ConditionSeq</a> *active_conditions, <a class="el" href="structdds___duration__t.html">dds_Duration_t</a> *timeout)</td></tr>
+<tr class="memdesc:gab6e7d3ed8cd486093e42198e3bbb8224"><td class="mdescLeft"> </td><td class="mdescRight">연결된 Condition이 활성화될 때까지 기다립니다.  <br/></td></tr>
+<tr class="memitem:gaa72ca36facb0398ab988cbf63ca36d69" id="r_gaa72ca36facb0398ab988cbf63ca36d69"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#gaa72ca36facb0398ab988cbf63ca36d69">dds_WaitSet_get_conditions</a> (<a class="el" href="dcps_8h.html#a84d52e4ac0c3cb84c571eb9f302d175d">dds_WaitSet</a> *self, <a class="el" href="dcps_8h.html#a791e22ae2b5c9a3116426cb2731616bb">dds_ConditionSeq</a> *attached_conditions)</td></tr>
+<tr class="memdesc:gaa72ca36facb0398ab988cbf63ca36d69"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the list of attached conditions  <br/></td></tr>
+<tr class="memitem:gabec31fb21563f1a92cd3b4b6f561333e" id="r_gabec31fb21563f1a92cd3b4b6f561333e"><td class="memItemLeft">bool </td><td class="memItemRight"><a class="el" href="#gabec31fb21563f1a92cd3b4b6f561333e">dds_Condition_get_trigger_value</a> (<a class="el" href="dcps_8h.html#a7eb501c6bc924ee26f380a32e6976c70">dds_Condition</a> *self)</td></tr>
+<tr class="memdesc:gabec31fb21563f1a92cd3b4b6f561333e"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the trigger_value of the Condition  <br/></td></tr>
+<tr class="memitem:ga21fb60205fc5dda7b14290042bc72619" id="r_ga21fb60205fc5dda7b14290042bc72619"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8ce9dbe4add9fe4ed3ac946172e01d30">dds_GuardCondition</a> * </td><td class="memItemRight"><a class="el" href="#ga21fb60205fc5dda7b14290042bc72619">dds_GuardCondition_create</a> (void)</td></tr>
+<tr class="memdesc:ga21fb60205fc5dda7b14290042bc72619"><td class="mdescLeft"> </td><td class="mdescRight">Create a GuardCondition  <br/></td></tr>
+<tr class="memitem:ga3a646168f3c4d276bd010af2701bbe8c" id="r_ga3a646168f3c4d276bd010af2701bbe8c"><td class="memItemLeft">void </td><td class="memItemRight"><a class="el" href="#ga3a646168f3c4d276bd010af2701bbe8c">dds_GuardCondition_delete</a> (<a class="el" href="dcps_8h.html#a8ce9dbe4add9fe4ed3ac946172e01d30">dds_GuardCondition</a> *self)</td></tr>
+<tr class="memdesc:ga3a646168f3c4d276bd010af2701bbe8c"><td class="mdescLeft"> </td><td class="mdescRight">Delete a GuardCondition  <br/></td></tr>
+<tr class="memitem:ga86e02810c29a4c7347d336a70295cc4b" id="r_ga86e02810c29a4c7347d336a70295cc4b"><td class="memItemLeft">bool </td><td class="memItemRight"><a class="el" href="#ga86e02810c29a4c7347d336a70295cc4b">dds_GuardCondition_get_trigger_value</a> (<a class="el" href="dcps_8h.html#a8ce9dbe4add9fe4ed3ac946172e01d30">dds_GuardCondition</a> *self)</td></tr>
+<tr class="memdesc:ga86e02810c29a4c7347d336a70295cc4b"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the trigger_value of the GuardCondition  <br/></td></tr>
+<tr class="memitem:ga9bac83a285a6a98b85f93cefe53dfe59" id="r_ga9bac83a285a6a98b85f93cefe53dfe59"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga9bac83a285a6a98b85f93cefe53dfe59">dds_GuardCondition_set_trigger_value</a> (<a class="el" href="dcps_8h.html#a8ce9dbe4add9fe4ed3ac946172e01d30">dds_GuardCondition</a> *self, bool value)</td></tr>
+<tr class="memdesc:ga9bac83a285a6a98b85f93cefe53dfe59"><td class="mdescLeft"> </td><td class="mdescRight">Sets the trigger_value of the GuardCondition  <br/></td></tr>
+<tr class="memitem:gabebb2591e43c592c64536a7df8c33041" id="r_gabebb2591e43c592c64536a7df8c33041"><td class="memItemLeft">bool </td><td class="memItemRight"><a class="el" href="#gabebb2591e43c592c64536a7df8c33041">dds_StatusCondition_get_trigger_value</a> (<a class="el" href="dcps_8h.html#afa104ae24e5e37258ff865fd4d718c7d">dds_StatusCondition</a> *self)</td></tr>
+<tr class="memdesc:gabebb2591e43c592c64536a7df8c33041"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the trigger_value of the StatusCondition  <br/></td></tr>
+<tr class="memitem:ga1c8942cc8e15b5e579f51adb9014cb95" id="r_ga1c8942cc8e15b5e579f51adb9014cb95"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga1c8942cc8e15b5e579f51adb9014cb95">dds_StatusCondition_set_enabled_statuses</a> (<a class="el" href="dcps_8h.html#afa104ae24e5e37258ff865fd4d718c7d">dds_StatusCondition</a> *self, <a class="el" href="dcps_8h.html#a396c68c0452099c1dfb0c78c7ce7cf4f">dds_StatusMask</a> mask)</td></tr>
+<tr class="memdesc:ga1c8942cc8e15b5e579f51adb9014cb95"><td class="mdescLeft"> </td><td class="mdescRight">StatusCondition이 확인할 통신 상태를 지정합니다.  <br/></td></tr>
+<tr class="memitem:ga3160274584ae8da56897ca2b0bfd0a7e" id="r_ga3160274584ae8da56897ca2b0bfd0a7e"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a396c68c0452099c1dfb0c78c7ce7cf4f">dds_StatusMask</a> </td><td class="memItemRight"><a class="el" href="#ga3160274584ae8da56897ca2b0bfd0a7e">dds_StatusCondition_get_enabled_statuses</a> (<a class="el" href="dcps_8h.html#afa104ae24e5e37258ff865fd4d718c7d">dds_StatusCondition</a> *self)</td></tr>
+<tr class="memdesc:ga3160274584ae8da56897ca2b0bfd0a7e"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the list of communication statuses that are taken into account to determine the trigger_value of the StatusCondition This operation returns the statuses that were explicitly set on the last call to set_enabled_statuses or, if set_enabled_statuses was never called, the default list  <br/></td></tr>
+<tr class="memitem:gaf17df00510febddd0c3bd71a8f792d50" id="r_gaf17df00510febddd0c3bd71a8f792d50"><td class="memItemLeft"><a class="el" href="dcps_8h.html#ab22ec9da22f18ed40c307ee138bed69f">dds_Entity</a> * </td><td class="memItemRight"><a class="el" href="#gaf17df00510febddd0c3bd71a8f792d50">dds_StatusCondition_get_entity</a> (<a class="el" href="dcps_8h.html#afa104ae24e5e37258ff865fd4d718c7d">dds_StatusCondition</a> *self)</td></tr>
+<tr class="memdesc:gaf17df00510febddd0c3bd71a8f792d50"><td class="mdescLeft"> </td><td class="mdescRight">Returns the Entity associated with the StatusCondition Note that there is exactly one Entity associated with each StatusCondition  <br/></td></tr>
+<tr class="memitem:ga6c1efdf50ee2db2540b783f166090657" id="r_ga6c1efdf50ee2db2540b783f166090657"><td class="memItemLeft">bool </td><td class="memItemRight"><a class="el" href="#ga6c1efdf50ee2db2540b783f166090657">dds_ReadCondition_get_trigger_value</a> (<a class="el" href="dcps_8h.html#a7c460e89763f3de2d1ecda1422c0225b">dds_ReadCondition</a> *self)</td></tr>
+<tr class="memdesc:ga6c1efdf50ee2db2540b783f166090657"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the trigger_value of the ReadCondition  <br/></td></tr>
+<tr class="memitem:ga1da565f5ffe6aa05a526dcbb460ea824" id="r_ga1da565f5ffe6aa05a526dcbb460ea824"><td class="memItemLeft"><a class="el" href="dcps_8h.html#aa575cdf32071121c186583b8407df9ef">dds_SampleStateMask</a> </td><td class="memItemRight"><a class="el" href="#ga1da565f5ffe6aa05a526dcbb460ea824">dds_ReadCondition_get_sample_state_mask</a> (<a class="el" href="dcps_8h.html#a7c460e89763f3de2d1ecda1422c0225b">dds_ReadCondition</a> *self)</td></tr>
+<tr class="memdesc:ga1da565f5ffe6aa05a526dcbb460ea824"><td class="mdescLeft"> </td><td class="mdescRight">Returns the set of sample-states that are taken into account to determine the trigger_value of the ReadCondition These are the sample-states specified when the ReadCondition was created  <br/></td></tr>
+<tr class="memitem:gaa6c0f7a1b3e4cf451116c8cf082197a2" id="r_gaa6c0f7a1b3e4cf451116c8cf082197a2"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a3fa25d239916f7f4d54e1addc01daa55">dds_ViewStateMask</a> </td><td class="memItemRight"><a class="el" href="#gaa6c0f7a1b3e4cf451116c8cf082197a2">dds_ReadCondition_get_view_state_mask</a> (<a class="el" href="dcps_8h.html#a7c460e89763f3de2d1ecda1422c0225b">dds_ReadCondition</a> *self)</td></tr>
+<tr class="memdesc:gaa6c0f7a1b3e4cf451116c8cf082197a2"><td class="mdescLeft"> </td><td class="mdescRight">Returns the set of view-states that are taken into account to determine the trigger_value of the ReadCondition These are the view-states specified when the ReadCondition was created  <br/></td></tr>
+<tr class="memitem:ga54d672b13f1c9978f69b02876ea6160a" id="r_ga54d672b13f1c9978f69b02876ea6160a"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a632fbb114d8001cc0070910155f9d31a">dds_InstanceStateMask</a> </td><td class="memItemRight"><a class="el" href="#ga54d672b13f1c9978f69b02876ea6160a">dds_ReadCondition_get_instance_state_mask</a> (<a class="el" href="dcps_8h.html#a7c460e89763f3de2d1ecda1422c0225b">dds_ReadCondition</a> *self)</td></tr>
+<tr class="memdesc:ga54d672b13f1c9978f69b02876ea6160a"><td class="mdescLeft"> </td><td class="mdescRight">Returns the set of instance-states that are taken into account to determine the trigger_value of the ReadCondition These are the instance-states specified when the ReadCondition was created.  <br/></td></tr>
+<tr class="memitem:ga9ea66820b296cc6361bb3dbd0781deed" id="r_ga9ea66820b296cc6361bb3dbd0781deed"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a2461629f0e081c38b7a2931bf76b6750">dds_DataReader</a> * </td><td class="memItemRight"><a class="el" href="#ga9ea66820b296cc6361bb3dbd0781deed">dds_ReadCondition_get_datareader</a> (<a class="el" href="dcps_8h.html#a7c460e89763f3de2d1ecda1422c0225b">dds_ReadCondition</a> *self)</td></tr>
+<tr class="memdesc:ga9ea66820b296cc6361bb3dbd0781deed"><td class="mdescLeft"> </td><td class="mdescRight">Returns the DataReader associated with the ReadCondition Note that there is exactly one DataReader associated with each ReadCondition  <br/></td></tr>
+<tr class="memitem:gadf970e6c80edcef1b3ee4562ea2c437a" id="r_gadf970e6c80edcef1b3ee4562ea2c437a"><td class="memItemLeft">bool </td><td class="memItemRight"><a class="el" href="#gadf970e6c80edcef1b3ee4562ea2c437a">dds_QueryCondition_get_trigger_value</a> (<a class="el" href="dcps_8h.html#a9d03b4b0042feed0e7f5e3fb50c54dd8">dds_QueryCondition</a> *self)</td></tr>
+<tr class="memdesc:gadf970e6c80edcef1b3ee4562ea2c437a"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the trigger_value of the QueryCondition  <br/></td></tr>
+<tr class="memitem:ga5256e7fe2d73830d167f024a108adef3" id="r_ga5256e7fe2d73830d167f024a108adef3"><td class="memItemLeft"><a class="el" href="dcps_8h.html#aa575cdf32071121c186583b8407df9ef">dds_SampleStateMask</a> </td><td class="memItemRight"><a class="el" href="#ga5256e7fe2d73830d167f024a108adef3">dds_QueryCondition_get_sample_state_mask</a> (<a class="el" href="dcps_8h.html#a9d03b4b0042feed0e7f5e3fb50c54dd8">dds_QueryCondition</a> *self)</td></tr>
+<tr class="memdesc:ga5256e7fe2d73830d167f024a108adef3"><td class="mdescLeft"> </td><td class="mdescRight">Returns the set of sample-states that are taken into account to determine the trigger_value of the QueryCondition These are the sample-states specified when the QueryCondition was created  <br/></td></tr>
+<tr class="memitem:ga9d3be99233b24f652180685fab1106d2" id="r_ga9d3be99233b24f652180685fab1106d2"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a3fa25d239916f7f4d54e1addc01daa55">dds_ViewStateMask</a> </td><td class="memItemRight"><a class="el" href="#ga9d3be99233b24f652180685fab1106d2">dds_QueryCondition_get_view_state_mask</a> (<a class="el" href="dcps_8h.html#a9d03b4b0042feed0e7f5e3fb50c54dd8">dds_QueryCondition</a> *self)</td></tr>
+<tr class="memdesc:ga9d3be99233b24f652180685fab1106d2"><td class="mdescLeft"> </td><td class="mdescRight">Returns the set of view-states that are taken into account to determine the trigger_value of the QueryCondition These are the view-states specified when the QueryCondition was created  <br/></td></tr>
+<tr class="memitem:gafd4bdbaf332a7bd67449c3487d6383e2" id="r_gafd4bdbaf332a7bd67449c3487d6383e2"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a632fbb114d8001cc0070910155f9d31a">dds_InstanceStateMask</a> </td><td class="memItemRight"><a class="el" href="#gafd4bdbaf332a7bd67449c3487d6383e2">dds_QueryCondition_get_instance_state_mask</a> (<a class="el" href="dcps_8h.html#a9d03b4b0042feed0e7f5e3fb50c54dd8">dds_QueryCondition</a> *self)</td></tr>
+<tr class="memdesc:gafd4bdbaf332a7bd67449c3487d6383e2"><td class="mdescLeft"> </td><td class="mdescRight">Returns the set of instance-states that are taken into account to determine the trigger_value of the QueryCondition These are the instance-states specified when the QueryCondition was created.  <br/></td></tr>
+<tr class="memitem:gac95f8c376be9214a9758fb7947d28522" id="r_gac95f8c376be9214a9758fb7947d28522"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a2461629f0e081c38b7a2931bf76b6750">dds_DataReader</a> * </td><td class="memItemRight"><a class="el" href="#gac95f8c376be9214a9758fb7947d28522">dds_QueryCondition_get_datareader</a> (<a class="el" href="dcps_8h.html#a9d03b4b0042feed0e7f5e3fb50c54dd8">dds_QueryCondition</a> *self)</td></tr>
+<tr class="memdesc:gac95f8c376be9214a9758fb7947d28522"><td class="mdescLeft"> </td><td class="mdescRight">Returns the DataReader associated with the QueryCondition Note that there is exactly one DataReader associated with each QueryCondition  <br/></td></tr>
+<tr class="memitem:ga400022b7050a857ad5a034c0205a5757" id="r_ga400022b7050a857ad5a034c0205a5757"><td class="memItemLeft">const char * </td><td class="memItemRight"><a class="el" href="#ga400022b7050a857ad5a034c0205a5757">dds_QueryCondition_get_query_expression</a> (<a class="el" href="dcps_8h.html#a9d03b4b0042feed0e7f5e3fb50c54dd8">dds_QueryCondition</a> *self)</td></tr>
+<tr class="memdesc:ga400022b7050a857ad5a034c0205a5757"><td class="mdescLeft"> </td><td class="mdescRight">Returns the query_expression associated with the QueryCondition That is, the expression specified when the QueryCondition was created  <br/></td></tr>
+<tr class="memitem:ga60dc24ef8f7b09085268e684c138d14d" id="r_ga60dc24ef8f7b09085268e684c138d14d"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga60dc24ef8f7b09085268e684c138d14d">dds_QueryCondition_get_query_parameters</a> (<a class="el" href="dcps_8h.html#a9d03b4b0042feed0e7f5e3fb50c54dd8">dds_QueryCondition</a> *self, <a class="el" href="dcps_8h.html#a31640f8cf66add02c1a95933e07e2da5">dds_StringSeq</a> *query_parameters)</td></tr>
+<tr class="memdesc:ga60dc24ef8f7b09085268e684c138d14d"><td class="mdescLeft"> </td><td class="mdescRight">Returns the query_parameters associated with the QueryCondition That is, the parameters specified on the last successful call to set_query_parameters, or if set_query_parameters was never called, the arguments specified when the QueryCondition was created  <br/></td></tr>
+<tr class="memitem:gae0f9554c38dd94cb6039e0017c20918f" id="r_gae0f9554c38dd94cb6039e0017c20918f"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#gae0f9554c38dd94cb6039e0017c20918f">dds_QueryCondition_set_query_parameters</a> (<a class="el" href="dcps_8h.html#a9d03b4b0042feed0e7f5e3fb50c54dd8">dds_QueryCondition</a> *self, const <a class="el" href="dcps_8h.html#a31640f8cf66add02c1a95933e07e2da5">dds_StringSeq</a> *query_parameters)</td></tr>
+<tr class="memdesc:gae0f9554c38dd94cb6039e0017c20918f"><td class="mdescLeft"> </td><td class="mdescRight">Changes the query_parameters associated with the QueryCondition  <br/></td></tr>
+</table></div>
+<a id="doc-func-members" name="doc-func-members"></a><h2 class="groupheader" id="header-doc-func-members">함수</h2>
+<a id="gabec31fb21563f1a92cd3b4b6f561333e" name="gabec31fb21563f1a92cd3b4b6f561333e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gabec31fb21563f1a92cd3b4b6f561333e">◆ </a></span>dds_Condition_get_trigger_value()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname">bool dds_Condition_get_trigger_value </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a7eb501c6bc924ee26f380a32e6976c70">dds_Condition</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the trigger_value of the Condition </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>condition</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>trigger_value </dd></dl>
+</div>
+</div>
+<a id="ga21fb60205fc5dda7b14290042bc72619" name="ga21fb60205fc5dda7b14290042bc72619"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga21fb60205fc5dda7b14290042bc72619">◆ </a></span>dds_GuardCondition_create()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8ce9dbe4add9fe4ed3ac946172e01d30">dds_GuardCondition</a> * dds_GuardCondition_create </td>
+<td>(</td>
+<td class="paramtype">void</td> <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Create a GuardCondition </p>
+<dl class="section return"><dt>반환값</dt><dd>newly created GuardCondition </dd></dl>
+</div>
+</div>
+<a id="ga3a646168f3c4d276bd010af2701bbe8c" name="ga3a646168f3c4d276bd010af2701bbe8c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga3a646168f3c4d276bd010af2701bbe8c">◆ </a></span>dds_GuardCondition_delete()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname">void dds_GuardCondition_delete </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a8ce9dbe4add9fe4ed3ac946172e01d30">dds_GuardCondition</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Delete a GuardCondition </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>guardcondition </td></tr>
+</table></div>
+</dd>
+</dl>
+</div>
+</div>
+<a id="ga86e02810c29a4c7347d336a70295cc4b" name="ga86e02810c29a4c7347d336a70295cc4b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga86e02810c29a4c7347d336a70295cc4b">◆ </a></span>dds_GuardCondition_get_trigger_value()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname">bool dds_GuardCondition_get_trigger_value </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a8ce9dbe4add9fe4ed3ac946172e01d30">dds_GuardCondition</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the trigger_value of the GuardCondition </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>guardcondition</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>trigger_value </dd></dl>
+</div>
+</div>
+<a id="ga9bac83a285a6a98b85f93cefe53dfe59" name="ga9bac83a285a6a98b85f93cefe53dfe59"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga9bac83a285a6a98b85f93cefe53dfe59">◆ </a></span>dds_GuardCondition_set_trigger_value()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_GuardCondition_set_trigger_value </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a8ce9dbe4add9fe4ed3ac946172e01d30">dds_GuardCondition</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">bool</td> <td class="paramname"><span class="paramname"><em>value</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Sets the trigger_value of the GuardCondition </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>condition </td></tr>
+<tr><td class="paramname">value</td><td>trigger_value</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="gac95f8c376be9214a9758fb7947d28522" name="gac95f8c376be9214a9758fb7947d28522"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gac95f8c376be9214a9758fb7947d28522">◆ </a></span>dds_QueryCondition_get_datareader()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a2461629f0e081c38b7a2931bf76b6750">dds_DataReader</a> * dds_QueryCondition_get_datareader </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a9d03b4b0042feed0e7f5e3fb50c54dd8">dds_QueryCondition</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Returns the DataReader associated with the QueryCondition Note that there is exactly one DataReader associated with each QueryCondition </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>querycondition</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>DataReader associated with the QueryCondition </dd></dl>
+</div>
+</div>
+<a id="gafd4bdbaf332a7bd67449c3487d6383e2" name="gafd4bdbaf332a7bd67449c3487d6383e2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gafd4bdbaf332a7bd67449c3487d6383e2">◆ </a></span>dds_QueryCondition_get_instance_state_mask()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a632fbb114d8001cc0070910155f9d31a">dds_InstanceStateMask</a> dds_QueryCondition_get_instance_state_mask </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a9d03b4b0042feed0e7f5e3fb50c54dd8">dds_QueryCondition</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Returns the set of instance-states that are taken into account to determine the trigger_value of the QueryCondition These are the instance-states specified when the QueryCondition was created. </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>querycondition</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>InstanceStateMask </dd></dl>
+</div>
+</div>
+<a id="ga400022b7050a857ad5a034c0205a5757" name="ga400022b7050a857ad5a034c0205a5757"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga400022b7050a857ad5a034c0205a5757">◆ </a></span>dds_QueryCondition_get_query_expression()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname">const char * dds_QueryCondition_get_query_expression </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a9d03b4b0042feed0e7f5e3fb50c54dd8">dds_QueryCondition</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Returns the query_expression associated with the QueryCondition That is, the expression specified when the QueryCondition was created </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>querycondition</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>query_expression </dd></dl>
+</div>
+</div>
+<a id="ga60dc24ef8f7b09085268e684c138d14d" name="ga60dc24ef8f7b09085268e684c138d14d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga60dc24ef8f7b09085268e684c138d14d">◆ </a></span>dds_QueryCondition_get_query_parameters()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_QueryCondition_get_query_parameters </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a9d03b4b0042feed0e7f5e3fb50c54dd8">dds_QueryCondition</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a31640f8cf66add02c1a95933e07e2da5">dds_StringSeq</a> *</td> <td class="paramname"><span class="paramname"><em>query_parameters</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Returns the query_parameters associated with the QueryCondition That is, the parameters specified on the last successful call to set_query_parameters, or if set_query_parameters was never called, the arguments specified when the QueryCondition was created </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>querycondition </td></tr>
+<tr><td class="paramname">query_parameters</td><td>query_parameters</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga5256e7fe2d73830d167f024a108adef3" name="ga5256e7fe2d73830d167f024a108adef3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga5256e7fe2d73830d167f024a108adef3">◆ </a></span>dds_QueryCondition_get_sample_state_mask()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#aa575cdf32071121c186583b8407df9ef">dds_SampleStateMask</a> dds_QueryCondition_get_sample_state_mask </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a9d03b4b0042feed0e7f5e3fb50c54dd8">dds_QueryCondition</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Returns the set of sample-states that are taken into account to determine the trigger_value of the QueryCondition These are the sample-states specified when the QueryCondition was created </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>querycondition</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>SampleStateMask </dd></dl>
+</div>
+</div>
+<a id="gadf970e6c80edcef1b3ee4562ea2c437a" name="gadf970e6c80edcef1b3ee4562ea2c437a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gadf970e6c80edcef1b3ee4562ea2c437a">◆ </a></span>dds_QueryCondition_get_trigger_value()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname">bool dds_QueryCondition_get_trigger_value </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a9d03b4b0042feed0e7f5e3fb50c54dd8">dds_QueryCondition</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the trigger_value of the QueryCondition </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>querycondition</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>trigger_value </dd></dl>
+</div>
+</div>
+<a id="ga9d3be99233b24f652180685fab1106d2" name="ga9d3be99233b24f652180685fab1106d2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga9d3be99233b24f652180685fab1106d2">◆ </a></span>dds_QueryCondition_get_view_state_mask()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a3fa25d239916f7f4d54e1addc01daa55">dds_ViewStateMask</a> dds_QueryCondition_get_view_state_mask </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a9d03b4b0042feed0e7f5e3fb50c54dd8">dds_QueryCondition</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Returns the set of view-states that are taken into account to determine the trigger_value of the QueryCondition These are the view-states specified when the QueryCondition was created </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>querycondition</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>ViewStateMask </dd></dl>
+</div>
+</div>
+<a id="gae0f9554c38dd94cb6039e0017c20918f" name="gae0f9554c38dd94cb6039e0017c20918f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gae0f9554c38dd94cb6039e0017c20918f">◆ </a></span>dds_QueryCondition_set_query_parameters()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_QueryCondition_set_query_parameters </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a9d03b4b0042feed0e7f5e3fb50c54dd8">dds_QueryCondition</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="dcps_8h.html#a31640f8cf66add02c1a95933e07e2da5">dds_StringSeq</a> *</td> <td class="paramname"><span class="paramname"><em>query_parameters</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Changes the query_parameters associated with the QueryCondition </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>querycondition </td></tr>
+<tr><td class="paramname">query_parameters</td><td>query_parameters</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga9ea66820b296cc6361bb3dbd0781deed" name="ga9ea66820b296cc6361bb3dbd0781deed"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga9ea66820b296cc6361bb3dbd0781deed">◆ </a></span>dds_ReadCondition_get_datareader()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a2461629f0e081c38b7a2931bf76b6750">dds_DataReader</a> * dds_ReadCondition_get_datareader </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a7c460e89763f3de2d1ecda1422c0225b">dds_ReadCondition</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Returns the DataReader associated with the ReadCondition Note that there is exactly one DataReader associated with each ReadCondition </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>readcondition</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>DataReader associated with the ReadCondition </dd></dl>
+</div>
+</div>
+<a id="ga54d672b13f1c9978f69b02876ea6160a" name="ga54d672b13f1c9978f69b02876ea6160a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga54d672b13f1c9978f69b02876ea6160a">◆ </a></span>dds_ReadCondition_get_instance_state_mask()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a632fbb114d8001cc0070910155f9d31a">dds_InstanceStateMask</a> dds_ReadCondition_get_instance_state_mask </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a7c460e89763f3de2d1ecda1422c0225b">dds_ReadCondition</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Returns the set of instance-states that are taken into account to determine the trigger_value of the ReadCondition These are the instance-states specified when the ReadCondition was created. </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>readcondition</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>InstanceStateMask </dd></dl>
+</div>
+</div>
+<a id="ga1da565f5ffe6aa05a526dcbb460ea824" name="ga1da565f5ffe6aa05a526dcbb460ea824"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga1da565f5ffe6aa05a526dcbb460ea824">◆ </a></span>dds_ReadCondition_get_sample_state_mask()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#aa575cdf32071121c186583b8407df9ef">dds_SampleStateMask</a> dds_ReadCondition_get_sample_state_mask </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a7c460e89763f3de2d1ecda1422c0225b">dds_ReadCondition</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Returns the set of sample-states that are taken into account to determine the trigger_value of the ReadCondition These are the sample-states specified when the ReadCondition was created </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>readcondition</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>SampleStateMask </dd></dl>
+</div>
+</div>
+<a id="ga6c1efdf50ee2db2540b783f166090657" name="ga6c1efdf50ee2db2540b783f166090657"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga6c1efdf50ee2db2540b783f166090657">◆ </a></span>dds_ReadCondition_get_trigger_value()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname">bool dds_ReadCondition_get_trigger_value </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a7c460e89763f3de2d1ecda1422c0225b">dds_ReadCondition</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the trigger_value of the ReadCondition </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>readcondition</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>trigger_value </dd></dl>
+</div>
+</div>
+<a id="gaa6c0f7a1b3e4cf451116c8cf082197a2" name="gaa6c0f7a1b3e4cf451116c8cf082197a2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa6c0f7a1b3e4cf451116c8cf082197a2">◆ </a></span>dds_ReadCondition_get_view_state_mask()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a3fa25d239916f7f4d54e1addc01daa55">dds_ViewStateMask</a> dds_ReadCondition_get_view_state_mask </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a7c460e89763f3de2d1ecda1422c0225b">dds_ReadCondition</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Returns the set of view-states that are taken into account to determine the trigger_value of the ReadCondition These are the view-states specified when the ReadCondition was created </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>readcondition</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>ViewStateMask </dd></dl>
+</div>
+</div>
+<a id="ga3160274584ae8da56897ca2b0bfd0a7e" name="ga3160274584ae8da56897ca2b0bfd0a7e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga3160274584ae8da56897ca2b0bfd0a7e">◆ </a></span>dds_StatusCondition_get_enabled_statuses()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a396c68c0452099c1dfb0c78c7ce7cf4f">dds_StatusMask</a> dds_StatusCondition_get_enabled_statuses </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#afa104ae24e5e37258ff865fd4d718c7d">dds_StatusCondition</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the list of communication statuses that are taken into account to determine the trigger_value of the StatusCondition This operation returns the statuses that were explicitly set on the last call to set_enabled_statuses or, if set_enabled_statuses was never called, the default list </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>statuscondition</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>list of communication statuses </dd></dl>
+</div>
+</div>
+<a id="gaf17df00510febddd0c3bd71a8f792d50" name="gaf17df00510febddd0c3bd71a8f792d50"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf17df00510febddd0c3bd71a8f792d50">◆ </a></span>dds_StatusCondition_get_entity()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#ab22ec9da22f18ed40c307ee138bed69f">dds_Entity</a> * dds_StatusCondition_get_entity </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#afa104ae24e5e37258ff865fd4d718c7d">dds_StatusCondition</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Returns the Entity associated with the StatusCondition Note that there is exactly one Entity associated with each StatusCondition </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>statuscondition</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>Entity associated with the StatusCondition </dd></dl>
+</div>
+</div>
+<a id="gabebb2591e43c592c64536a7df8c33041" name="gabebb2591e43c592c64536a7df8c33041"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gabebb2591e43c592c64536a7df8c33041">◆ </a></span>dds_StatusCondition_get_trigger_value()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname">bool dds_StatusCondition_get_trigger_value </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#afa104ae24e5e37258ff865fd4d718c7d">dds_StatusCondition</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the trigger_value of the StatusCondition </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>statuscondition</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>trigger_value </dd></dl>
+</div>
+</div>
+<a id="ga1c8942cc8e15b5e579f51adb9014cb95" name="ga1c8942cc8e15b5e579f51adb9014cb95"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga1c8942cc8e15b5e579f51adb9014cb95">◆ </a></span>dds_StatusCondition_set_enabled_statuses()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_StatusCondition_set_enabled_statuses </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#afa104ae24e5e37258ff865fd4d718c7d">dds_StatusCondition</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a396c68c0452099c1dfb0c78c7ce7cf4f">dds_StatusMask</a></td> <td class="paramname"><span class="paramname"><em>mask</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>StatusCondition이 확인할 통신 상태를 지정합니다. </p>
+<p>예를 들어 <span class="tt"><a class="el" href="dcps_8h.html#ab1fe2d5e811a40e137cf3f0291d38c30">dds_DATA_AVAILABLE_STATUS</a></span>를 지정하면 해당 상태를 사용해 데이터 도착을 기다릴 수 있습니다.</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramdir">[in]</td><td class="paramname">self</td><td>설정할 StatusCondition입니다. </td></tr>
+<tr><td class="paramdir">[in]</td><td class="paramname">mask</td><td>이 조건이 확인할 통신 상태의 mask입니다.</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>DDS 반환 코드입니다. </dd></dl>
+</div>
+</div>
+<a id="gaaee843d24fbaa00da3c69d7efb7fab21" name="gaaee843d24fbaa00da3c69d7efb7fab21"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaaee843d24fbaa00da3c69d7efb7fab21">◆ </a></span>dds_WaitSet_attach_condition()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_WaitSet_attach_condition </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a84d52e4ac0c3cb84c571eb9f302d175d">dds_WaitSet</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a7eb501c6bc924ee26f380a32e6976c70">dds_Condition</a> *</td> <td class="paramname"><span class="paramname"><em>cond</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>WaitSet에 Condition을 연결합니다. </p>
+<p>이미 연결한 Condition을 다시 연결하면 변화가 없습니다. 스레드가 대기 중이어도 연결할 수 있으며, Condition이 이미 활성화되어 있으면 대기를 깨웁니다.</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramdir">[in]</td><td class="paramname">self</td><td>Condition을 연결할 WaitSet입니다. </td></tr>
+<tr><td class="paramdir">[in]</td><td class="paramname">cond</td><td>연결할 Condition입니다.</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>DDS 반환 코드입니다. </dd></dl>
+</div>
+</div>
+<a id="ga98ea1b5daf23ab45e1a555e7a24ccf06" name="ga98ea1b5daf23ab45e1a555e7a24ccf06"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga98ea1b5daf23ab45e1a555e7a24ccf06">◆ </a></span>dds_WaitSet_create()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a84d52e4ac0c3cb84c571eb9f302d175d">dds_WaitSet</a> * dds_WaitSet_create </td>
+<td>(</td>
+<td class="paramtype">void</td> <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Create a WaitSet </p>
+<dl class="section return"><dt>반환값</dt><dd>newly created WaitSet </dd></dl>
+</div>
+</div>
+<a id="gab6b143f9da6055962901edfa30cafa7c" name="gab6b143f9da6055962901edfa30cafa7c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gab6b143f9da6055962901edfa30cafa7c">◆ </a></span>dds_WaitSet_delete()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_WaitSet_delete </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a84d52e4ac0c3cb84c571eb9f302d175d">dds_WaitSet</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Delete a WaitSet </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>waitset</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga7b79581624e5034606febe41bd210d2b" name="ga7b79581624e5034606febe41bd210d2b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga7b79581624e5034606febe41bd210d2b">◆ </a></span>dds_WaitSet_detach_condition()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_WaitSet_detach_condition </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a84d52e4ac0c3cb84c571eb9f302d175d">dds_WaitSet</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a7eb501c6bc924ee26f380a32e6976c70">dds_Condition</a> *</td> <td class="paramname"><span class="paramname"><em>cond</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>WaitSet에서 Condition 연결을 해제합니다. </p>
+<p>연결되지 않은 Condition을 지정하면 dds_RETCODE_PRECONDITION_NOT_MET를 반환합니다.</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramdir">[in]</td><td class="paramname">self</td><td>Condition이 연결된 WaitSet입니다. </td></tr>
+<tr><td class="paramdir">[in]</td><td class="paramname">cond</td><td>연결을 해제할 Condition입니다.</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>DDS 반환 코드입니다. </dd></dl>
+</div>
+</div>
+<a id="gaa72ca36facb0398ab988cbf63ca36d69" name="gaa72ca36facb0398ab988cbf63ca36d69"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa72ca36facb0398ab988cbf63ca36d69">◆ </a></span>dds_WaitSet_get_conditions()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_WaitSet_get_conditions </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a84d52e4ac0c3cb84c571eb9f302d175d">dds_WaitSet</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a791e22ae2b5c9a3116426cb2731616bb">dds_ConditionSeq</a> *</td> <td class="paramname"><span class="paramname"><em>attached_conditions</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the list of attached conditions </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>waitset </td></tr>
+<tr><td class="paramname">attached_conditions</td><td>attached conditions</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="gab6e7d3ed8cd486093e42198e3bbb8224" name="gab6e7d3ed8cd486093e42198e3bbb8224"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gab6e7d3ed8cd486093e42198e3bbb8224">◆ </a></span>dds_WaitSet_wait()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_WaitSet_wait </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a84d52e4ac0c3cb84c571eb9f302d175d">dds_WaitSet</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a791e22ae2b5c9a3116426cb2731616bb">dds_ConditionSeq</a> *</td> <td class="paramname"><span class="paramname"><em>active_conditions</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="structdds___duration__t.html">dds_Duration_t</a> *</td> <td class="paramname"><span class="paramname"><em>timeout</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>연결된 Condition이 활성화될 때까지 기다립니다. </p>
+<p>대기를 시작하면 WaitSet이 출력 시퀀스를 비웁니다. 이미 활성화된 Condition이 있으면 즉시 반환합니다. 대기 시간이 0이면 현재 상태만 확인합니다. 같은 WaitSet에서 동시에 대기할 수 있는 스레드는 하나입니다.</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramdir">[in]</td><td class="paramname">self</td><td>대기할 WaitSet입니다. </td></tr>
+<tr><td class="paramdir">[out]</td><td class="paramname">active_conditions</td><td>활성 Condition을 담을 호출자 제공 시퀀스입니다. </td></tr>
+<tr><td class="paramdir">[in]</td><td class="paramname">timeout</td><td>최대 대기 시간입니다.</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="retval"><dt>반환값</dt><dd>
+<table class="retval">
+<tr><td class="paramname">dds_RETCODE_OK</td><td>활성 Condition이 하나 이상 있습니다. </td></tr>
+<tr><td class="paramname">dds_RETCODE_TIMEOUT</td><td>제한 시간 내에 활성화된 Condition이 없어 출력 시퀀스가 비어 있습니다. </td></tr>
+<tr><td class="paramname">dds_RETCODE_PRECONDITION_NOT_MET</td><td>다른 스레드가 같은 WaitSet에서 대기 중입니다. </td></tr>
+<tr><td class="paramname">dds_RETCODE_BAD_PARAMETER</td><td>대기 시간이 유효하지 않습니다. </td></tr>
+<tr><td class="paramname">dds_RETCODE_ERROR</td><td>인자 중 하나가 NULL입니다. </td></tr>
+</table>
+</dd>
+</dl>
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div class="page-nav-panel" id="page-nav">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div class="navpath" id="nav-path"><!-- id is needed for treeview function! -->
+<ul>
+<li class="footer">다음에 의해 생성됨 :  <a href="https://www.doxygen.org/index.html"><img alt="doxygen" class="footer" height="31" src="doxygen.svg" width="104"/></a> 1.18.0 </li>
+</ul>
+</div>
+</body>
+</html>

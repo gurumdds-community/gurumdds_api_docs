@@ -32,7 +32,7 @@
    <div id="projectname">GurumDDS C++ API Reference<span id="projectnumber"> 1.3.2</span>
    </div>
   </td>
- <td class="doc-language-cell"><div class="doc-header-controls"><button aria-pressed="false" class="doc-theme" type="button">다크 모드</button><label class="doc-language"><select aria-label="문서 언어" data-current="1"><option lang="en" value="../en/group__dds__tutorial__idl__example.html">English</option><option lang="en" selected="selected" value="../ko/group__dds__tutorial__idl__example.html">Korean</option></select></label></div></td></tr>
+ <td class="doc-language-cell"><div class="doc-header-controls"><button aria-pressed="false" class="doc-theme" type="button">다크 모드</button><label class="doc-language"><select aria-label="문서 언어" data-current="1"><option lang="en" value="../en/group__dds__tutorial__idl__example.html">English</option><option lang="ko" selected="selected" value="../ko/group__dds__tutorial__idl__example.html">한국어</option></select></label></div></td></tr>
  </tbody>
 </table>
 </div>
@@ -119,10 +119,10 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('group__dds__tu
 <object data="dds-diagram-idl-build-ko.svg" style="pointer-events: none;" type="image/svg+xml"></object>
 <div class="caption">
 IDL 타입에서 애플리케이션까지 빌드</div></div>
-<p>Topic 튜토리얼에서는 저장소 빌드가 생성한 <span class="tt">Hello::Msg</span>를 사용했습니다. 여기서는 필드가 하나인 <span class="tt">Message</span>부터 정의하고, Topic 생성에 필요한 C++ 선언과 타입 지원 코드를 직접 만듭니다.</p>
+<p>Topic 튜토리얼에서는 keyed 예제의 <span class="tt">Hello::Msg</span>를 사용했습니다. 여기서는 필드가 하나인 <span class="tt">Message</span> 타입을 정의하고, Topic 생성에 필요한 C++ 선언과 TypeSupport를 생성합니다. 프로그램은 Topic 이름과 등록 타입 이름을 출력하며 sample을 주고받지는 않습니다.</p>
 <h1 class="doxsection"><a class="anchor" id="dds_tutorial_idl_example_define"></a>
 IDL 타입 정의</h1>
-<p>프로젝트 디렉터리를 만듭니다. 그 안에 <span class="tt">Message.idl</span>을 만들고 다음 타입을 정의하세요.</p>
+<p><span class="tt">doc/tutorials/idl_example</span>을 프로젝트 디렉터리로 사용하거나, 새 디렉터리를 만들어 아래 정의를 <span class="tt">Message.idl</span>로 저장합니다.</p>
 <div class="fragment"><div class="line">module IdlExample</div>
 <div class="line">{</div>
 <div class="line">    <span class="keyword">struct </span>Message</div>
@@ -144,7 +144,7 @@ C++ 타입과 타입 지원 코드 생성</h1>
 </ul>
 <h1 class="doxsection"><a class="anchor" id="dds_tutorial_idl_example_apply"></a>
 생성된 타입을 C++에 적용</h1>
-<p><span class="tt">Message.idl</span>과 같은 디렉터리에 <span class="tt">main.cpp</span>를 만드세요. <span class="tt">MessageTypeSupport.hpp</span>를 포함하고 <span class="tt">Topic</span>의 템플릿 인수로 <span class="tt">IdlExample::Message</span>를 지정합니다.</p>
+<p><span class="tt">main.cpp</span>는 <span class="tt">Message.idl</span>과 같은 디렉터리에 둡니다. <span class="tt">MessageTypeSupport.hpp</span>를 포함하고 <span class="tt">IdlExample::Message</span>를 <span class="tt">Topic</span>의 템플릿 인자로 사용합니다.</p>
 <div class="fragment dds-cpp-code"><div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;exception&gt;</span></span></div>
 <div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;iostream&gt;</span></span></div>
 <div class="line"> </div>
@@ -184,7 +184,7 @@ C++ 타입과 타입 지원 코드 생성</h1>
 <p>배열, 문자열, 시퀀스 예제는 <a class="el" href="group__dds__tutorial__reader.html#dds_tutorial_reader_copy_generated_fields" title="loan 반환 후에도 생성 타입의 필드 사용">loan 반환 후에도 생성 타입의 필드 사용</a> 에 있습니다.</p>
 <h1 class="doxsection"><a class="anchor" id="dds_tutorial_idl_example_cmake"></a>
 CMake 빌드 설정</h1>
-<p>프로젝트 디렉터리에 <span class="tt">CMakeLists.txt</span>를 만드세요. CMake는 빌드 디렉터리에서 GurumIDL을 실행하고 <span class="tt">MessageTypeSupport.cpp</span>와 <span class="tt">main.cpp</span>를 컴파일한 뒤 GurumDDS 라이브러리를 링크합니다.</p>
+<p>프로젝트 디렉터리에 아래 <span class="tt">CMakeLists.txt</span>를 사용합니다. CMake는 빌드 디렉터리에서 GurumIDL을 실행하고, <span class="tt">MessageTypeSupport.cpp</span>를 <span class="tt">main.cpp</span>와 함께 컴파일한 뒤 GurumDDS 라이브러리를 링크합니다.</p>
 <div class="fragment"><div class="line">cmake_minimum_required(VERSION 3.18)</div>
 <div class="line">project(IdlTutorial LANGUAGES CXX)</div>
 <div class="line"> </div>
@@ -224,7 +224,7 @@ CMake 빌드 설정</h1>
 <div class="ttc" id="anamespacedds_html"><div class="ttname"><a href="namespacedds.html">dds</a></div><div class="ttdoc">GurumDDS C++ API의 최상위 네임스페이스</div><div class="ttdef"><b>정의</b> array.hpp:7</div></div>
 </div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="dds_tutorial_idl_example_build"></a>
 빌드 및 실행</h1>
-<p>CMake 3.18 이상과 C++11 컴파일러가 필요합니다. <span class="tt">GURUMDDS_ROOT</span>에는 SDK 설치 경로를, <span class="tt">GURUMDDS_CXX_ROOT</span>에는 C++ 바인딩 설치 경로를 지정하세요. 같은 곳에 설치했다면 두 변수에 같은 경로를 사용합니다.</p>
+<p><span class="tt">CMakeLists.txt</span>가 있는 프로젝트 디렉터리에서 명령을 실행합니다. CMake 3.18 이상과 C++11 컴파일러를 사용합니다. <span class="tt">GURUMDDS_ROOT</span>에 SDK 설치 경로를, <span class="tt">GURUMDDS_CXX_ROOT</span>에 C++ 바인딩 설치 경로를 지정합니다. 두 구성 요소가 같은 경로에 설치돼 있다면 같은 값을 지정합니다.</p>
 <h2 class="doxsection"><a class="anchor" id="dds_tutorial_idl_example_build_linux"></a>
 Linux</h2>
 <p>두 Linux 패키지를 모두 <span class="tt">/usr</span>에 설치했다면 두 경로에 <span class="tt">/usr</span>를 지정합니다. 소스에서 Release로 빌드한 C++ 바인딩을 사용하려면 <span class="tt">cxx</span>에 저장소의 <span class="tt">output</span> 디렉터리를 지정합니다. 로더가 공유 라이브러리를 찾지 못하면 해당 디렉터리를 <span class="tt">LD_LIBRARY_PATH</span>에 추가합니다.</p>

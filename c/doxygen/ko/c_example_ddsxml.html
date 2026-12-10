@@ -1,0 +1,413 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html lang="ko" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta content="text/xhtml;charset=utf-8" http-equiv="Content-Type"/>
+<meta content="IE=11" http-equiv="X-UA-Compatible"/>
+<meta content="Doxygen 1.18.0" name="generator"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>GurumDDS C API Reference: DDS XML</title>
+<link href="gurum-networks-logo.png" rel="icon" type="image/x-icon"/>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script src="codefolding.js" type="text/javascript"></script>
+<script src="clipboard.js" type="text/javascript"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script src="navtreedata.js" type="text/javascript"></script>
+<script src="navtree.js" type="text/javascript"></script>
+<script src="cookie.js" type="text/javascript"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script src="search/searchdata.js" type="text/javascript"></script>
+<script src="search/search.js" type="text/javascript"></script>
+<script src="theme.js" type="text/javascript"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css"/>
+<link href="reference.css" rel="stylesheet" type="text/css"/>
+<link href="../en/c_example_ddsxml.html" hreflang="en" rel="alternate"/><link href="../ko/c_example_ddsxml.html" hreflang="ko" rel="alternate"/><script defer="defer" src="ReferenceUi.js"></script><script defer="defer" src="language.js"></script></head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellpadding="0" cellspacing="0">
+<tbody>
+<tr id="projectrow">
+
+<td id="projectalign">
+<div id="projectname">GurumDDS C API Reference<span id="projectnumber"> 3.2.36</span>
+</div>
+</td>
+<td class="doc-language-cell"><div class="doc-header-controls"><button aria-label="다크 모드" aria-pressed="false" class="doc-theme" type="button"></button><label class="doc-language"><select aria-label="문서 언어" data-current="1"><option lang="en" value="../en/c_example_ddsxml.html">English</option><option lang="ko" selected="selected" value="../ko/c_example_ddsxml.html">한국어</option></select></label></div></td></tr>
+</tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 다음에 의해 생성됨 :  Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script id="doxygen-config" type="application/json">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script src="menudata.js" type="text/javascript"></script>
+<script src="menu.js" type="text/javascript"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+<ul class="sm sm-dox" id="main-menu">
+<li id="searchBoxPos2">
+<div class="MSearchBoxInactive" id="MSearchBox">
+<span class="left">
+<span class="search-icon" id="MSearchSelect"><span class="search-icon-dropdown"></span></span>
+<input accesskey="S" id="MSearchField" placeholder="검색" type="text" value=""/>
+</span><span class="right">
+<a href="javascript:searchBox.CloseResultsWindow()" id="MSearchClose"><div class="close-icon" id="MSearchCloseImg"></div></a>
+</span>
+</div>
+</li>
+</ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div class="ui-resizable side-nav-resizable" id="side-nav">
+<div id="nav-tree">
+<div id="nav-tree-contents">
+<div class="sync" id="nav-sync"></div>
+</div>
+</div>
+<div class="ui-resizable-handle" id="splitbar">
+</div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('c_example_ddsxml.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">로딩중...</div>
+<div class="SRStatus" id="Searching">검색중...</div>
+<div class="SRStatus" id="NoMatches">일치하는것 없음</div>
+</div>
+</div>
+</div>
+</div>
+<div><div class="header">
+<div class="headertitle"><div class="title">DDS XML </div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><p><a class="el" href="c_example_hello.html#c_first_exchange" title="Linux에서 첫 송수신">Linux에서 첫 송수신</a>에서 <span class="tt">example=ddsxml</span>로 바꿔 빌드합니다.</p>
+<p><span class="tt">hello.xml</span>에 타입, domain <span class="tt">10</span>, Topic <span class="tt">HelloTopic</span>, 두 애플리케이션이 정의되어 있어 IDL 생성은 필요 없습니다. 프로그램은 상대 경로를 사용하므로 두 프로세스 모두 <span class="tt">hello.xml</span>이 있는 디렉터리에서 실행합니다. <span class="tt">timeout 30s ./subscriber</span>를 먼저 실행하고 다른 터미널에서 <span class="tt">./publisher</span>를 실행합니다. 수신에 성공하면 Subscriber가 <span class="tt">Data received!</span>, <span class="tt">userId: 0</span>, <span class="tt">message: Hello!</span>를 출력한 뒤 종료합니다. 출력이 없으면 매칭을 확인하기 전에 작업 디렉터리와 XML 읽기 오류부터 확인합니다. 애플리케이션을 만들지 않고 정책만 읽으려면 <a class="el" href="group__c__xml.html#c_xml_qos_profile" title="이름으로 QoS profile 읽기">이름으로 QoS profile 읽기</a>를 참고하세요.</p>
+<p>네이티브 CMake 타깃: <span class="tt">example_ddsxml_publisher</span>, <span class="tt">example_ddsxml_subscriber</span>. 이 타깃을 빌드했다면 XML이 있는 디렉터리에서 경로를 지정해 두 프로그램을 실행하거나 실행 디렉터리에 <span class="tt">hello.xml</span>을 복사합니다.</p>
+<h1 class="doxsection"><a class="anchor" id="c_example_ddsxml_config"></a>
+hello.xml</h1>
+<div class="fragment"><div class="line">&lt;<span class="keywordtype">dds</span>&gt;</div>
+<div class="line">    &lt;<span class="keywordtype">types</span>&gt;</div>
+<div class="line">        &lt;<span class="keywordtype">module</span> <span class="keyword">name</span>=<span class="stringliteral">"Hello"</span>&gt;</div>
+<div class="line">            &lt;<span class="keywordtype">struct</span> <span class="keyword">name</span>=<span class="stringliteral">"Msg"</span>&gt;</div>
+<div class="line">                &lt;<span class="keywordtype">member</span> <span class="keyword">name</span>=<span class="stringliteral">"userId"</span> <span class="keyword">type</span>=<span class="stringliteral">"int32"</span> /&gt;</div>
+<div class="line">                &lt;<span class="keywordtype">member</span> <span class="keyword">name</span>=<span class="stringliteral">"message"</span> <span class="keyword">type</span>=<span class="stringliteral">"string"</span> /&gt;</div>
+<div class="line">            &lt;/<span class="keywordtype">struct</span>&gt;</div>
+<div class="line">        &lt;/<span class="keywordtype">module</span>&gt;</div>
+<div class="line">    &lt;/<span class="keywordtype">types</span>&gt;</div>
+<div class="line"> </div>
+<div class="line">    &lt;<span class="keywordtype">domain_library</span> <span class="keyword">name</span>=<span class="stringliteral">"HelloDomainLibrary"</span>&gt;</div>
+<div class="line">        &lt;<span class="keywordtype">domain</span> <span class="keyword">name</span>=<span class="stringliteral">"HelloDomain"</span> <span class="keyword">domain_id</span>=<span class="stringliteral">"10"</span>&gt;</div>
+<div class="line">            &lt;<span class="keywordtype">register_type</span> <span class="keyword">name</span>=<span class="stringliteral">"Msg"</span> <span class="keyword">type_ref</span>=<span class="stringliteral">"Hello::Msg"</span> /&gt;</div>
+<div class="line">            &lt;<span class="keywordtype">topic</span> <span class="keyword">name</span>=<span class="stringliteral">"HelloTopic"</span> <span class="keyword">register_type_ref</span>=<span class="stringliteral">"Msg"</span> /&gt;</div>
+<div class="line">        &lt;/<span class="keywordtype">domain</span>&gt;</div>
+<div class="line">    &lt;/<span class="keywordtype">domain_library</span>&gt;</div>
+<div class="line"> </div>
+<div class="line">    &lt;<span class="keywordtype">application_library</span> <span class="keyword">name</span>=<span class="stringliteral">"HelloApplicationLibrary"</span>&gt;</div>
+<div class="line"> <span class="comment">&lt;!-- Publisher Application --&gt;</span></div>
+<div class="line">        &lt;<span class="keywordtype">application</span> <span class="keyword">name</span>=<span class="stringliteral">"HelloPublisherApplication"</span>&gt;</div>
+<div class="line">            &lt;<span class="keywordtype">domain_participant</span> <span class="keyword">name</span>=<span class="stringliteral">"HelloPublisherParticipant"</span> <span class="keyword">domain_ref</span>=<span class="stringliteral">"HelloDomainLibrary::HelloDomain"</span>&gt;</div>
+<div class="line">                &lt;<span class="keywordtype">publisher</span> <span class="keyword">name</span>=<span class="stringliteral">"HelloPublisher"</span>&gt;</div>
+<div class="line">                    &lt;<span class="keywordtype">data_writer</span> <span class="keyword">name</span>=<span class="stringliteral">"HelloDataWriter"</span> <span class="keyword">topic_ref</span>=<span class="stringliteral">"HelloTopic"</span>&gt;</div>
+<div class="line">                        &lt;<span class="keywordtype">datawriter_qos</span>&gt;</div>
+<div class="line">                            &lt;<span class="keywordtype">reliability</span>&gt;&lt;<span class="keywordtype">kind</span>&gt;<span class="keyword">RELIABLE_RELIABILITY_QOS</span>&lt;/<span class="keywordtype">kind</span>&gt;&lt;/<span class="keywordtype">reliability</span>&gt;</div>
+<div class="line">                        &lt;/<span class="keywordtype">datawriter_qos</span>&gt;</div>
+<div class="line">                    &lt;/<span class="keywordtype">data_writer</span>&gt;</div>
+<div class="line">                &lt;/<span class="keywordtype">publisher</span>&gt;</div>
+<div class="line">            &lt;/<span class="keywordtype">domain_participant</span>&gt;</div>
+<div class="line">        &lt;/<span class="keywordtype">application</span>&gt;</div>
+<div class="line"> </div>
+<div class="line"> <span class="comment">&lt;!-- Subscriber Application --&gt;</span></div>
+<div class="line">        &lt;<span class="keywordtype">application</span> <span class="keyword">name</span>=<span class="stringliteral">"HelloSubscriberApplication"</span>&gt;</div>
+<div class="line">            &lt;<span class="keywordtype">domain_participant</span> <span class="keyword">name</span>=<span class="stringliteral">"HelloSubscriberParticipant"</span> <span class="keyword">domain_ref</span>=<span class="stringliteral">"HelloDomainLibrary::HelloDomain"</span>&gt;</div>
+<div class="line">                &lt;<span class="keywordtype">subscriber</span> <span class="keyword">name</span>=<span class="stringliteral">"HelloSubscriber"</span>&gt;</div>
+<div class="line">                    &lt;<span class="keywordtype">data_reader</span> <span class="keyword">name</span>=<span class="stringliteral">"HelloDataReader"</span> <span class="keyword">topic_ref</span>=<span class="stringliteral">"HelloTopic"</span>&gt;</div>
+<div class="line">                        &lt;<span class="keywordtype">datareader_qos</span>&gt;</div>
+<div class="line">                            &lt;<span class="keywordtype">reliability</span>&gt;&lt;<span class="keywordtype">kind</span>&gt;<span class="keyword">RELIABLE_RELIABILITY_QOS</span>&lt;/<span class="keywordtype">kind</span>&gt;&lt;/<span class="keywordtype">reliability</span>&gt;</div>
+<div class="line">                        &lt;/<span class="keywordtype">datareader_qos</span>&gt;</div>
+<div class="line">                    &lt;/<span class="keywordtype">data_reader</span>&gt;</div>
+<div class="line">                &lt;/<span class="keywordtype">subscriber</span>&gt;</div>
+<div class="line">            &lt;/<span class="keywordtype">domain_participant</span>&gt;</div>
+<div class="line">        &lt;/<span class="keywordtype">application</span>&gt;</div>
+<div class="line">    &lt;/<span class="keywordtype">application_library</span>&gt;</div>
+<div class="line">&lt;/<span class="keywordtype">dds</span>&gt;</div>
+</div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="c_example_ddsxml_pub"></a>
+Publisher</h1>
+<div class="fragment dds-cpp-code"><div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;string.h&gt;</span></span></div>
+<div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;time.h&gt;</span></span></div>
+<div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;gurumdds/dcps.h&gt;</span></span></div>
+<div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;gurumdds/typesupport.h&gt;</span></span></div>
+<div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;gurumdds/xml.h&gt;</span></span></div>
+<div class="line"> </div>
+<div class="line"><span class="keywordtype"><span data-cpp-color="keyword">int</span></span> <span data-cpp-color="function">main</span><span data-cpp-color="punctuation">(</span><span class="keywordtype"><span data-cpp-color="keyword">int</span></span> <span data-cpp-color="parameter">argc</span><span data-cpp-color="punctuation">,</span> <span class="keywordtype"><span data-cpp-color="keyword">char</span></span><span data-cpp-color="punctuation">**</span> <span data-cpp-color="parameter">argv</span><span data-cpp-color="punctuation">)</span> <span data-cpp-color="punctuation">{</span></div>
+<div class="line"> <a class="code hl_typedef" href="dcps_8h.html#a1e1bca3a54fdec79250ca161021d8b65"><span data-cpp-color="type">dds_DomainParticipantFactory</span></a><span data-cpp-color="punctuation">*</span> <span data-cpp-color="local">dpf</span> <span data-cpp-color="punctuation">=</span> <a class="code hl_function" href="group__c__domain.html#ga31983f682e1972fd6c0dd4a7fe385d62"><span data-cpp-color="function">dds_DomainParticipantFactory_get_instance</span></a><span data-cpp-color="punctuation">();</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">if</span></span><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">dpf</span> <span data-cpp-color="punctuation">==</span> <span data-cpp-color="macro">NULL</span><span data-cpp-color="punctuation">)</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <span data-cpp-color="number">1</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"> </div>
+<div class="line"> <span class="comment"><span data-cpp-color="comment">// Initialize DDS application. an entities of DDS application is auto-configured as a defined XML.</span></span></div>
+<div class="line"> <span class="comment"><span data-cpp-color="comment">// Configured entities can be imported with a specified name within a defined XML.</span></span></div>
+<div class="line"> <a class="code hl_typedef" href="dcps_8h.html#ae4f7a81b1442db057413d98c4d45a8e5"><span data-cpp-color="type">dds_InstanceHandleSeq</span></a><span data-cpp-color="punctuation">*</span> <span data-cpp-color="local">participants</span> <span data-cpp-color="punctuation">=</span> <a class="code hl_function" href="group__c__xml.html#ga2496fdb7abaafa5435585fa2e077bdff"><span data-cpp-color="function">dds_xml_Application_create</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">dpf</span><span data-cpp-color="punctuation">,</span> <span class="stringliteral"><span data-cpp-color="string">"hello.xml"</span></span><span data-cpp-color="punctuation">,</span> <span class="stringliteral"><span data-cpp-color="string">"HelloApplicationLibrary::HelloPublisherApplication"</span></span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">if</span></span><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">participants</span> <span data-cpp-color="punctuation">==</span> <span data-cpp-color="macro">NULL</span><span data-cpp-color="punctuation">)</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <span data-cpp-color="number">2</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"> </div>
+<div class="line"> <a class="code hl_typedef" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71"><span data-cpp-color="type">dds_DomainParticipant</span></a><span data-cpp-color="punctuation">*</span> <span data-cpp-color="local">participant</span> <span data-cpp-color="punctuation">=</span> <span data-cpp-color="punctuation">(</span><a class="code hl_typedef" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71"><span data-cpp-color="type">dds_DomainParticipant</span></a><span data-cpp-color="punctuation">*)</span><a class="code hl_function" href="dcps_8h.html#a910883a957d09ac3d3c6b6c442713a25"><span data-cpp-color="function">dds_InstanceHandleSeq_get</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">participants</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="number">0</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">if</span></span><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">participant</span> <span data-cpp-color="punctuation">==</span> <span data-cpp-color="macro">NULL</span><span data-cpp-color="punctuation">)</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <span data-cpp-color="number">3</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"> </div>
+<div class="line"> <a class="code hl_typedef" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0"><span data-cpp-color="type">dds_Publisher</span></a><span data-cpp-color="punctuation">*</span> <span data-cpp-color="local">publisher</span> <span data-cpp-color="punctuation">=</span> <a class="code hl_function" href="group__c__extensions.html#gaaf6b423a703ca4530993720943fd84bc"><span data-cpp-color="function">dds_DomainParticipant_get_contained_publisher_by_name</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">participant</span><span data-cpp-color="punctuation">,</span> <span class="stringliteral"><span data-cpp-color="string">"HelloPublisher"</span></span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">if</span></span><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">publisher</span> <span data-cpp-color="punctuation">==</span> <span data-cpp-color="macro">NULL</span><span data-cpp-color="punctuation">)</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <span data-cpp-color="number">4</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"> </div>
+<div class="line"> <a class="code hl_typedef" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a"><span data-cpp-color="type">dds_DataWriter</span></a><span data-cpp-color="punctuation">*</span> <span data-cpp-color="local">datawriter</span> <span data-cpp-color="punctuation">=</span> <a class="code hl_function" href="group__c__extensions.html#ga997a3566b96183ea478ff777d57a7ef7"><span data-cpp-color="function">dds_Publisher_get_contained_datawriter_by_name</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">publisher</span><span data-cpp-color="punctuation">,</span> <span class="stringliteral"><span data-cpp-color="string">"HelloDataWriter"</span></span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">if</span></span><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">datawriter</span> <span data-cpp-color="punctuation">==</span> <span data-cpp-color="macro">NULL</span><span data-cpp-color="punctuation">)</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <span data-cpp-color="number">5</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"> </div>
+<div class="line"> <a class="code hl_typedef" href="dcps_8h.html#a1acc9b2be1dc23d2e2d02d4a2e81292d"><span data-cpp-color="type">dds_DynamicDataFactory</span></a><span data-cpp-color="punctuation">*</span> <span data-cpp-color="local">ddf</span> <span data-cpp-color="punctuation">=</span> <a class="code hl_function" href="dcps_8h.html#a1e4176e09ca8cd692f3732175abaeca0"><span data-cpp-color="function">dds_DynamicDataFactory_get_instance</span></a><span data-cpp-color="punctuation">();</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">if</span></span><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">ddf</span> <span data-cpp-color="punctuation">==</span> <span data-cpp-color="macro">NULL</span><span data-cpp-color="punctuation">)</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <span data-cpp-color="number">6</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"> </div>
+<div class="line"> <a class="code hl_typedef" href="dcps_8h.html#a6934b207234e2dd818c3e836c8b54d4a"><span data-cpp-color="type">dds_DynamicTypeSupport</span></a><span data-cpp-color="punctuation">*</span> <span data-cpp-color="local">typesupport</span> <span data-cpp-color="punctuation">=</span> <span data-cpp-color="punctuation">(</span><a class="code hl_typedef" href="dcps_8h.html#a6934b207234e2dd818c3e836c8b54d4a"><span data-cpp-color="type">dds_DynamicTypeSupport</span></a><span data-cpp-color="punctuation">*)</span><a class="code hl_function" href="group__c__extensions.html#ga1dd9844202ca4844670711ddb32b829d"><span data-cpp-color="function">dds_DataWriter_get_typesupport</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">datawriter</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">if</span></span><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">typesupport</span> <span data-cpp-color="punctuation">==</span> <span data-cpp-color="macro">NULL</span><span data-cpp-color="punctuation">)</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <span data-cpp-color="number">7</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"> </div>
+<div class="line"> <a class="code hl_typedef" href="dcps_8h.html#a39144d8c689f6021d54192715b4ae892"><span data-cpp-color="type">dds_DynamicType</span></a><span data-cpp-color="punctuation">*</span> <span data-cpp-color="local">type</span> <span data-cpp-color="punctuation">=</span> <a class="code hl_function" href="group__c__extensions.html#ga1aa986d9fd92c414d88a2e36ec8b5581"><span data-cpp-color="function">dds_DynamicTypeSupport_get_dynamictype</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">typesupport</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">if</span></span><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">type</span> <span data-cpp-color="punctuation">==</span> <span data-cpp-color="macro">NULL</span><span data-cpp-color="punctuation">)</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <span data-cpp-color="number">8</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"> </div>
+<div class="line"> <a class="code hl_typedef" href="dcps_8h.html#a752fdeb161da99dda7805299e2277018"><span data-cpp-color="type">dds_DynamicData</span></a><span data-cpp-color="punctuation">*</span> <span data-cpp-color="local">sample</span> <span data-cpp-color="punctuation">=</span> <a class="code hl_function" href="dcps_8h.html#af4b42bf6ac8fbebb93479397ebe97e6b"><span data-cpp-color="function">dds_DynamicDataFactory_create_data</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">ddf</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="local">type</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">if</span></span><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">sample</span> <span data-cpp-color="punctuation">==</span> <span data-cpp-color="macro">NULL</span><span data-cpp-color="punctuation">)</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <span data-cpp-color="number">9</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"> </div>
+<div class="line"> <a class="code hl_typedef" href="dcps_8h.html#a12534962a8b8227a963309af7564cc46"><span data-cpp-color="type">dds_MemberId_t</span></a> <span data-cpp-color="local">userId_id</span> <span data-cpp-color="punctuation">=</span> <a class="code hl_function" href="dcps_8h.html#a9e34c0ebeccdfbef30cd404cd057befb"><span data-cpp-color="function">dds_DynamicData_get_member_id_by_name</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">sample</span><span data-cpp-color="punctuation">,</span> <span class="stringliteral"><span data-cpp-color="string">"userId"</span></span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">if</span></span><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">userId_id</span> <span data-cpp-color="punctuation">==</span> <a class="code hl_define" href="dcps_8h.html#a0e7dfeafdfec4e9c51f021629b0db03d"><span data-cpp-color="macro">dds_MEMBER_ID_INVALID</span></a><span data-cpp-color="punctuation">)</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <span data-cpp-color="number">10</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"> </div>
+<div class="line"> <a class="code hl_typedef" href="dcps_8h.html#a12534962a8b8227a963309af7564cc46"><span data-cpp-color="type">dds_MemberId_t</span></a> <span data-cpp-color="local">message_id</span> <span data-cpp-color="punctuation">=</span> <a class="code hl_function" href="dcps_8h.html#a9e34c0ebeccdfbef30cd404cd057befb"><span data-cpp-color="function">dds_DynamicData_get_member_id_by_name</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">sample</span><span data-cpp-color="punctuation">,</span> <span class="stringliteral"><span data-cpp-color="string">"message"</span></span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">if</span></span><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">message_id</span> <span data-cpp-color="punctuation">==</span> <a class="code hl_define" href="dcps_8h.html#a0e7dfeafdfec4e9c51f021629b0db03d"><span data-cpp-color="macro">dds_MEMBER_ID_INVALID</span></a><span data-cpp-color="punctuation">)</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <span data-cpp-color="number">11</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"> </div>
+<div class="line"> <a class="code hl_typedef" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1"><span data-cpp-color="type">dds_ReturnCode_t</span></a> <span data-cpp-color="local">ret</span> <span data-cpp-color="punctuation">=</span> <a class="code hl_function" href="dcps_8h.html#aed0cd5e331c69f2048d5569b2f321e28"><span data-cpp-color="function">dds_DynamicData_set_int32_value</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">sample</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="local">userId_id</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="number">0</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">if</span></span><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">ret</span> <span data-cpp-color="punctuation">!=</span> <a class="code hl_define" href="dcps_8h.html#af1b57418d05eb3a4ec985ea00295c523"><span data-cpp-color="macro">dds_RETCODE_OK</span></a><span data-cpp-color="punctuation">)</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <span data-cpp-color="number">12</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"> </div>
+<div class="line">    <span data-cpp-color="local">ret</span> <span data-cpp-color="punctuation">=</span> <a class="code hl_function" href="dcps_8h.html#a41406e053f9d2be68a5964ad4a873619"><span data-cpp-color="function">dds_DynamicData_set_string_value</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">sample</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="local">message_id</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="function">strdup</span><span data-cpp-color="punctuation">(</span><span class="stringliteral"><span data-cpp-color="string">"Hello!"</span></span><span data-cpp-color="punctuation">));</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">if</span></span><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">ret</span> <span data-cpp-color="punctuation">!=</span> <a class="code hl_define" href="dcps_8h.html#af1b57418d05eb3a4ec985ea00295c523"><span data-cpp-color="macro">dds_RETCODE_OK</span></a><span data-cpp-color="punctuation">)</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <span data-cpp-color="number">13</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"> </div>
+<div class="line"> <a class="code hl_struct" href="structdds___time__t.html"><span data-cpp-color="type">dds_Time_t</span></a> <span data-cpp-color="local">delay</span> <span data-cpp-color="punctuation">=</span> <span data-cpp-color="punctuation">{</span> <span data-cpp-color="number">1</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="number">500</span> <span data-cpp-color="punctuation">*</span> <span data-cpp-color="number">1000</span> <span data-cpp-color="punctuation">*</span> <span data-cpp-color="number">1000</span> <span data-cpp-color="punctuation">};</span></div>
+<div class="line"> <a class="code hl_function" href="group__c__extensions.html#ga287867870471bb06d1ab0e40014e425f"><span data-cpp-color="function">dds_Time_sleep</span></a><span data-cpp-color="punctuation">(&amp;</span><span data-cpp-color="local">delay</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"> </div>
+<div class="line"> <span class="comment"><span data-cpp-color="comment">// Publish the sample.</span></span></div>
+<div class="line">    <span data-cpp-color="local">ret</span> <span data-cpp-color="punctuation">=</span> <a class="code hl_function" href="dcps_8h.html#a831e7117c49893312ca1bd69db0a6316"><span data-cpp-color="function">dds_DynamicDataWriter_write</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">datawriter</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="local">sample</span><span data-cpp-color="punctuation">,</span> <a class="code hl_define" href="dcps_8h.html#a601bb077c4054082bf7bb2314b5c413d"><span data-cpp-color="macro">dds_HANDLE_NIL</span></a><span data-cpp-color="punctuation">);</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">if</span></span><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">ret</span> <span data-cpp-color="punctuation">!=</span> <a class="code hl_define" href="dcps_8h.html#af1b57418d05eb3a4ec985ea00295c523"><span data-cpp-color="macro">dds_RETCODE_OK</span></a><span data-cpp-color="punctuation">)</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <span data-cpp-color="number">14</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"> </div>
+<div class="line"> <a class="code hl_function" href="group__c__extensions.html#ga287867870471bb06d1ab0e40014e425f"><span data-cpp-color="function">dds_Time_sleep</span></a><span data-cpp-color="punctuation">(&amp;</span><span data-cpp-color="local">delay</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"> </div>
+<div class="line"> <a class="code hl_function" href="dcps_8h.html#a8253026776a75e7447f7eb2f8eb07c1c"><span data-cpp-color="function">dds_DynamicDataFactory_delete_data</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">ddf</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="local">sample</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"> <a class="code hl_function" href="dcps_8h.html#a9c548ff05fa6d6d2e84256fb1f1df50b"><span data-cpp-color="function">dds_InstanceHandleSeq_delete</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">participants</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"> </div>
+<div class="line"> <span class="comment"><span data-cpp-color="comment">// Terminate the GurumDDS middleware.</span></span></div>
+<div class="line"> <span class="comment"><span data-cpp-color="comment">// This API will send a messages that left a communication.</span></span></div>
+<div class="line"> <span class="comment"><span data-cpp-color="comment">// And Dispose of any resources you used in the GurumDDS.</span></span></div>
+<div class="line"> <a class="code hl_function" href="group__c__domain.html#ga78251eb2c0a554413e2cbe7f433b733e"><span data-cpp-color="function">dds_DomainParticipantFactory_shutdown</span></a><span data-cpp-color="punctuation">();</span></div>
+<div class="line"> </div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <span data-cpp-color="number">0</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"><span data-cpp-color="punctuation">}</span></div>
+<div class="ttc" id="adcps_8h_html_a0e7dfeafdfec4e9c51f021629b0db03d"><div class="ttname"><a href="dcps_8h.html#a0e7dfeafdfec4e9c51f021629b0db03d">dds_MEMBER_ID_INVALID</a></div><div class="ttdeci">#define dds_MEMBER_ID_INVALID</div><div class="ttdef"><b>정의</b> dcps.h:3523</div></div>
+<div class="ttc" id="adcps_8h_html_a12534962a8b8227a963309af7564cc46"><div class="ttname"><a href="dcps_8h.html#a12534962a8b8227a963309af7564cc46">dds_MemberId_t</a></div><div class="ttdeci">uint32_t dds_MemberId_t</div><div class="ttdef"><b>정의</b> dcps.h:3520</div></div>
+<div class="ttc" id="adcps_8h_html_a1acc9b2be1dc23d2e2d02d4a2e81292d"><div class="ttname"><a href="dcps_8h.html#a1acc9b2be1dc23d2e2d02d4a2e81292d">dds_DynamicDataFactory</a></div><div class="ttdeci">struct _dds_DynamicDataFactory dds_DynamicDataFactory</div><div class="ttdef"><b>정의</b> dcps.h:3435</div></div>
+<div class="ttc" id="adcps_8h_html_a1c51b7613fc6223d8a349b4a9a369ad0"><div class="ttname"><a href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a></div><div class="ttdeci">struct _dds_Publisher dds_Publisher</div><div class="ttdoc">Publisher is the object responsible for the actual dissemination of publications</div><div class="ttdef"><b>정의</b> dcps.h:311</div></div>
+<div class="ttc" id="adcps_8h_html_a1e1bca3a54fdec79250ca161021d8b65"><div class="ttname"><a href="dcps_8h.html#a1e1bca3a54fdec79250ca161021d8b65">dds_DomainParticipantFactory</a></div><div class="ttdeci">struct _dds_DomainParticipantFactory dds_DomainParticipantFactory</div><div class="ttdoc">DomainParticipantFactory allow the creation and destruction of DomainParticipant objects.</div><div class="ttdef"><b>정의</b> dcps.h:1913</div></div>
+<div class="ttc" id="adcps_8h_html_a1e4176e09ca8cd692f3732175abaeca0"><div class="ttname"><a href="dcps_8h.html#a1e4176e09ca8cd692f3732175abaeca0">dds_DynamicDataFactory_get_instance</a></div><div class="ttdeci">dds_DynamicDataFactory * dds_DynamicDataFactory_get_instance()</div><div class="ttdoc">Return a DynamicDataFactory singleton.</div></div>
+<div class="ttc" id="adcps_8h_html_a202022e275e53ac7b1b40824fb55ed71"><div class="ttname"><a href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a></div><div class="ttdeci">struct _dds_DomainParticipant dds_DomainParticipant</div><div class="ttdoc">DomainParticipant represents the participation of the application on a communication plane</div><div class="ttdef"><b>정의</b> dcps.h:1390</div></div>
+<div class="ttc" id="adcps_8h_html_a39144d8c689f6021d54192715b4ae892"><div class="ttname"><a href="dcps_8h.html#a39144d8c689f6021d54192715b4ae892">dds_DynamicType</a></div><div class="ttdeci">struct _dds_DynamicType dds_DynamicType</div><div class="ttdef"><b>정의</b> dcps.h:3431</div></div>
+<div class="ttc" id="adcps_8h_html_a41406e053f9d2be68a5964ad4a873619"><div class="ttname"><a href="dcps_8h.html#a41406e053f9d2be68a5964ad4a873619">dds_DynamicData_set_string_value</a></div><div class="ttdeci">dds_ReturnCode_t dds_DynamicData_set_string_value(dds_DynamicData *self, dds_MemberId_t id, char *value)</div></div>
+<div class="ttc" id="adcps_8h_html_a601bb077c4054082bf7bb2314b5c413d"><div class="ttname"><a href="dcps_8h.html#a601bb077c4054082bf7bb2314b5c413d">dds_HANDLE_NIL</a></div><div class="ttdeci">#define dds_HANDLE_NIL</div><div class="ttdef"><b>정의</b> dcps.h:130</div></div>
+<div class="ttc" id="adcps_8h_html_a6934b207234e2dd818c3e836c8b54d4a"><div class="ttname"><a href="dcps_8h.html#a6934b207234e2dd818c3e836c8b54d4a">dds_DynamicTypeSupport</a></div><div class="ttdeci">struct _dds_DynamicTypeSupport dds_DynamicTypeSupport</div><div class="ttdef"><b>정의</b> dcps.h:3433</div></div>
+<div class="ttc" id="adcps_8h_html_a752fdeb161da99dda7805299e2277018"><div class="ttname"><a href="dcps_8h.html#a752fdeb161da99dda7805299e2277018">dds_DynamicData</a></div><div class="ttdeci">struct _dds_DynamicData dds_DynamicData</div><div class="ttdef"><b>정의</b> dcps.h:3436</div></div>
+<div class="ttc" id="adcps_8h_html_a8253026776a75e7447f7eb2f8eb07c1c"><div class="ttname"><a href="dcps_8h.html#a8253026776a75e7447f7eb2f8eb07c1c">dds_DynamicDataFactory_delete_data</a></div><div class="ttdeci">dds_ReturnCode_t dds_DynamicDataFactory_delete_data(dds_DynamicDataFactory *self, dds_DynamicData *data)</div><div class="ttdoc">Dispose of a data sample, reclaiming any associated resources.</div></div>
+<div class="ttc" id="adcps_8h_html_a831e7117c49893312ca1bd69db0a6316"><div class="ttname"><a href="dcps_8h.html#a831e7117c49893312ca1bd69db0a6316">dds_DynamicDataWriter_write</a></div><div class="ttdeci">dds_ReturnCode_t dds_DynamicDataWriter_write(dds_DataWriter *self, const dds_DynamicData *instance_data, dds_InstanceHandle_t handle)</div></div>
+<div class="ttc" id="adcps_8h_html_a8676975ab115c06d348823d543db5ae1"><div class="ttname"><a href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a></div><div class="ttdeci">int32_t dds_ReturnCode_t</div><div class="ttdef"><b>정의</b> dcps.h:87</div></div>
+<div class="ttc" id="adcps_8h_html_a910883a957d09ac3d3c6b6c442713a25"><div class="ttname"><a href="dcps_8h.html#a910883a957d09ac3d3c6b6c442713a25">dds_InstanceHandleSeq_get</a></div><div class="ttdeci">dds_InstanceHandle_t dds_InstanceHandleSeq_get(dds_InstanceHandleSeq *sequence, uint32_t index)</div><div class="ttdoc">Get an item from InstanceHandle sequence</div></div>
+<div class="ttc" id="adcps_8h_html_a9c548ff05fa6d6d2e84256fb1f1df50b"><div class="ttname"><a href="dcps_8h.html#a9c548ff05fa6d6d2e84256fb1f1df50b">dds_InstanceHandleSeq_delete</a></div><div class="ttdeci">void dds_InstanceHandleSeq_delete(dds_InstanceHandleSeq *sequence)</div><div class="ttdoc">Delete InstanceHandle sequence</div></div>
+<div class="ttc" id="adcps_8h_html_a9e34c0ebeccdfbef30cd404cd057befb"><div class="ttname"><a href="dcps_8h.html#a9e34c0ebeccdfbef30cd404cd057befb">dds_DynamicData_get_member_id_by_name</a></div><div class="ttdeci">dds_MemberId_t dds_DynamicData_get_member_id_by_name(dds_DynamicData *self, const char *name)</div><div class="ttdoc">Return ID of the member indicated by the given name.</div></div>
+<div class="ttc" id="adcps_8h_html_ae4f7a81b1442db057413d98c4d45a8e5"><div class="ttname"><a href="dcps_8h.html#ae4f7a81b1442db057413d98c4d45a8e5">dds_InstanceHandleSeq</a></div><div class="ttdeci">struct dds_InstanceHandleSeq dds_InstanceHandleSeq</div><div class="ttdef"><b>정의</b> dcps.h:68</div></div>
+<div class="ttc" id="adcps_8h_html_aed0cd5e331c69f2048d5569b2f321e28"><div class="ttname"><a href="dcps_8h.html#aed0cd5e331c69f2048d5569b2f321e28">dds_DynamicData_set_int32_value</a></div><div class="ttdeci">dds_ReturnCode_t dds_DynamicData_set_int32_value(dds_DynamicData *self, dds_MemberId_t id, int32_t value)</div></div>
+<div class="ttc" id="adcps_8h_html_aef050d156bdedb8420512d768ee2056a"><div class="ttname"><a href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a></div><div class="ttdeci">struct _dds_DataWriter dds_DataWriter</div><div class="ttdoc">DataWriter allows the application to set the value of the data to be published under a given Topic</div><div class="ttdef"><b>정의</b> dcps.h:314</div></div>
+<div class="ttc" id="adcps_8h_html_af1b57418d05eb3a4ec985ea00295c523"><div class="ttname"><a href="dcps_8h.html#af1b57418d05eb3a4ec985ea00295c523">dds_RETCODE_OK</a></div><div class="ttdeci">#define dds_RETCODE_OK</div><div class="ttdef"><b>정의</b> dcps.h:157</div></div>
+<div class="ttc" id="adcps_8h_html_af4b42bf6ac8fbebb93479397ebe97e6b"><div class="ttname"><a href="dcps_8h.html#af4b42bf6ac8fbebb93479397ebe97e6b">dds_DynamicDataFactory_create_data</a></div><div class="ttdeci">dds_DynamicData * dds_DynamicDataFactory_create_data(dds_DynamicDataFactory *self, const dds_DynamicType *type)</div><div class="ttdoc">Create and return a new data sample.</div></div>
+<div class="ttc" id="agroup__c__domain_html_ga31983f682e1972fd6c0dd4a7fe385d62"><div class="ttname"><a href="group__c__domain.html#ga31983f682e1972fd6c0dd4a7fe385d62">dds_DomainParticipantFactory_get_instance</a></div><div class="ttdeci">dds_DomainParticipantFactory * dds_DomainParticipantFactory_get_instance(void)</div><div class="ttdoc">Returns the DomainParticipantFactory singleton</div></div>
+<div class="ttc" id="agroup__c__domain_html_ga78251eb2c0a554413e2cbe7f433b733e"><div class="ttname"><a href="group__c__domain.html#ga78251eb2c0a554413e2cbe7f433b733e">dds_DomainParticipantFactory_shutdown</a></div><div class="ttdeci">void dds_DomainParticipantFactory_shutdown(void)</div><div class="ttdoc">Explicitly releases all of data, entities, and system resources that used by service</div></div>
+<div class="ttc" id="agroup__c__extensions_html_ga1aa986d9fd92c414d88a2e36ec8b5581"><div class="ttname"><a href="group__c__extensions.html#ga1aa986d9fd92c414d88a2e36ec8b5581">dds_DynamicTypeSupport_get_dynamictype</a></div><div class="ttdeci">dds_DynamicType * dds_DynamicTypeSupport_get_dynamictype(dds_DynamicTypeSupport *self)</div><div class="ttdoc">Get DynamicType</div></div>
+<div class="ttc" id="agroup__c__extensions_html_ga1dd9844202ca4844670711ddb32b829d"><div class="ttname"><a href="group__c__extensions.html#ga1dd9844202ca4844670711ddb32b829d">dds_DataWriter_get_typesupport</a></div><div class="ttdeci">dds_TypeSupport * dds_DataWriter_get_typesupport(dds_DataWriter *self)</div><div class="ttdoc">Returns the typesupport of the datawriter</div></div>
+<div class="ttc" id="agroup__c__extensions_html_ga287867870471bb06d1ab0e40014e425f"><div class="ttname"><a href="group__c__extensions.html#ga287867870471bb06d1ab0e40014e425f">dds_Time_sleep</a></div><div class="ttdeci">void dds_Time_sleep(const dds_Time_t *sleep_time)</div><div class="ttdoc">Sleep the current thread by the given amount of time</div></div>
+<div class="ttc" id="agroup__c__extensions_html_ga997a3566b96183ea478ff777d57a7ef7"><div class="ttname"><a href="group__c__extensions.html#ga997a3566b96183ea478ff777d57a7ef7">dds_Publisher_get_contained_datawriter_by_name</a></div><div class="ttdeci">dds_DataWriter * dds_Publisher_get_contained_datawriter_by_name(dds_Publisher *self, char *name)</div><div class="ttdoc">Returns the datawriter with the given name</div></div>
+<div class="ttc" id="agroup__c__extensions_html_gaaf6b423a703ca4530993720943fd84bc"><div class="ttname"><a href="group__c__extensions.html#gaaf6b423a703ca4530993720943fd84bc">dds_DomainParticipant_get_contained_publisher_by_name</a></div><div class="ttdeci">dds_Publisher * dds_DomainParticipant_get_contained_publisher_by_name(dds_DomainParticipant *self, char *name)</div><div class="ttdoc">Returns the publisher with the given name</div></div>
+<div class="ttc" id="agroup__c__xml_html_ga2496fdb7abaafa5435585fa2e077bdff"><div class="ttname"><a href="group__c__xml.html#ga2496fdb7abaafa5435585fa2e077bdff">dds_xml_Application_create</a></div><div class="ttdeci">dds_InstanceHandleSeq * dds_xml_Application_create(dds_DomainParticipantFactory *dpf, const char *xml_path, const char *name_expr)</div><div class="ttdoc">Create DDS XML Application Context</div></div>
+<div class="ttc" id="astructdds___time__t_html"><div class="ttname"><a href="structdds___time__t.html">dds_Time_t</a></div><div class="ttdef"><b>정의</b> dcps.h:96</div></div>
+</div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="c_example_ddsxml_sub"></a>
+Subscriber</h1>
+<div class="fragment dds-cpp-code"><div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;stdio.h&gt;</span></span></div>
+<div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;string.h&gt;</span></span></div>
+<div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;time.h&gt;</span></span></div>
+<div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;gurumdds/dcps.h&gt;</span></span></div>
+<div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;gurumdds/typesupport.h&gt;</span></span></div>
+<div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;gurumdds/xml.h&gt;</span></span></div>
+<div class="line"> </div>
+<div class="line"><span class="keywordtype"><span data-cpp-color="keyword">int</span></span> <span data-cpp-color="function">main</span><span data-cpp-color="punctuation">(</span><span class="keywordtype"><span data-cpp-color="keyword">int</span></span> <span data-cpp-color="parameter">argc</span><span data-cpp-color="punctuation">,</span> <span class="keywordtype"><span data-cpp-color="keyword">char</span></span><span data-cpp-color="punctuation">**</span> <span data-cpp-color="parameter">argv</span><span data-cpp-color="punctuation">)</span> <span data-cpp-color="punctuation">{</span></div>
+<div class="line"> <a class="code hl_typedef" href="dcps_8h.html#a1e1bca3a54fdec79250ca161021d8b65"><span data-cpp-color="type">dds_DomainParticipantFactory</span></a><span data-cpp-color="punctuation">*</span> <span data-cpp-color="local">dpf</span> <span data-cpp-color="punctuation">=</span> <a class="code hl_function" href="group__c__domain.html#ga31983f682e1972fd6c0dd4a7fe385d62"><span data-cpp-color="function">dds_DomainParticipantFactory_get_instance</span></a><span data-cpp-color="punctuation">();</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">if</span></span><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">dpf</span> <span data-cpp-color="punctuation">==</span> <span data-cpp-color="macro">NULL</span><span data-cpp-color="punctuation">)</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <span data-cpp-color="number">1</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"> </div>
+<div class="line"> <span class="comment"><span data-cpp-color="comment">// Initialize DDS application. an entities of DDS application is auto-configured as a defined XML.</span></span></div>
+<div class="line"> <span class="comment"><span data-cpp-color="comment">// Configured entities can be imported with a specified name within a defined XML.</span></span></div>
+<div class="line"> <a class="code hl_typedef" href="dcps_8h.html#ae4f7a81b1442db057413d98c4d45a8e5"><span data-cpp-color="type">dds_InstanceHandleSeq</span></a><span data-cpp-color="punctuation">*</span> <span data-cpp-color="local">participants</span> <span data-cpp-color="punctuation">=</span> <a class="code hl_function" href="group__c__xml.html#ga2496fdb7abaafa5435585fa2e077bdff"><span data-cpp-color="function">dds_xml_Application_create</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">dpf</span><span data-cpp-color="punctuation">,</span> <span class="stringliteral"><span data-cpp-color="string">"hello.xml"</span></span><span data-cpp-color="punctuation">,</span> <span class="stringliteral"><span data-cpp-color="string">"HelloApplicationLibrary::HelloSubscriberApplication"</span></span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">if</span></span><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">participants</span> <span data-cpp-color="punctuation">==</span> <span data-cpp-color="macro">NULL</span><span data-cpp-color="punctuation">)</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <span data-cpp-color="number">2</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"> </div>
+<div class="line"> <a class="code hl_typedef" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71"><span data-cpp-color="type">dds_DomainParticipant</span></a><span data-cpp-color="punctuation">*</span> <span data-cpp-color="local">participant</span> <span data-cpp-color="punctuation">=</span> <span data-cpp-color="punctuation">(</span><a class="code hl_typedef" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71"><span data-cpp-color="type">dds_DomainParticipant</span></a><span data-cpp-color="punctuation">*)</span><a class="code hl_function" href="dcps_8h.html#a910883a957d09ac3d3c6b6c442713a25"><span data-cpp-color="function">dds_InstanceHandleSeq_get</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">participants</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="number">0</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">if</span></span><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">participant</span> <span data-cpp-color="punctuation">==</span> <span data-cpp-color="macro">NULL</span><span data-cpp-color="punctuation">)</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <span data-cpp-color="number">3</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"> </div>
+<div class="line"> <a class="code hl_typedef" href="dcps_8h.html#a9d9aee711d083c809fd118fd18837639"><span data-cpp-color="type">dds_Subscriber</span></a><span data-cpp-color="punctuation">*</span> <span data-cpp-color="local">subscriber</span> <span data-cpp-color="punctuation">=</span> <a class="code hl_function" href="group__c__extensions.html#gaf8c2471d0085560ddc9c28234748f347"><span data-cpp-color="function">dds_DomainParticipant_get_contained_subscriber_by_name</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">participant</span><span data-cpp-color="punctuation">,</span> <span class="stringliteral"><span data-cpp-color="string">"HelloSubscriber"</span></span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">if</span></span><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">subscriber</span> <span data-cpp-color="punctuation">==</span> <span data-cpp-color="macro">NULL</span><span data-cpp-color="punctuation">)</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <span data-cpp-color="number">4</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"> </div>
+<div class="line"> <a class="code hl_typedef" href="dcps_8h.html#a2461629f0e081c38b7a2931bf76b6750"><span data-cpp-color="type">dds_DataReader</span></a><span data-cpp-color="punctuation">*</span> <span data-cpp-color="local">datareader</span> <span data-cpp-color="punctuation">=</span> <a class="code hl_function" href="group__c__extensions.html#ga92877c101f0f9c360c1f250b4bc535fc"><span data-cpp-color="function">dds_Subscriber_get_contained_datareader_by_name</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">subscriber</span><span data-cpp-color="punctuation">,</span> <span class="stringliteral"><span data-cpp-color="string">"HelloDataReader"</span></span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">if</span></span><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">datareader</span> <span data-cpp-color="punctuation">==</span> <span data-cpp-color="macro">NULL</span><span data-cpp-color="punctuation">)</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <span data-cpp-color="number">5</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"> </div>
+<div class="line"> <a class="code hl_typedef" href="dcps_8h.html#a8c1e91c88996f0c1cae41043a4225555"><span data-cpp-color="type">dds_DynamicDataSeq</span></a><span data-cpp-color="punctuation">*</span> <span data-cpp-color="local">samples</span> <span data-cpp-color="punctuation">=</span> <a class="code hl_function" href="dcps_8h.html#a1d197b5bd6a3e1d3efc435a2e31861e8"><span data-cpp-color="function">dds_DynamicDataSeq_create</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="number">8</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">if</span></span><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">samples</span> <span data-cpp-color="punctuation">==</span> <span data-cpp-color="macro">NULL</span><span data-cpp-color="punctuation">)</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <span data-cpp-color="number">6</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"> </div>
+<div class="line"> <a class="code hl_typedef" href="dcps_8h.html#ac041f7aa77750ce3bc81646c4d878acb"><span data-cpp-color="type">dds_SampleInfoSeq</span></a><span data-cpp-color="punctuation">*</span> <span data-cpp-color="local">sampleinfos</span> <span data-cpp-color="punctuation">=</span> <a class="code hl_function" href="dcps_8h.html#a2be828d6459fa626a31c366887b6911f"><span data-cpp-color="function">dds_SampleInfoSeq_create</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="number">8</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">if</span></span><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">sampleinfos</span> <span data-cpp-color="punctuation">==</span> <span data-cpp-color="macro">NULL</span><span data-cpp-color="punctuation">)</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <span data-cpp-color="number">7</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"> </div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">while</span></span><span data-cpp-color="punctuation">(</span><span class="keyword"><span data-cpp-color="macro">true</span></span><span data-cpp-color="punctuation">)</span> <span data-cpp-color="punctuation">{</span></div>
+<div class="line"> <span class="comment"><span data-cpp-color="comment">// If samples was received successfully, take API will return dds_RETCODE_OK.</span></span></div>
+<div class="line"> <span class="comment"><span data-cpp-color="comment">// But if there are no received samples, take API will return dds_RETCODE_NO_DATA.</span></span></div>
+<div class="line"> <a class="code hl_typedef" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1"><span data-cpp-color="type">dds_ReturnCode_t</span></a> <span data-cpp-color="local">ret</span> <span data-cpp-color="punctuation">=</span> <a class="code hl_function" href="dcps_8h.html#a113ccbfdc1de66ccb90e1d4db3252a4b"><span data-cpp-color="function">dds_DynamicDataReader_take</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">datareader</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="local">samples</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="local">sampleinfos</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="number">8</span><span data-cpp-color="punctuation">,</span> <a class="code hl_define" href="dcps_8h.html#adf5d62ec291a496c2ba12ebc53d726a7"><span data-cpp-color="macro">dds_ANY_SAMPLE_STATE</span></a><span data-cpp-color="punctuation">,</span> <a class="code hl_define" href="dcps_8h.html#a78146b5782e1e33915cf3a67a48dda8a"><span data-cpp-color="macro">dds_ANY_VIEW_STATE</span></a><span data-cpp-color="punctuation">,</span> <a class="code hl_define" href="dcps_8h.html#ab79ddbd5c0cd769ffd00e017eb8d2554"><span data-cpp-color="macro">dds_ANY_INSTANCE_STATE</span></a><span data-cpp-color="punctuation">);</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">if</span></span><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">ret</span> <span data-cpp-color="punctuation">==</span> <a class="code hl_define" href="dcps_8h.html#a77f84a46ce964a83cb8c1fc401e9840c"><span data-cpp-color="macro">dds_RETCODE_NO_DATA</span></a> <span data-cpp-color="punctuation">||</span> <span data-cpp-color="local">ret</span> <span data-cpp-color="punctuation">!=</span> <a class="code hl_define" href="dcps_8h.html#af1b57418d05eb3a4ec985ea00295c523"><span data-cpp-color="macro">dds_RETCODE_OK</span></a><span data-cpp-color="punctuation">)</span> <span data-cpp-color="punctuation">{</span></div>
+<div class="line"> <a class="code hl_struct" href="structdds___time__t.html"><span data-cpp-color="type">dds_Time_t</span></a> <span data-cpp-color="local">delay</span> <span data-cpp-color="punctuation">=</span> <span data-cpp-color="punctuation">{</span> <span data-cpp-color="number">1</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="number">0</span> <span data-cpp-color="punctuation">};</span></div>
+<div class="line"> <a class="code hl_function" href="group__c__extensions.html#ga287867870471bb06d1ab0e40014e425f"><span data-cpp-color="function">dds_Time_sleep</span></a><span data-cpp-color="punctuation">(&amp;</span><span data-cpp-color="local">delay</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">continue</span></span><span data-cpp-color="punctuation">;</span></div>
+<div class="line">        <span data-cpp-color="punctuation">}</span></div>
+<div class="line"> </div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">for</span></span><span data-cpp-color="punctuation">(</span><span data-cpp-color="type">uint32_t</span> <span data-cpp-color="local">i</span> <span data-cpp-color="punctuation">=</span> <span data-cpp-color="number">0</span><span data-cpp-color="punctuation">;</span> <span data-cpp-color="local">i</span> <span data-cpp-color="punctuation">&lt;</span> <a class="code hl_function" href="dcps_8h.html#a3a7d145f561e64dc4e70fbaa152d8bc5"><span data-cpp-color="function">dds_SampleInfoSeq_length</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">sampleinfos</span><span data-cpp-color="punctuation">);</span> <span data-cpp-color="local">i</span><span data-cpp-color="punctuation">++)</span> <span data-cpp-color="punctuation">{</span></div>
+<div class="line"> <span class="comment"><span data-cpp-color="comment">// Verify that a received sample is valid.</span></span></div>
+<div class="line"> <a class="code hl_struct" href="structdds___sample_info.html"><span data-cpp-color="type">dds_SampleInfo</span></a><span data-cpp-color="punctuation">*</span> <span data-cpp-color="local">sampleinfo</span> <span data-cpp-color="punctuation">=</span> <a class="code hl_function" href="dcps_8h.html#a7884d07bf9d652e7ee312222a58877dd"><span data-cpp-color="function">dds_SampleInfoSeq_get</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">sampleinfos</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="local">i</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">if</span></span><span data-cpp-color="punctuation">(!</span><span data-cpp-color="local">sampleinfo</span><span data-cpp-color="punctuation">-&gt;</span><a class="code hl_variable" href="structdds___sample_info.html#a94b39ebad855f49b91b4dac5524ea17c"><span data-cpp-color="field">valid_data</span></a><span data-cpp-color="punctuation">)</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">continue</span></span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"> </div>
+<div class="line"> <span class="comment"><span data-cpp-color="comment">// Dump a received samples one by one.</span></span></div>
+<div class="line"> <a class="code hl_typedef" href="dcps_8h.html#a752fdeb161da99dda7805299e2277018"><span data-cpp-color="type">dds_DynamicData</span></a><span data-cpp-color="punctuation">*</span> <span data-cpp-color="local">sample</span> <span data-cpp-color="punctuation">=</span> <a class="code hl_function" href="dcps_8h.html#a6a25cf98a2101baf6c342ec89d864428"><span data-cpp-color="function">dds_DynamicDataSeq_get</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">samples</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="local">i</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"> </div>
+<div class="line"> <a class="code hl_typedef" href="dcps_8h.html#aec2edaa2248c7f66e4597e5c0175bee3"><span data-cpp-color="type">dds_Long</span></a> <span data-cpp-color="local">userId</span> <span data-cpp-color="punctuation">=</span> <span data-cpp-color="number">0</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"> <a class="code hl_function" href="dcps_8h.html#ac819e2c7678712fb2b02854813eb8bc5"><span data-cpp-color="function">dds_DynamicData_get_int32_value</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">sample</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="punctuation">&amp;</span><span data-cpp-color="local">userId</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="number">0</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"> <a class="code hl_typedef" href="dcps_8h.html#a747366b8a64685d3473e69b5ef66c96b"><span data-cpp-color="type">dds_String</span></a> <span data-cpp-color="local">message</span> <span data-cpp-color="punctuation">=</span> <span data-cpp-color="macro">NULL</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"> <a class="code hl_function" href="dcps_8h.html#aa8831da482611c7f8dc34c511dde2ced"><span data-cpp-color="function">dds_DynamicData_get_string_value</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">sample</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="punctuation">&amp;</span><span data-cpp-color="local">message</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="number">1</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line">            <span data-cpp-color="function">printf</span><span data-cpp-color="punctuation">(</span><span class="stringliteral"><span data-cpp-color="string">"Data received!</span><span data-cpp-color="escape">\n</span><span data-cpp-color="string">"</span></span><span data-cpp-color="punctuation">);</span></div>
+<div class="line">            <span data-cpp-color="function">printf</span><span data-cpp-color="punctuation">(</span><span class="stringliteral"><span data-cpp-color="string">"userId: %d</span><span data-cpp-color="escape">\n</span><span data-cpp-color="string">"</span></span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="local">userId</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line">            <span data-cpp-color="function">printf</span><span data-cpp-color="punctuation">(</span><span class="stringliteral"><span data-cpp-color="string">"message: %s</span><span data-cpp-color="escape">\n</span><span data-cpp-color="string">"</span></span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="local">message</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line">        <span data-cpp-color="punctuation">}</span></div>
+<div class="line"> </div>
+<div class="line"> <span class="comment"><span data-cpp-color="comment">// Release memory no longer in use.</span></span></div>
+<div class="line"> <a class="code hl_function" href="dcps_8h.html#ad866eeec3b7360bddec924c1cc7079f6"><span data-cpp-color="function">dds_DynamicDataReader_return_loan</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">datareader</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="local">samples</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="local">sampleinfos</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">break</span></span><span data-cpp-color="punctuation">;</span></div>
+<div class="line">    <span data-cpp-color="punctuation">}</span></div>
+<div class="line"> </div>
+<div class="line"> <a class="code hl_struct" href="structdds___time__t.html"><span data-cpp-color="type">dds_Time_t</span></a> <span data-cpp-color="local">delay</span> <span data-cpp-color="punctuation">=</span> <span data-cpp-color="punctuation">{</span> <span data-cpp-color="number">1</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="number">500</span> <span data-cpp-color="punctuation">*</span> <span data-cpp-color="number">1000</span> <span data-cpp-color="punctuation">*</span> <span data-cpp-color="number">1000</span> <span data-cpp-color="punctuation">};</span></div>
+<div class="line"> <a class="code hl_function" href="group__c__extensions.html#ga287867870471bb06d1ab0e40014e425f"><span data-cpp-color="function">dds_Time_sleep</span></a><span data-cpp-color="punctuation">(&amp;</span><span data-cpp-color="local">delay</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"> </div>
+<div class="line"> <a class="code hl_function" href="dcps_8h.html#a4cdf17ec3e0c610e515d7353da8969e9"><span data-cpp-color="function">dds_DynamicDataSeq_delete</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">samples</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"> <a class="code hl_function" href="dcps_8h.html#a23262511a41c3fa23301882d32ae5f2c"><span data-cpp-color="function">dds_SampleInfoSeq_delete</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">sampleinfos</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"> <a class="code hl_function" href="dcps_8h.html#a9c548ff05fa6d6d2e84256fb1f1df50b"><span data-cpp-color="function">dds_InstanceHandleSeq_delete</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">participants</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"> </div>
+<div class="line"> <span class="comment"><span data-cpp-color="comment">// Terminate the GurumDDS middleware.</span></span></div>
+<div class="line"> <span class="comment"><span data-cpp-color="comment">// This API will send a messages that left a communication.</span></span></div>
+<div class="line"> <span class="comment"><span data-cpp-color="comment">// And Dispose of any resources you used in the GurumDDS.</span></span></div>
+<div class="line"> <a class="code hl_function" href="group__c__domain.html#ga78251eb2c0a554413e2cbe7f433b733e"><span data-cpp-color="function">dds_DomainParticipantFactory_shutdown</span></a><span data-cpp-color="punctuation">();</span></div>
+<div class="line"> </div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <span data-cpp-color="number">0</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"><span data-cpp-color="punctuation">}</span></div>
+<div class="line"> </div>
+<div class="ttc" id="adcps_8h_html_a113ccbfdc1de66ccb90e1d4db3252a4b"><div class="ttname"><a href="dcps_8h.html#a113ccbfdc1de66ccb90e1d4db3252a4b">dds_DynamicDataReader_take</a></div><div class="ttdeci">dds_ReturnCode_t dds_DynamicDataReader_take(dds_DataReader *self, dds_DynamicDataSeq *data_values, dds_SampleInfoSeq *sample_infos, int32_t max_samples, dds_SampleStateMask sample_states, dds_ViewStateMask view_states, dds_InstanceStateMask instance_states)</div></div>
+<div class="ttc" id="adcps_8h_html_a1d197b5bd6a3e1d3efc435a2e31861e8"><div class="ttname"><a href="dcps_8h.html#a1d197b5bd6a3e1d3efc435a2e31861e8">dds_DynamicDataSeq_create</a></div><div class="ttdeci">dds_DynamicDataSeq * dds_DynamicDataSeq_create(uint32_t capacity)</div></div>
+<div class="ttc" id="adcps_8h_html_a23262511a41c3fa23301882d32ae5f2c"><div class="ttname"><a href="dcps_8h.html#a23262511a41c3fa23301882d32ae5f2c">dds_SampleInfoSeq_delete</a></div><div class="ttdeci">void dds_SampleInfoSeq_delete(dds_SampleInfoSeq *sequence)</div></div>
+<div class="ttc" id="adcps_8h_html_a2461629f0e081c38b7a2931bf76b6750"><div class="ttname"><a href="dcps_8h.html#a2461629f0e081c38b7a2931bf76b6750">dds_DataReader</a></div><div class="ttdeci">struct _dds_DataReader dds_DataReader</div><div class="ttdoc">A DataReader allows the application to make a subscription</div><div class="ttdef"><b>정의</b> dcps.h:320</div></div>
+<div class="ttc" id="adcps_8h_html_a2be828d6459fa626a31c366887b6911f"><div class="ttname"><a href="dcps_8h.html#a2be828d6459fa626a31c366887b6911f">dds_SampleInfoSeq_create</a></div><div class="ttdeci">dds_SampleInfoSeq * dds_SampleInfoSeq_create(uint32_t capacity)</div></div>
+<div class="ttc" id="adcps_8h_html_a3a7d145f561e64dc4e70fbaa152d8bc5"><div class="ttname"><a href="dcps_8h.html#a3a7d145f561e64dc4e70fbaa152d8bc5">dds_SampleInfoSeq_length</a></div><div class="ttdeci">uint32_t dds_SampleInfoSeq_length(dds_SampleInfoSeq *sequence)</div></div>
+<div class="ttc" id="adcps_8h_html_a4cdf17ec3e0c610e515d7353da8969e9"><div class="ttname"><a href="dcps_8h.html#a4cdf17ec3e0c610e515d7353da8969e9">dds_DynamicDataSeq_delete</a></div><div class="ttdeci">void dds_DynamicDataSeq_delete(dds_DynamicDataSeq *sequence)</div></div>
+<div class="ttc" id="adcps_8h_html_a6a25cf98a2101baf6c342ec89d864428"><div class="ttname"><a href="dcps_8h.html#a6a25cf98a2101baf6c342ec89d864428">dds_DynamicDataSeq_get</a></div><div class="ttdeci">void * dds_DynamicDataSeq_get(dds_DynamicDataSeq *sequence, uint32_t index)</div></div>
+<div class="ttc" id="adcps_8h_html_a747366b8a64685d3473e69b5ef66c96b"><div class="ttname"><a href="dcps_8h.html#a747366b8a64685d3473e69b5ef66c96b">dds_String</a></div><div class="ttdeci">char * dds_String</div><div class="ttdef"><b>정의</b> dcps.h:41</div></div>
+<div class="ttc" id="adcps_8h_html_a77f84a46ce964a83cb8c1fc401e9840c"><div class="ttname"><a href="dcps_8h.html#a77f84a46ce964a83cb8c1fc401e9840c">dds_RETCODE_NO_DATA</a></div><div class="ttdeci">#define dds_RETCODE_NO_DATA</div><div class="ttdef"><b>정의</b> dcps.h:168</div></div>
+<div class="ttc" id="adcps_8h_html_a78146b5782e1e33915cf3a67a48dda8a"><div class="ttname"><a href="dcps_8h.html#a78146b5782e1e33915cf3a67a48dda8a">dds_ANY_VIEW_STATE</a></div><div class="ttdeci">#define dds_ANY_VIEW_STATE</div><div class="ttdef"><b>정의</b> dcps.h:608</div></div>
+<div class="ttc" id="adcps_8h_html_a7884d07bf9d652e7ee312222a58877dd"><div class="ttname"><a href="dcps_8h.html#a7884d07bf9d652e7ee312222a58877dd">dds_SampleInfoSeq_get</a></div><div class="ttdeci">dds_SampleInfo * dds_SampleInfoSeq_get(dds_SampleInfoSeq *sequence, uint32_t index)</div></div>
+<div class="ttc" id="adcps_8h_html_a8c1e91c88996f0c1cae41043a4225555"><div class="ttname"><a href="dcps_8h.html#a8c1e91c88996f0c1cae41043a4225555">dds_DynamicDataSeq</a></div><div class="ttdeci">struct _dds_DynamicDataSeq dds_DynamicDataSeq</div><div class="ttdef"><b>정의</b> dcps.h:3438</div></div>
+<div class="ttc" id="adcps_8h_html_a9d9aee711d083c809fd118fd18837639"><div class="ttname"><a href="dcps_8h.html#a9d9aee711d083c809fd118fd18837639">dds_Subscriber</a></div><div class="ttdeci">struct _dds_Subscriber dds_Subscriber</div><div class="ttdoc">A Subscriber is the object responsible for the actual reception of the data resulting from its subscr...</div><div class="ttdef"><b>정의</b> dcps.h:317</div></div>
+<div class="ttc" id="adcps_8h_html_aa8831da482611c7f8dc34c511dde2ced"><div class="ttname"><a href="dcps_8h.html#aa8831da482611c7f8dc34c511dde2ced">dds_DynamicData_get_string_value</a></div><div class="ttdeci">dds_ReturnCode_t dds_DynamicData_get_string_value(dds_DynamicData *self, char **value, dds_MemberId_t id)</div></div>
+<div class="ttc" id="adcps_8h_html_ab79ddbd5c0cd769ffd00e017eb8d2554"><div class="ttname"><a href="dcps_8h.html#ab79ddbd5c0cd769ffd00e017eb8d2554">dds_ANY_INSTANCE_STATE</a></div><div class="ttdeci">#define dds_ANY_INSTANCE_STATE</div><div class="ttdef"><b>정의</b> dcps.h:625</div></div>
+<div class="ttc" id="adcps_8h_html_ac041f7aa77750ce3bc81646c4d878acb"><div class="ttname"><a href="dcps_8h.html#ac041f7aa77750ce3bc81646c4d878acb">dds_SampleInfoSeq</a></div><div class="ttdeci">struct dds_SampleInfoSeq dds_SampleInfoSeq</div><div class="ttdef"><b>정의</b> dcps.h:73</div></div>
+<div class="ttc" id="adcps_8h_html_ac819e2c7678712fb2b02854813eb8bc5"><div class="ttname"><a href="dcps_8h.html#ac819e2c7678712fb2b02854813eb8bc5">dds_DynamicData_get_int32_value</a></div><div class="ttdeci">dds_ReturnCode_t dds_DynamicData_get_int32_value(dds_DynamicData *self, int32_t *value, dds_MemberId_t id)</div></div>
+<div class="ttc" id="adcps_8h_html_ad866eeec3b7360bddec924c1cc7079f6"><div class="ttname"><a href="dcps_8h.html#ad866eeec3b7360bddec924c1cc7079f6">dds_DynamicDataReader_return_loan</a></div><div class="ttdeci">dds_ReturnCode_t dds_DynamicDataReader_return_loan(dds_DataReader *self, dds_DynamicDataSeq *data_values, dds_SampleInfoSeq *sample_infos)</div></div>
+<div class="ttc" id="adcps_8h_html_adf5d62ec291a496c2ba12ebc53d726a7"><div class="ttname"><a href="dcps_8h.html#adf5d62ec291a496c2ba12ebc53d726a7">dds_ANY_SAMPLE_STATE</a></div><div class="ttdeci">#define dds_ANY_SAMPLE_STATE</div><div class="ttdef"><b>정의</b> dcps.h:594</div></div>
+<div class="ttc" id="adcps_8h_html_aec2edaa2248c7f66e4597e5c0175bee3"><div class="ttname"><a href="dcps_8h.html#aec2edaa2248c7f66e4597e5c0175bee3">dds_Long</a></div><div class="ttdeci">int32_t dds_Long</div><div class="ttdef"><b>정의</b> dcps.h:47</div></div>
+<div class="ttc" id="agroup__c__extensions_html_ga92877c101f0f9c360c1f250b4bc535fc"><div class="ttname"><a href="group__c__extensions.html#ga92877c101f0f9c360c1f250b4bc535fc">dds_Subscriber_get_contained_datareader_by_name</a></div><div class="ttdeci">dds_DataReader * dds_Subscriber_get_contained_datareader_by_name(dds_Subscriber *self, char *name)</div><div class="ttdoc">Returns the datareader with the given name</div></div>
+<div class="ttc" id="agroup__c__extensions_html_gaf8c2471d0085560ddc9c28234748f347"><div class="ttname"><a href="group__c__extensions.html#gaf8c2471d0085560ddc9c28234748f347">dds_DomainParticipant_get_contained_subscriber_by_name</a></div><div class="ttdeci">dds_Subscriber * dds_DomainParticipant_get_contained_subscriber_by_name(dds_DomainParticipant *self, char *name)</div><div class="ttdoc">Returns the subscriber with the given name</div></div>
+<div class="ttc" id="astructdds___sample_info_html"><div class="ttname"><a href="structdds___sample_info.html">dds_SampleInfo</a></div><div class="ttdoc">The SampleInfo contains information pertaining to the associated Data value</div><div class="ttdef"><b>정의</b> dcps.h:2959</div></div>
+<div class="ttc" id="astructdds___sample_info_html_a94b39ebad855f49b91b4dac5524ea17c"><div class="ttname"><a href="structdds___sample_info.html#a94b39ebad855f49b91b4dac5524ea17c">dds_SampleInfo::valid_data</a></div><div class="ttdeci">bool valid_data</div><div class="ttdoc">Flag indicates whether there is data associated with the sample</div><div class="ttdef"><b>정의</b> dcps.h:2971</div></div>
+</div><!-- fragment --> </div></div><!-- contents -->
+</div><!-- PageDoc -->
+</div><!-- doc-content -->
+<div class="page-nav-panel" id="page-nav">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div class="navpath" id="nav-path"><!-- id is needed for treeview function! -->
+<ul>
+<li class="footer">다음에 의해 생성됨 :  <a href="https://www.doxygen.org/index.html"><img alt="doxygen" class="footer" height="31" src="doxygen.svg" width="104"/></a> 1.18.0 </li>
+</ul>
+</div>
+</body>
+</html>

@@ -4,7 +4,7 @@ var searchData=
   ['lifespan_1',['Lifespan',['../dds_example_new_helloworld_lifespan.html',1,'dds_examples_new']]],
   ['lifespan_20hpp_2',['src/lifespan.hpp',['../dds_example_new_helloworld_lifespan.html#dds_example_new_helloworld_lifespan_src_lifespan_hpp',1,'']]],
   ['linux에서_20두_20프로세스_20예제_20실행_3',['Linux에서 두 프로세스 예제 실행',['../group__dds__domain.html#getting_started_run',1,'']]],
-  ['linux에서_20c_20바인딩_20빌드_20및_20송수신_20확인_4',['Linux에서 C++ 바인딩 빌드 및 송수신 확인',['../group__dds__domain.html#getting_started_build',1,'']]],
+  ['linux에서_20c_20바인딩_20빌드하기_4',['Linux에서 C++ 바인딩 빌드하기',['../group__dds__domain.html#getting_started_build',1,'']]],
   ['linux_5',['Linux',['../group__dds__tutorial__idl__example.html#dds_tutorial_idl_example_build_linux',1,'']]],
   ['listener와_20함께_20작업하기_6',['listener와 함께 작업하기',['../group__dds__core.html#api_usage_callbacks',1,'']]],
   ['listener_7',['listener',['../group__dds__tutorial__filter.html#dds_tutorial_src_filtering',1,'Content filter와 listener'],['../dds_example_new_helloworld_listener.html',1,'DataReader listener']]],

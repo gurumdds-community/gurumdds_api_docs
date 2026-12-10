@@ -1,0 +1,145 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html lang="ko" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta content="text/xhtml;charset=utf-8" http-equiv="Content-Type"/>
+<meta content="IE=11" http-equiv="X-UA-Compatible"/>
+<meta content="Doxygen 1.18.0" name="generator"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>GurumDDS C API Reference: 늦게 참가한 Reader의 수신</title>
+<link href="gurum-networks-logo.png" rel="icon" type="image/x-icon"/>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script src="codefolding.js" type="text/javascript"></script>
+<script src="clipboard.js" type="text/javascript"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script src="navtreedata.js" type="text/javascript"></script>
+<script src="navtree.js" type="text/javascript"></script>
+<script src="cookie.js" type="text/javascript"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script src="search/searchdata.js" type="text/javascript"></script>
+<script src="search/search.js" type="text/javascript"></script>
+<script src="theme.js" type="text/javascript"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css"/>
+<link href="reference.css" rel="stylesheet" type="text/css"/>
+<link href="../en/group__c__tutorial__late__join.html" hreflang="en" rel="alternate"/><link href="../ko/group__c__tutorial__late__join.html" hreflang="ko" rel="alternate"/><script defer="defer" src="ReferenceUi.js"></script><script defer="defer" src="language.js"></script></head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellpadding="0" cellspacing="0">
+<tbody>
+<tr id="projectrow">
+
+<td id="projectalign">
+<div id="projectname">GurumDDS C API Reference<span id="projectnumber"> 3.2.36</span>
+</div>
+</td>
+<td class="doc-language-cell"><div class="doc-header-controls"><button aria-label="다크 모드" aria-pressed="false" class="doc-theme" type="button"></button><label class="doc-language"><select aria-label="문서 언어" data-current="1"><option lang="en" value="../en/group__c__tutorial__late__join.html">English</option><option lang="ko" selected="selected" value="../ko/group__c__tutorial__late__join.html">한국어</option></select></label></div></td></tr>
+</tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 다음에 의해 생성됨 :  Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script id="doxygen-config" type="application/json">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script src="menudata.js" type="text/javascript"></script>
+<script src="menu.js" type="text/javascript"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+<ul class="sm sm-dox" id="main-menu">
+<li id="searchBoxPos2">
+<div class="MSearchBoxInactive" id="MSearchBox">
+<span class="left">
+<span class="search-icon" id="MSearchSelect"><span class="search-icon-dropdown"></span></span>
+<input accesskey="S" id="MSearchField" placeholder="검색" type="text" value=""/>
+</span><span class="right">
+<a href="javascript:searchBox.CloseResultsWindow()" id="MSearchClose"><div class="close-icon" id="MSearchCloseImg"></div></a>
+</span>
+</div>
+</li>
+</ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div class="ui-resizable side-nav-resizable" id="side-nav">
+<div id="nav-tree">
+<div id="nav-tree-contents">
+<div class="sync" id="nav-sync"></div>
+</div>
+</div>
+<div class="ui-resizable-handle" id="splitbar">
+</div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('group__c__tutorial__late__join.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">로딩중...</div>
+<div class="SRStatus" id="Searching">검색중...</div>
+<div class="SRStatus" id="NoMatches">일치하는것 없음</div>
+</div>
+</div>
+</div>
+</div>
+<div class="header">
+<div class="headertitle"><div class="title">늦게 참가한 Reader의 수신 <div class="ingroups"><a class="el" href="group__c__tutorials.html">Programming Tutorials</a></div></div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><p><a class="el" href="group__c__tutorial__qos.html#c_reader_reliability" title="Reader에 reliable 전달 설정">Reader에 reliable 전달 설정</a>처럼 기본값을 읽어 <span class="tt">writer_qos</span>와 <span class="tt">reader_qos</span>를 준비합니다. </p>
+<p>양쪽에 reliable 전달과 <span class="tt">TRANSIENT_LOCAL</span> durability를 지정합니다. Keyed Writer가 <span class="tt">KEEP_LAST</span>와 depth 1을 쓰면 살아 있는 동안 key별 최신 sample을 보관합니다. Writer를 먼저 시작해 sample을 쓰고, 같은 domain과 Topic, 호환되는 QoS로 Reader를 나중에 실행합니다. Reader가 보관된 sample을 받을 때까지 Writer를 유지합니다. Writer가 종료된 뒤에도 보관하는 설정은 아닙니다.</p>
+<div class="fragment dds-cpp-code"><div class="line"><span data-cpp-color="parameter">writer_qos</span><span data-cpp-color="punctuation">.</span><span data-cpp-color="field">reliability</span><span data-cpp-color="punctuation">.</span><span data-cpp-color="field">kind</span> <span data-cpp-color="punctuation">=</span> <a class="code hl_enumvalue" href="dcps_8h.html#a79820ce07e457241d5185c32d86d6508afef5cf153d44db2e9d82514f3a976221"><span data-cpp-color="enumerator">dds_RELIABLE_RELIABILITY_QOS</span></a><span data-cpp-color="punctuation">;</span></div>
+<div class="line"><span data-cpp-color="parameter">writer_qos</span><span data-cpp-color="punctuation">.</span><span data-cpp-color="field">durability</span><span data-cpp-color="punctuation">.</span><span data-cpp-color="field">kind</span> <span data-cpp-color="punctuation">=</span> <a class="code hl_enumvalue" href="dcps_8h.html#afe6c1d91546478ae7f8e56bb8e0545adab0ba1654899906350c6cda0ba563da9c"><span data-cpp-color="enumerator">dds_TRANSIENT_LOCAL_DURABILITY_QOS</span></a><span data-cpp-color="punctuation">;</span></div>
+<div class="line"><span data-cpp-color="parameter">writer_qos</span><span data-cpp-color="punctuation">.</span><span data-cpp-color="field">history</span><span data-cpp-color="punctuation">.</span><span data-cpp-color="field">kind</span> <span data-cpp-color="punctuation">=</span> <a class="code hl_enumvalue" href="dcps_8h.html#abce71b1608851e16cf4f36cf9e2aa946a7be17e2b9571ae4630ff336e670691ca"><span data-cpp-color="enumerator">dds_KEEP_LAST_HISTORY_QOS</span></a><span data-cpp-color="punctuation">;</span></div>
+<div class="line"><span data-cpp-color="parameter">writer_qos</span><span data-cpp-color="punctuation">.</span><span data-cpp-color="field">history</span><span data-cpp-color="punctuation">.</span><span data-cpp-color="field">depth</span> <span data-cpp-color="punctuation">=</span> <span data-cpp-color="number">1</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"><span data-cpp-color="parameter">reader_qos</span><span data-cpp-color="punctuation">.</span><span data-cpp-color="field">reliability</span><span data-cpp-color="punctuation">.</span><span data-cpp-color="field">kind</span> <span data-cpp-color="punctuation">=</span> <a class="code hl_enumvalue" href="dcps_8h.html#a79820ce07e457241d5185c32d86d6508afef5cf153d44db2e9d82514f3a976221"><span data-cpp-color="enumerator">dds_RELIABLE_RELIABILITY_QOS</span></a><span data-cpp-color="punctuation">;</span></div>
+<div class="line"><span data-cpp-color="parameter">reader_qos</span><span data-cpp-color="punctuation">.</span><span data-cpp-color="field">durability</span><span data-cpp-color="punctuation">.</span><span data-cpp-color="field">kind</span> <span data-cpp-color="punctuation">=</span> <a class="code hl_enumvalue" href="dcps_8h.html#afe6c1d91546478ae7f8e56bb8e0545adab0ba1654899906350c6cda0ba563da9c"><span data-cpp-color="enumerator">dds_TRANSIENT_LOCAL_DURABILITY_QOS</span></a><span data-cpp-color="punctuation">;</span></div>
+<div class="ttc" id="adcps_8h_html_a79820ce07e457241d5185c32d86d6508afef5cf153d44db2e9d82514f3a976221"><div class="ttname"><a href="dcps_8h.html#a79820ce07e457241d5185c32d86d6508afef5cf153d44db2e9d82514f3a976221">dds_RELIABLE_RELIABILITY_QOS</a></div><div class="ttdeci">@ dds_RELIABLE_RELIABILITY_QOS</div><div class="ttdef"><b>정의</b> dcps.h:956</div></div>
+<div class="ttc" id="adcps_8h_html_abce71b1608851e16cf4f36cf9e2aa946a7be17e2b9571ae4630ff336e670691ca"><div class="ttname"><a href="dcps_8h.html#abce71b1608851e16cf4f36cf9e2aa946a7be17e2b9571ae4630ff336e670691ca">dds_KEEP_LAST_HISTORY_QOS</a></div><div class="ttdeci">@ dds_KEEP_LAST_HISTORY_QOS</div><div class="ttdef"><b>정의</b> dcps.h:974</div></div>
+<div class="ttc" id="adcps_8h_html_afe6c1d91546478ae7f8e56bb8e0545adab0ba1654899906350c6cda0ba563da9c"><div class="ttname"><a href="dcps_8h.html#afe6c1d91546478ae7f8e56bb8e0545adab0ba1654899906350c6cda0ba563da9c">dds_TRANSIENT_LOCAL_DURABILITY_QOS</a></div><div class="ttdeci">@ dds_TRANSIENT_LOCAL_DURABILITY_QOS</div><div class="ttdef"><b>정의</b> dcps.h:893</div></div>
+</div><!-- fragment --> </div></div><!-- contents -->
+</div><!-- doc-content -->
+<div class="page-nav-panel" id="page-nav">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div class="navpath" id="nav-path"><!-- id is needed for treeview function! -->
+<ul>
+<li class="footer">다음에 의해 생성됨 :  <a href="https://www.doxygen.org/index.html"><img alt="doxygen" class="footer" height="31" src="doxygen.svg" width="104"/></a> 1.18.0 </li>
+</ul>
+</div>
+</body>
+</html>

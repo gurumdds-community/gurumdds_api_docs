@@ -32,7 +32,7 @@
    <div id="projectname">GurumDDS C++ API Reference<span id="projectnumber"> 1.3.2</span>
    </div>
   </td>
- <td class="doc-language-cell"><div class="doc-header-controls"><button aria-pressed="false" class="doc-theme" type="button">Dark mode</button><label class="doc-language"><select aria-label="Documentation language" data-current="0"><option lang="en" selected="selected" value="../en/dds_examples_legacy.html">English</option><option lang="en" value="../ko/dds_examples_legacy.html">Korean</option></select></label></div></td></tr>
+ <td class="doc-language-cell"><div class="doc-header-controls"><button aria-pressed="false" class="doc-theme" type="button">Dark mode</button><label class="doc-language"><select aria-label="Documentation language" data-current="0"><option lang="en" selected="selected" value="../en/dds_examples_legacy.html">English</option><option lang="ko" value="../ko/dds_examples_legacy.html">한국어</option></select></label></div></td></tr>
  </tbody>
 </table>
 </div>
@@ -115,8 +115,8 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('dds_examples_l
   <div class="headertitle"><div class="title" id="dds_examples_legacy">Legacy </div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><p>These examples are in the C++ API repository.</p>
-<p>See <a class="el" href="group__dds__domain.html#getting_started_build" title="Build the C++ binding and run a reliable round trip on Linux">Build the C++ binding and run a reliable round trip on Linux</a> for the Linux build setup and <a class="el" href="group__dds__domain.html#getting_started_run" title="Run the two-process example on Linux">Run the two-process example on Linux</a> for the Publisher and Subscriber commands.</p>
+<div class="textblock"><p>These examples are in the C++ binding repository.</p>
+<p>Follow <a class="el" href="group__dds__domain.html#getting_started_build" title="Build the C++ binding on Linux">Build the C++ binding on Linux</a> to configure <span class="tt">build/examples</span> with <span class="tt">BUILD_EXAMPLE=ON</span>. Run each example's commands from the repository root. Start its Subscriber first, then its Publisher in a second terminal with the same SDK runtime setup. Run one pair at a time; examples can share a domain and topic name without sharing a type. If a process is still waiting, stop it with Ctrl+C.</p>
 <div class="dds-table-scroll"><table class="markdownTable">
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">Example  </th><th class="markdownTableHeadNone">Description  </th></tr>

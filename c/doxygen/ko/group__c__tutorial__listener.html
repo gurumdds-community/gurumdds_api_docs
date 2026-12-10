@@ -1,0 +1,182 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html lang="ko" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta content="text/xhtml;charset=utf-8" http-equiv="Content-Type"/>
+<meta content="IE=11" http-equiv="X-UA-Compatible"/>
+<meta content="Doxygen 1.18.0" name="generator"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>GurumDDS C API Reference: DataReader Listener</title>
+<link href="gurum-networks-logo.png" rel="icon" type="image/x-icon"/>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script src="codefolding.js" type="text/javascript"></script>
+<script src="clipboard.js" type="text/javascript"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script src="navtreedata.js" type="text/javascript"></script>
+<script src="navtree.js" type="text/javascript"></script>
+<script src="cookie.js" type="text/javascript"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script src="search/searchdata.js" type="text/javascript"></script>
+<script src="search/search.js" type="text/javascript"></script>
+<script src="theme.js" type="text/javascript"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css"/>
+<link href="reference.css" rel="stylesheet" type="text/css"/>
+<link href="../en/group__c__tutorial__listener.html" hreflang="en" rel="alternate"/><link href="../ko/group__c__tutorial__listener.html" hreflang="ko" rel="alternate"/><script defer="defer" src="ReferenceUi.js"></script><script defer="defer" src="language.js"></script></head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellpadding="0" cellspacing="0">
+<tbody>
+<tr id="projectrow">
+
+<td id="projectalign">
+<div id="projectname">GurumDDS C API Reference<span id="projectnumber"> 3.2.36</span>
+</div>
+</td>
+<td class="doc-language-cell"><div class="doc-header-controls"><button aria-label="다크 모드" aria-pressed="false" class="doc-theme" type="button"></button><label class="doc-language"><select aria-label="문서 언어" data-current="1"><option lang="en" value="../en/group__c__tutorial__listener.html">English</option><option lang="ko" selected="selected" value="../ko/group__c__tutorial__listener.html">한국어</option></select></label></div></td></tr>
+</tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 다음에 의해 생성됨 :  Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script id="doxygen-config" type="application/json">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script src="menudata.js" type="text/javascript"></script>
+<script src="menu.js" type="text/javascript"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+<ul class="sm sm-dox" id="main-menu">
+<li id="searchBoxPos2">
+<div class="MSearchBoxInactive" id="MSearchBox">
+<span class="left">
+<span class="search-icon" id="MSearchSelect"><span class="search-icon-dropdown"></span></span>
+<input accesskey="S" id="MSearchField" placeholder="검색" type="text" value=""/>
+</span><span class="right">
+<a href="javascript:searchBox.CloseResultsWindow()" id="MSearchClose"><div class="close-icon" id="MSearchCloseImg"></div></a>
+</span>
+</div>
+</li>
+</ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div class="ui-resizable side-nav-resizable" id="side-nav">
+<div id="nav-tree">
+<div id="nav-tree-contents">
+<div class="sync" id="nav-sync"></div>
+</div>
+</div>
+<div class="ui-resizable-handle" id="splitbar">
+</div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('group__c__tutorial__listener.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">로딩중...</div>
+<div class="SRStatus" id="Searching">검색중...</div>
+<div class="SRStatus" id="NoMatches">일치하는것 없음</div>
+</div>
+</div>
+</div>
+</div>
+<div class="header">
+<div class="headertitle"><div class="title">DataReader Listener <div class="ingroups"><a class="el" href="group__c__tutorials.html">Programming Tutorials</a></div></div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><p>Listener를 쓰면 애플리케이션 스레드를 WaitSet에서 기다리게 하지 않고 데이터 도착을 알릴 수 있습니다. </p>
+<p>아래 callback을 파일 범위에 정의하고 <span class="tt"><a class="el" href="dcps_8h.html#ab1fe2d5e811a40e137cf3f0291d38c30">dds_DATA_AVAILABLE_STATUS</a></span>로 등록합니다. Flag는 sample 개수가 아닙니다. 작업 스레드가 동작하기 전에 sample 여러 개가 도착할 수 있습니다. 작업 스레드는 <span class="tt">atomic_exchange()</span>로 flag를 지우고 <span class="tt"><a class="el" href="dcps_8h.html#a77f84a46ce964a83cb8c1fc401e9840c">dds_RETCODE_NO_DATA</a></span>가 나올 때까지 sample을 가져옵니다. Callback이 사용할 수 있는 상태를 먼저 해제하지 않습니다.</p>
+<div class="fragment dds-cpp-code"><div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;stdatomic.h&gt;</span></span></div>
+<div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;gurumdds/dds.h&gt;</span></span></div>
+<div class="line"> </div>
+<div class="line"><span class="keyword"><span data-cpp-color="keyword">static</span></span> <span data-cpp-color="type">atomic_bool</span> <span data-cpp-color="global">data_ready</span> <span data-cpp-color="punctuation">=</span> <span class="keyword"><span data-cpp-color="macro">false</span></span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"> </div>
+<div class="line"><span class="keyword"><span data-cpp-color="keyword">static</span></span> <span class="keywordtype"><span data-cpp-color="keyword">void</span></span> <span data-cpp-color="function">on_data_available</span><span data-cpp-color="punctuation">(</span><span class="keyword"><span data-cpp-color="keyword">const</span></span> <a class="code hl_typedef" href="dcps_8h.html#a2461629f0e081c38b7a2931bf76b6750"><span data-cpp-color="type">dds_DataReader</span></a> <span data-cpp-color="punctuation">*</span><span data-cpp-color="parameter">reader</span><span data-cpp-color="punctuation">)</span></div>
+<div class="line"><span data-cpp-color="punctuation">{</span></div>
+<div class="line">    <span data-cpp-color="punctuation">(</span><span data-cpp-color="keyword">void</span><span data-cpp-color="punctuation">)</span><span data-cpp-color="parameter">reader</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line">    <span data-cpp-color="macro">atomic_store</span><span data-cpp-color="punctuation">(&amp;</span><span data-cpp-color="global">data_ready</span><span data-cpp-color="punctuation">,</span> <span class="keyword">true</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"><span data-cpp-color="punctuation">}</span></div>
+<div class="ttc" id="adcps_8h_html_a2461629f0e081c38b7a2931bf76b6750"><div class="ttname"><a href="dcps_8h.html#a2461629f0e081c38b7a2931bf76b6750">dds_DataReader</a></div><div class="ttdeci">struct _dds_DataReader dds_DataReader</div><div class="ttdoc">A DataReader allows the application to make a subscription</div><div class="ttdef"><b>정의</b> dcps.h:320</div></div>
+</div><!-- fragment --><div class="fragment dds-cpp-code"><div class="line"><a class="code hl_typedef" href="dcps_8h.html#ab1c0571c807db5b03d545b641747ca2c"><span data-cpp-color="type">dds_DataReaderListener</span></a> <span data-cpp-color="local">listener</span> <span data-cpp-color="punctuation">=</span> <span data-cpp-color="punctuation">{</span><span data-cpp-color="number">0</span><span data-cpp-color="punctuation">};</span></div>
+<div class="line"><span data-cpp-color="local">listener</span><span data-cpp-color="punctuation">.</span><a class="code hl_variable" href="struct__dds___data_reader_listener.html#a36ab9061b190f34e903beaced232fd5e"><span data-cpp-color="field">on_data_available</span></a> <span data-cpp-color="punctuation">=</span> <span data-cpp-color="function">on_data_available</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"><span class="keywordflow"><span data-cpp-color="control">if</span></span> <span data-cpp-color="punctuation">(</span><a class="code hl_function" href="group__c__subscription.html#ga0bbf40f0cc9189403a9192f5a3ec1f0a"><span data-cpp-color="function">dds_DataReader_set_listener</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="parameter">reader</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="punctuation">&amp;</span><span data-cpp-color="local">listener</span><span data-cpp-color="punctuation">,</span> <a class="code hl_define" href="dcps_8h.html#ab1fe2d5e811a40e137cf3f0291d38c30"><span data-cpp-color="macro">dds_DATA_AVAILABLE_STATUS</span></a><span data-cpp-color="punctuation">)</span> <span data-cpp-color="punctuation">!=</span> <a class="code hl_define" href="dcps_8h.html#af1b57418d05eb3a4ec985ea00295c523"><span data-cpp-color="macro">dds_RETCODE_OK</span></a><span data-cpp-color="punctuation">)</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <span data-cpp-color="number">1</span><span data-cpp-color="punctuation">;</span></div>
+<div class="ttc" id="adcps_8h_html_ab1c0571c807db5b03d545b641747ca2c"><div class="ttname"><a href="dcps_8h.html#ab1c0571c807db5b03d545b641747ca2c">dds_DataReaderListener</a></div><div class="ttdeci">struct _dds_DataReaderListener dds_DataReaderListener</div><div class="ttdef"><b>정의</b> dcps.h:292</div></div>
+<div class="ttc" id="adcps_8h_html_ab1fe2d5e811a40e137cf3f0291d38c30"><div class="ttname"><a href="dcps_8h.html#ab1fe2d5e811a40e137cf3f0291d38c30">dds_DATA_AVAILABLE_STATUS</a></div><div class="ttdeci">#define dds_DATA_AVAILABLE_STATUS</div><div class="ttdef"><b>정의</b> dcps.h:199</div></div>
+<div class="ttc" id="adcps_8h_html_af1b57418d05eb3a4ec985ea00295c523"><div class="ttname"><a href="dcps_8h.html#af1b57418d05eb3a4ec985ea00295c523">dds_RETCODE_OK</a></div><div class="ttdeci">#define dds_RETCODE_OK</div><div class="ttdef"><b>정의</b> dcps.h:157</div></div>
+<div class="ttc" id="agroup__c__subscription_html_ga0bbf40f0cc9189403a9192f5a3ec1f0a"><div class="ttname"><a href="group__c__subscription.html#ga0bbf40f0cc9189403a9192f5a3ec1f0a">dds_DataReader_set_listener</a></div><div class="ttdeci">dds_ReturnCode_t dds_DataReader_set_listener(dds_DataReader *self, const dds_DataReaderListener *l, dds_StatusMask mask)</div></div>
+<div class="ttc" id="astruct__dds___data_reader_listener_html_a36ab9061b190f34e903beaced232fd5e"><div class="ttname"><a href="struct__dds___data_reader_listener.html#a36ab9061b190f34e903beaced232fd5e">_dds_DataReaderListener::on_data_available</a></div><div class="ttdeci">dds_DataReaderListener_on_data_available on_data_available</div><div class="ttdef"><b>정의</b> dcps.h:358</div></div>
+</div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="c_subscriber_forward"></a>
+Subscriber 알림 전달</h1>
+<p>Subscriber가 <span class="tt"><a class="el" href="dcps_8h.html#ae1db6f8e8f2d429a2a559a43e0dd230f">dds_DATA_ON_READERS_STATUS</a></span>를 처리한다면 <span class="tt">forward_data</span>를 <span class="tt">on_data_on_readers</span> callback으로 등록합니다. Reader의 callback은 <span class="tt"><a class="el" href="dcps_8h.html#ab1fe2d5e811a40e137cf3f0291d38c30">dds_DATA_AVAILABLE_STATUS</a></span>로 먼저 등록합니다. 전달 함수는 데이터가 있는 Reader의 활성 <span class="tt">on_data_available</span> callback을 큐에 넣습니다. 성공해도 callback이 끝났거나 sample을 가져왔다는 뜻은 아닙니다. 두 경로의 실행을 조율하지 않는다면 Subscriber callback에서 같은 Reader의 sample을 별도로 가져오지 않습니다. Subscriber에서 전달하지 않고 Reader callback만 쓰려면 <a class="el" href="c_example_listener.html" title="DataReader Listener">DataReader Listener 예제</a>를 참고하세요.</p>
+<div class="fragment dds-cpp-code"><div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;stdio.h&gt;</span></span></div>
+<div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;gurumdds/dds.h&gt;</span></span></div>
+<div class="line"> </div>
+<div class="line"><span class="keyword"><span data-cpp-color="keyword">static</span></span> <span class="keywordtype"><span data-cpp-color="keyword">void</span></span> <span data-cpp-color="function">forward_data</span><span data-cpp-color="punctuation">(</span><span class="keyword"><span data-cpp-color="keyword">const</span></span> <a class="code hl_typedef" href="dcps_8h.html#a9d9aee711d083c809fd118fd18837639"><span data-cpp-color="type">dds_Subscriber</span></a> <span data-cpp-color="punctuation">*</span><span data-cpp-color="parameter">subscriber</span><span data-cpp-color="punctuation">)</span></div>
+<div class="line"><span data-cpp-color="punctuation">{</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">if</span></span> <span data-cpp-color="punctuation">(</span><a class="code hl_function" href="group__c__subscription.html#ga5c5602f804213ed980e4246384a6fead"><span data-cpp-color="function">dds_Subscriber_notify_datareaders</span></a><span data-cpp-color="punctuation">((</span><a class="code hl_typedef" href="dcps_8h.html#a9d9aee711d083c809fd118fd18837639"><span data-cpp-color="type">dds_Subscriber</span></a> <span data-cpp-color="punctuation">*)</span><span data-cpp-color="parameter">subscriber</span><span data-cpp-color="punctuation">)</span> <span data-cpp-color="punctuation">!=</span> <a class="code hl_define" href="dcps_8h.html#af1b57418d05eb3a4ec985ea00295c523"><span data-cpp-color="macro">dds_RETCODE_OK</span></a><span data-cpp-color="punctuation">)</span></div>
+<div class="line">        <span data-cpp-color="function">fputs</span><span data-cpp-color="punctuation">(</span><span class="stringliteral"><span data-cpp-color="string">"Could not forward the data notification.</span><span data-cpp-color="escape">\n</span><span data-cpp-color="string">"</span></span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="macro">stderr</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"><span data-cpp-color="punctuation">}</span></div>
+<div class="line"> </div>
+<div class="line"><span class="keyword"><span data-cpp-color="keyword">static</span></span> <a class="code hl_typedef" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1"><span data-cpp-color="type">dds_ReturnCode_t</span></a> <span data-cpp-color="function">install_forwarder</span><span data-cpp-color="punctuation">(</span><a class="code hl_typedef" href="dcps_8h.html#a9d9aee711d083c809fd118fd18837639"><span data-cpp-color="type">dds_Subscriber</span></a> <span data-cpp-color="punctuation">*</span><span data-cpp-color="parameter">subscriber</span><span data-cpp-color="punctuation">)</span></div>
+<div class="line"><span data-cpp-color="punctuation">{</span></div>
+<div class="line"> <a class="code hl_typedef" href="dcps_8h.html#a68c873cfd0e1b0bc98d699bd19ea87f6"><span data-cpp-color="type">dds_SubscriberListener</span></a> <span data-cpp-color="local">listener</span> <span data-cpp-color="punctuation">=</span> <span data-cpp-color="punctuation">{</span> <span data-cpp-color="number">0</span> <span data-cpp-color="punctuation">};</span></div>
+<div class="line">    <span data-cpp-color="local">listener</span><span data-cpp-color="punctuation">.</span><a class="code hl_variable" href="struct__dds___subscriber_listener.html#a9672fc76788daf1b3f4ba86624b070ee"><span data-cpp-color="field">on_data_on_readers</span></a> <span data-cpp-color="punctuation">=</span> <span data-cpp-color="function">forward_data</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"> </div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <a class="code hl_function" href="group__c__subscription.html#ga90e4822412e11b62f75b27f05d1296a2"><span data-cpp-color="function">dds_Subscriber_set_listener</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="parameter">subscriber</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="punctuation">&amp;</span><span data-cpp-color="local">listener</span><span data-cpp-color="punctuation">,</span> <a class="code hl_define" href="dcps_8h.html#ae1db6f8e8f2d429a2a559a43e0dd230f"><span data-cpp-color="macro">dds_DATA_ON_READERS_STATUS</span></a><span data-cpp-color="punctuation">);</span></div>
+<div class="line"><span data-cpp-color="punctuation">}</span></div>
+<div class="ttc" id="adcps_8h_html_a68c873cfd0e1b0bc98d699bd19ea87f6"><div class="ttname"><a href="dcps_8h.html#a68c873cfd0e1b0bc98d699bd19ea87f6">dds_SubscriberListener</a></div><div class="ttdeci">struct _dds_SubscriberListener dds_SubscriberListener</div><div class="ttdef"><b>정의</b> dcps.h:294</div></div>
+<div class="ttc" id="adcps_8h_html_a8676975ab115c06d348823d543db5ae1"><div class="ttname"><a href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a></div><div class="ttdeci">int32_t dds_ReturnCode_t</div><div class="ttdef"><b>정의</b> dcps.h:87</div></div>
+<div class="ttc" id="adcps_8h_html_a9d9aee711d083c809fd118fd18837639"><div class="ttname"><a href="dcps_8h.html#a9d9aee711d083c809fd118fd18837639">dds_Subscriber</a></div><div class="ttdeci">struct _dds_Subscriber dds_Subscriber</div><div class="ttdoc">A Subscriber is the object responsible for the actual reception of the data resulting from its subscr...</div><div class="ttdef"><b>정의</b> dcps.h:317</div></div>
+<div class="ttc" id="adcps_8h_html_ae1db6f8e8f2d429a2a559a43e0dd230f"><div class="ttname"><a href="dcps_8h.html#ae1db6f8e8f2d429a2a559a43e0dd230f">dds_DATA_ON_READERS_STATUS</a></div><div class="ttdeci">#define dds_DATA_ON_READERS_STATUS</div><div class="ttdef"><b>정의</b> dcps.h:198</div></div>
+<div class="ttc" id="agroup__c__subscription_html_ga5c5602f804213ed980e4246384a6fead"><div class="ttname"><a href="group__c__subscription.html#ga5c5602f804213ed980e4246384a6fead">dds_Subscriber_notify_datareaders</a></div><div class="ttdeci">dds_ReturnCode_t dds_Subscriber_notify_datareaders(dds_Subscriber *self)</div><div class="ttdoc">Subscriber 소속 Reader의 데이터 도착 callback을 큐에 넣습니다.</div></div>
+<div class="ttc" id="agroup__c__subscription_html_ga90e4822412e11b62f75b27f05d1296a2"><div class="ttname"><a href="group__c__subscription.html#ga90e4822412e11b62f75b27f05d1296a2">dds_Subscriber_set_listener</a></div><div class="ttdeci">dds_ReturnCode_t dds_Subscriber_set_listener(dds_Subscriber *self, const dds_SubscriberListener *l, dds_StatusMask mask)</div></div>
+<div class="ttc" id="astruct__dds___subscriber_listener_html_a9672fc76788daf1b3f4ba86624b070ee"><div class="ttname"><a href="struct__dds___subscriber_listener.html#a9672fc76788daf1b3f4ba86624b070ee">_dds_SubscriberListener::on_data_on_readers</a></div><div class="ttdeci">dds_SubscriberListener_on_data_on_readers on_data_on_readers</div><div class="ttdef"><b>정의</b> dcps.h:375</div></div>
+</div><!-- fragment --> </div></div><!-- contents -->
+</div><!-- doc-content -->
+<div class="page-nav-panel" id="page-nav">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div class="navpath" id="nav-path"><!-- id is needed for treeview function! -->
+<ul>
+<li class="footer">다음에 의해 생성됨 :  <a href="https://www.doxygen.org/index.html"><img alt="doxygen" class="footer" height="31" src="doxygen.svg" width="104"/></a> 1.18.0 </li>
+</ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,535 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html lang="ko" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta content="text/xhtml;charset=utf-8" http-equiv="Content-Type"/>
+<meta content="IE=11" http-equiv="X-UA-Compatible"/>
+<meta content="Doxygen 1.18.0" name="generator"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>GurumDDS C API Reference: Quality of Service</title>
+<link href="gurum-networks-logo.png" rel="icon" type="image/x-icon"/>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script src="codefolding.js" type="text/javascript"></script>
+<script src="clipboard.js" type="text/javascript"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script src="navtreedata.js" type="text/javascript"></script>
+<script src="navtree.js" type="text/javascript"></script>
+<script src="cookie.js" type="text/javascript"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script src="search/searchdata.js" type="text/javascript"></script>
+<script src="search/search.js" type="text/javascript"></script>
+<script src="theme.js" type="text/javascript"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css"/>
+<link href="reference.css" rel="stylesheet" type="text/css"/>
+<link href="../en/group__c__qos.html" hreflang="en" rel="alternate"/><link href="../ko/group__c__qos.html" hreflang="ko" rel="alternate"/><script defer="defer" src="ReferenceUi.js"></script><script defer="defer" src="language.js"></script></head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellpadding="0" cellspacing="0">
+<tbody>
+<tr id="projectrow">
+
+<td id="projectalign">
+<div id="projectname">GurumDDS C API Reference<span id="projectnumber"> 3.2.36</span>
+</div>
+</td>
+<td class="doc-language-cell"><div class="doc-header-controls"><button aria-label="다크 모드" aria-pressed="false" class="doc-theme" type="button"></button><label class="doc-language"><select aria-label="문서 언어" data-current="1"><option lang="en" value="../en/group__c__qos.html">English</option><option lang="ko" selected="selected" value="../ko/group__c__qos.html">한국어</option></select></label></div></td></tr>
+</tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 다음에 의해 생성됨 :  Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script id="doxygen-config" type="application/json">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script src="menudata.js" type="text/javascript"></script>
+<script src="menu.js" type="text/javascript"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+<ul class="sm sm-dox" id="main-menu">
+<li id="searchBoxPos2">
+<div class="MSearchBoxInactive" id="MSearchBox">
+<span class="left">
+<span class="search-icon" id="MSearchSelect"><span class="search-icon-dropdown"></span></span>
+<input accesskey="S" id="MSearchField" placeholder="검색" type="text" value=""/>
+</span><span class="right">
+<a href="javascript:searchBox.CloseResultsWindow()" id="MSearchClose"><div class="close-icon" id="MSearchCloseImg"></div></a>
+</span>
+</div>
+</li>
+</ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div class="ui-resizable side-nav-resizable" id="side-nav">
+<div id="nav-tree">
+<div id="nav-tree-contents">
+<div class="sync" id="nav-sync"></div>
+</div>
+</div>
+<div class="ui-resizable-handle" id="splitbar">
+</div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('group__c__qos.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">로딩중...</div>
+<div class="SRStatus" id="Searching">검색중...</div>
+<div class="SRStatus" id="NoMatches">일치하는것 없음</div>
+</div>
+</div>
+</div>
+</div>
+<div class="header">
+<div class="headertitle"><div class="title">Quality of Service <div class="ingroups"><a class="el" href="group__c__api.html">API 모듈</a></div></div></div>
+</div><!--header-->
+<div class="contents">
+<a id="details" name="details"></a><h2 class="groupheader" id="header-details">상세 설명</h2>
+<div class="textblock"><p>QoS는 데이터 전달, 보관, 매칭 조건을 정합니다. </p>
+<p>예를 들어 RELIABLE을 요구한 Reader는 BEST_EFFORT만 제공하는 Writer와 매칭되지 않습니다. 호환되지 않는 정책이 보고되면 <a class="el" href="group__c__subscription.html#ga7fe8609afd2609c0bc17d9afd2b5f5af" title="DataReader의 매칭을 막은 QoS 정책을 조회합니다.">dds_DataReader_get_requested_incompatible_qos_status()</a>로 확인합니다.</p>
+<p>기본값에서 시작하려면 <a class="el" href="group__c__publication.html#gac0a2ccd6ea3ae076146ea2c38c81ea7f" title="Retrieves the default value of the DataWriter QoS, that is, the QoS policies which will be used for n...">dds_Publisher_get_default_datawriter_qos()</a> 또는 <a class="el" href="group__c__subscription.html#ga3ef43d7470e27c3ece2e11d93ba1b190" title="DataReader의 기본 QoS를 복사합니다.">dds_Subscriber_get_default_datareader_qos()</a>로 QoS를 읽습니다. 필요한 필드만 바꿔 생성 함수에 전달합니다. 이미 동작 중인 Entity의 설정은 해당 Entity의 QoS 조회 함수에서 확인합니다. 기본값과 매칭 조건, 변경 가능 여부는 <a class="el" href="group__c__tutorial__qos.html#c_qos_defaults" title="QoS 기본값과 적용 범위">QoS 기본값과 적용 범위</a>를 참고하세요. 매칭 문제가 있으면 <a class="el" href="group__c__tutorial__matching.html#c_diagnose_matching" title="수신 장애 진단">수신 장애 진단</a>부터 확인하세요. </p>
+</div><div class="dds-table-scroll"><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader" id="header-func-members"><a id="func-members" name="func-members"></a>
+함수</h2></td></tr>
+<tr class="memitem:gafa7267dd9f90f18bec31667c2340e4fc" id="r_gafa7267dd9f90f18bec31667c2340e4fc"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#gafa7267dd9f90f18bec31667c2340e4fc">dds_DomainParticipantFactoryQos_copy</a> (<a class="el" href="structdds___domain_participant_factory_qos.html">dds_DomainParticipantFactoryQos</a> *dst, const <a class="el" href="structdds___domain_participant_factory_qos.html">dds_DomainParticipantFactoryQos</a> *src)</td></tr>
+<tr class="memdesc:gafa7267dd9f90f18bec31667c2340e4fc"><td class="mdescLeft"> </td><td class="mdescRight">Copies the QoS policies of the DomainParticipantFactory  <br/></td></tr>
+<tr class="memitem:ga91b648703c82779adc883d0082e54592" id="r_ga91b648703c82779adc883d0082e54592"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga91b648703c82779adc883d0082e54592">dds_DomainParticipantFactoryQos_finalize</a> (<a class="el" href="structdds___domain_participant_factory_qos.html">dds_DomainParticipantFactoryQos</a> *qos)</td></tr>
+<tr class="memdesc:ga91b648703c82779adc883d0082e54592"><td class="mdescLeft"> </td><td class="mdescRight">Finalizes the QoS policies of the DomainParticipantFactory.  <br/></td></tr>
+<tr class="memitem:gaeac8ef136da9c3e748eccefd5b7ab4f5" id="r_gaeac8ef136da9c3e748eccefd5b7ab4f5"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#gaeac8ef136da9c3e748eccefd5b7ab4f5">dds_DomainParticipantQos_copy</a> (<a class="el" href="structdds___domain_participant_qos.html">dds_DomainParticipantQos</a> *dst, const <a class="el" href="structdds___domain_participant_qos.html">dds_DomainParticipantQos</a> *src)</td></tr>
+<tr class="memdesc:gaeac8ef136da9c3e748eccefd5b7ab4f5"><td class="mdescLeft"> </td><td class="mdescRight">Copies the QoS policies of the DomainParticipant  <br/></td></tr>
+<tr class="memitem:ga7724b155045c4669f893e92c06b0b537" id="r_ga7724b155045c4669f893e92c06b0b537"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga7724b155045c4669f893e92c06b0b537">dds_DomainParticipantQos_finalize</a> (<a class="el" href="structdds___domain_participant_qos.html">dds_DomainParticipantQos</a> *qos)</td></tr>
+<tr class="memdesc:ga7724b155045c4669f893e92c06b0b537"><td class="mdescLeft"> </td><td class="mdescRight">Finalizes the QoS policies of the DomainParticipant.  <br/></td></tr>
+<tr class="memitem:gaf8c3c0fe7982e0951d2a4aa81b595007" id="r_gaf8c3c0fe7982e0951d2a4aa81b595007"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#gaf8c3c0fe7982e0951d2a4aa81b595007">dds_PublisherQos_copy</a> (<a class="el" href="structdds___publisher_qos.html">dds_PublisherQos</a> *dst, const <a class="el" href="structdds___publisher_qos.html">dds_PublisherQos</a> *src)</td></tr>
+<tr class="memdesc:gaf8c3c0fe7982e0951d2a4aa81b595007"><td class="mdescLeft"> </td><td class="mdescRight">Copies the QoS policies of the Publisher  <br/></td></tr>
+<tr class="memitem:gadc3eab24a95e4467cc4ef71f00fa309f" id="r_gadc3eab24a95e4467cc4ef71f00fa309f"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#gadc3eab24a95e4467cc4ef71f00fa309f">dds_PublisherQos_finalize</a> (<a class="el" href="structdds___publisher_qos.html">dds_PublisherQos</a> *qos)</td></tr>
+<tr class="memdesc:gadc3eab24a95e4467cc4ef71f00fa309f"><td class="mdescLeft"> </td><td class="mdescRight">Finalizes the QoS policies of the Publisher.  <br/></td></tr>
+<tr class="memitem:gabb17dfb8e30673930b3343ff670affe8" id="r_gabb17dfb8e30673930b3343ff670affe8"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#gabb17dfb8e30673930b3343ff670affe8">dds_SubscriberQos_copy</a> (<a class="el" href="structdds___subscriber_qos.html">dds_SubscriberQos</a> *dst, const <a class="el" href="structdds___subscriber_qos.html">dds_SubscriberQos</a> *src)</td></tr>
+<tr class="memdesc:gabb17dfb8e30673930b3343ff670affe8"><td class="mdescLeft"> </td><td class="mdescRight">Copies the QoS policies of the Subscriber  <br/></td></tr>
+<tr class="memitem:ga730c7d6b50d0e9bc7601402645bd5d59" id="r_ga730c7d6b50d0e9bc7601402645bd5d59"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga730c7d6b50d0e9bc7601402645bd5d59">dds_SubscriberQos_finalize</a> (<a class="el" href="structdds___subscriber_qos.html">dds_SubscriberQos</a> *qos)</td></tr>
+<tr class="memdesc:ga730c7d6b50d0e9bc7601402645bd5d59"><td class="mdescLeft"> </td><td class="mdescRight">Finalizes the QoS policies of the Subscriber.  <br/></td></tr>
+<tr class="memitem:ga4d63f257eaf57c8be9e46b58f37c1c5d" id="r_ga4d63f257eaf57c8be9e46b58f37c1c5d"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga4d63f257eaf57c8be9e46b58f37c1c5d">dds_TopicQos_copy</a> (<a class="el" href="structdds___topic_qos.html">dds_TopicQos</a> *dst, const <a class="el" href="structdds___topic_qos.html">dds_TopicQos</a> *src)</td></tr>
+<tr class="memdesc:ga4d63f257eaf57c8be9e46b58f37c1c5d"><td class="mdescLeft"> </td><td class="mdescRight">Copies the QoS policies of the Topic  <br/></td></tr>
+<tr class="memitem:gac6aeb53e31986f5b9faf8645ca908d1a" id="r_gac6aeb53e31986f5b9faf8645ca908d1a"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#gac6aeb53e31986f5b9faf8645ca908d1a">dds_TopicQos_finalize</a> (<a class="el" href="structdds___topic_qos.html">dds_TopicQos</a> *qos)</td></tr>
+<tr class="memdesc:gac6aeb53e31986f5b9faf8645ca908d1a"><td class="mdescLeft"> </td><td class="mdescRight">Finalizes the QoS policies of the Topic.  <br/></td></tr>
+<tr class="memitem:ga0972e644a3a5f3f9df2046eb6df1470a" id="r_ga0972e644a3a5f3f9df2046eb6df1470a"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga0972e644a3a5f3f9df2046eb6df1470a">dds_DataWriterQos_copy</a> (<a class="el" href="structdds___data_writer_qos.html">dds_DataWriterQos</a> *dst, const <a class="el" href="structdds___data_writer_qos.html">dds_DataWriterQos</a> *src)</td></tr>
+<tr class="memdesc:ga0972e644a3a5f3f9df2046eb6df1470a"><td class="mdescLeft"> </td><td class="mdescRight">Copies the QoS policies of the DataWriter  <br/></td></tr>
+<tr class="memitem:ga9a29f786419128224bc05a596630e862" id="r_ga9a29f786419128224bc05a596630e862"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga9a29f786419128224bc05a596630e862">dds_DataWriterQos_finalize</a> (<a class="el" href="structdds___data_writer_qos.html">dds_DataWriterQos</a> *qos)</td></tr>
+<tr class="memdesc:ga9a29f786419128224bc05a596630e862"><td class="mdescLeft"> </td><td class="mdescRight">Finalizes the QoS policies of the DataWriter.  <br/></td></tr>
+<tr class="memitem:ga227da28f8b51437d358c4252e5756ff8" id="r_ga227da28f8b51437d358c4252e5756ff8"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga227da28f8b51437d358c4252e5756ff8">dds_DataReaderQos_copy</a> (<a class="el" href="structdds___data_reader_qos.html">dds_DataReaderQos</a> *dst, const <a class="el" href="structdds___data_reader_qos.html">dds_DataReaderQos</a> *src)</td></tr>
+<tr class="memdesc:ga227da28f8b51437d358c4252e5756ff8"><td class="mdescLeft"> </td><td class="mdescRight">Copies the QoS policies of the DataReader  <br/></td></tr>
+<tr class="memitem:gaab5c64a14cbac498706c9709bdaa1dfe" id="r_gaab5c64a14cbac498706c9709bdaa1dfe"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#gaab5c64a14cbac498706c9709bdaa1dfe">dds_DataReaderQos_finalize</a> (<a class="el" href="structdds___data_reader_qos.html">dds_DataReaderQos</a> *qos)</td></tr>
+<tr class="memdesc:gaab5c64a14cbac498706c9709bdaa1dfe"><td class="mdescLeft"> </td><td class="mdescRight">Finalizes the QoS policies of the DataReader.  <br/></td></tr>
+</table></div>
+<a id="doc-func-members" name="doc-func-members"></a><h2 class="groupheader" id="header-doc-func-members">함수</h2>
+<a id="ga227da28f8b51437d358c4252e5756ff8" name="ga227da28f8b51437d358c4252e5756ff8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga227da28f8b51437d358c4252e5756ff8">◆ </a></span>dds_DataReaderQos_copy()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DataReaderQos_copy </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="structdds___data_reader_qos.html">dds_DataReaderQos</a> *</td> <td class="paramname"><span class="paramname"><em>dst</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="structdds___data_reader_qos.html">dds_DataReaderQos</a> *</td> <td class="paramname"><span class="paramname"><em>src</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Copies the QoS policies of the DataReader </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">dst</td><td>destination datareader qos </td></tr>
+<tr><td class="paramname">src</td><td>source datareader qos</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="gaab5c64a14cbac498706c9709bdaa1dfe" name="gaab5c64a14cbac498706c9709bdaa1dfe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaab5c64a14cbac498706c9709bdaa1dfe">◆ </a></span>dds_DataReaderQos_finalize()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DataReaderQos_finalize </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="structdds___data_reader_qos.html">dds_DataReaderQos</a> *</td> <td class="paramname"><span class="paramname"><em>qos</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Finalizes the QoS policies of the DataReader. </p>
+<p>This operation frees allocated memories for DataReaderQos. Without PublisherQos and SubscriberQos, the finalize operation does nothing.</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">qos</td><td>datareader qos</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga0972e644a3a5f3f9df2046eb6df1470a" name="ga0972e644a3a5f3f9df2046eb6df1470a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga0972e644a3a5f3f9df2046eb6df1470a">◆ </a></span>dds_DataWriterQos_copy()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DataWriterQos_copy </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="structdds___data_writer_qos.html">dds_DataWriterQos</a> *</td> <td class="paramname"><span class="paramname"><em>dst</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="structdds___data_writer_qos.html">dds_DataWriterQos</a> *</td> <td class="paramname"><span class="paramname"><em>src</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Copies the QoS policies of the DataWriter </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">dst</td><td>destination datawriter qos </td></tr>
+<tr><td class="paramname">src</td><td>source datawriter qos</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga9a29f786419128224bc05a596630e862" name="ga9a29f786419128224bc05a596630e862"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga9a29f786419128224bc05a596630e862">◆ </a></span>dds_DataWriterQos_finalize()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DataWriterQos_finalize </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="structdds___data_writer_qos.html">dds_DataWriterQos</a> *</td> <td class="paramname"><span class="paramname"><em>qos</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Finalizes the QoS policies of the DataWriter. </p>
+<p>This operation frees allocated memories for DataWriterQos. Without PublisherQos and SubscriberQos, the finalize operation does nothing.</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">qos</td><td>datawriter qos</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="gafa7267dd9f90f18bec31667c2340e4fc" name="gafa7267dd9f90f18bec31667c2340e4fc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gafa7267dd9f90f18bec31667c2340e4fc">◆ </a></span>dds_DomainParticipantFactoryQos_copy()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DomainParticipantFactoryQos_copy </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="structdds___domain_participant_factory_qos.html">dds_DomainParticipantFactoryQos</a> *</td> <td class="paramname"><span class="paramname"><em>dst</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="structdds___domain_participant_factory_qos.html">dds_DomainParticipantFactoryQos</a> *</td> <td class="paramname"><span class="paramname"><em>src</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Copies the QoS policies of the DomainParticipantFactory </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">dst</td><td>destination domain participant factory qos </td></tr>
+<tr><td class="paramname">src</td><td>source domain participant factory qos</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga91b648703c82779adc883d0082e54592" name="ga91b648703c82779adc883d0082e54592"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga91b648703c82779adc883d0082e54592">◆ </a></span>dds_DomainParticipantFactoryQos_finalize()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DomainParticipantFactoryQos_finalize </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="structdds___domain_participant_factory_qos.html">dds_DomainParticipantFactoryQos</a> *</td> <td class="paramname"><span class="paramname"><em>qos</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Finalizes the QoS policies of the DomainParticipantFactory. </p>
+<p>This operation frees allocated memories for DomainParticipantFactoryQos. Without PublisherQos and SubscriberQos, the finalize operation does nothing.</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">qos</td><td>domain participant factory qos</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="gaeac8ef136da9c3e748eccefd5b7ab4f5" name="gaeac8ef136da9c3e748eccefd5b7ab4f5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaeac8ef136da9c3e748eccefd5b7ab4f5">◆ </a></span>dds_DomainParticipantQos_copy()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DomainParticipantQos_copy </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="structdds___domain_participant_qos.html">dds_DomainParticipantQos</a> *</td> <td class="paramname"><span class="paramname"><em>dst</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="structdds___domain_participant_qos.html">dds_DomainParticipantQos</a> *</td> <td class="paramname"><span class="paramname"><em>src</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Copies the QoS policies of the DomainParticipant </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">dst</td><td>destination domain participant qos </td></tr>
+<tr><td class="paramname">src</td><td>source domain participant qos</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga7724b155045c4669f893e92c06b0b537" name="ga7724b155045c4669f893e92c06b0b537"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga7724b155045c4669f893e92c06b0b537">◆ </a></span>dds_DomainParticipantQos_finalize()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DomainParticipantQos_finalize </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="structdds___domain_participant_qos.html">dds_DomainParticipantQos</a> *</td> <td class="paramname"><span class="paramname"><em>qos</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Finalizes the QoS policies of the DomainParticipant. </p>
+<p>This operation frees allocated memories for DomainParticipantQos. Without PublisherQos and SubscriberQos, the finalize operation does nothing.</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">qos</td><td>domain participant qos</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="gaf8c3c0fe7982e0951d2a4aa81b595007" name="gaf8c3c0fe7982e0951d2a4aa81b595007"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf8c3c0fe7982e0951d2a4aa81b595007">◆ </a></span>dds_PublisherQos_copy()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_PublisherQos_copy </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="structdds___publisher_qos.html">dds_PublisherQos</a> *</td> <td class="paramname"><span class="paramname"><em>dst</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="structdds___publisher_qos.html">dds_PublisherQos</a> *</td> <td class="paramname"><span class="paramname"><em>src</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Copies the QoS policies of the Publisher </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">dst</td><td>destination publisher qos </td></tr>
+<tr><td class="paramname">src</td><td>source publisher qos</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="gadc3eab24a95e4467cc4ef71f00fa309f" name="gadc3eab24a95e4467cc4ef71f00fa309f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gadc3eab24a95e4467cc4ef71f00fa309f">◆ </a></span>dds_PublisherQos_finalize()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_PublisherQos_finalize </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="structdds___publisher_qos.html">dds_PublisherQos</a> *</td> <td class="paramname"><span class="paramname"><em>qos</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Finalizes the QoS policies of the Publisher. </p>
+<p>This operation frees allocated memories for PublisherQos.</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">qos</td><td>publisher qos</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="gabb17dfb8e30673930b3343ff670affe8" name="gabb17dfb8e30673930b3343ff670affe8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gabb17dfb8e30673930b3343ff670affe8">◆ </a></span>dds_SubscriberQos_copy()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_SubscriberQos_copy </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="structdds___subscriber_qos.html">dds_SubscriberQos</a> *</td> <td class="paramname"><span class="paramname"><em>dst</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="structdds___subscriber_qos.html">dds_SubscriberQos</a> *</td> <td class="paramname"><span class="paramname"><em>src</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Copies the QoS policies of the Subscriber </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">dst</td><td>destination subscriber qos </td></tr>
+<tr><td class="paramname">src</td><td>source subscriber qos</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga730c7d6b50d0e9bc7601402645bd5d59" name="ga730c7d6b50d0e9bc7601402645bd5d59"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga730c7d6b50d0e9bc7601402645bd5d59">◆ </a></span>dds_SubscriberQos_finalize()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_SubscriberQos_finalize </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="structdds___subscriber_qos.html">dds_SubscriberQos</a> *</td> <td class="paramname"><span class="paramname"><em>qos</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Finalizes the QoS policies of the Subscriber. </p>
+<p>This operation frees allocated memories for SubscriberQos.</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">qos</td><td>subscriber qos</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga4d63f257eaf57c8be9e46b58f37c1c5d" name="ga4d63f257eaf57c8be9e46b58f37c1c5d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga4d63f257eaf57c8be9e46b58f37c1c5d">◆ </a></span>dds_TopicQos_copy()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_TopicQos_copy </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="structdds___topic_qos.html">dds_TopicQos</a> *</td> <td class="paramname"><span class="paramname"><em>dst</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="structdds___topic_qos.html">dds_TopicQos</a> *</td> <td class="paramname"><span class="paramname"><em>src</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Copies the QoS policies of the Topic </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">dst</td><td>destination topic qos </td></tr>
+<tr><td class="paramname">src</td><td>source topic qos</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="gac6aeb53e31986f5b9faf8645ca908d1a" name="gac6aeb53e31986f5b9faf8645ca908d1a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gac6aeb53e31986f5b9faf8645ca908d1a">◆ </a></span>dds_TopicQos_finalize()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_TopicQos_finalize </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="structdds___topic_qos.html">dds_TopicQos</a> *</td> <td class="paramname"><span class="paramname"><em>qos</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Finalizes the QoS policies of the Topic. </p>
+<p>This operation frees allocated memories for TopicQos. Without PublisherQos and SubscriberQos, the finalize operation does nothing.</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">qos</td><td>topic qos</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div class="page-nav-panel" id="page-nav">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div class="navpath" id="nav-path"><!-- id is needed for treeview function! -->
+<ul>
+<li class="footer">다음에 의해 생성됨 :  <a href="https://www.doxygen.org/index.html"><img alt="doxygen" class="footer" height="31" src="doxygen.svg" width="104"/></a> 1.18.0 </li>
+</ul>
+</div>
+</body>
+</html>

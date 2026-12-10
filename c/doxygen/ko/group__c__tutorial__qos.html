@@ -1,0 +1,200 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html lang="ko" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta content="text/xhtml;charset=utf-8" http-equiv="Content-Type"/>
+<meta content="IE=11" http-equiv="X-UA-Compatible"/>
+<meta content="Doxygen 1.18.0" name="generator"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>GurumDDS C API Reference: QoS와 reliable 전달</title>
+<link href="gurum-networks-logo.png" rel="icon" type="image/x-icon"/>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script src="codefolding.js" type="text/javascript"></script>
+<script src="clipboard.js" type="text/javascript"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script src="navtreedata.js" type="text/javascript"></script>
+<script src="navtree.js" type="text/javascript"></script>
+<script src="cookie.js" type="text/javascript"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script src="search/searchdata.js" type="text/javascript"></script>
+<script src="search/search.js" type="text/javascript"></script>
+<script src="theme.js" type="text/javascript"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css"/>
+<link href="reference.css" rel="stylesheet" type="text/css"/>
+<link href="../en/group__c__tutorial__qos.html" hreflang="en" rel="alternate"/><link href="../ko/group__c__tutorial__qos.html" hreflang="ko" rel="alternate"/><script defer="defer" src="ReferenceUi.js"></script><script defer="defer" src="language.js"></script></head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellpadding="0" cellspacing="0">
+<tbody>
+<tr id="projectrow">
+
+<td id="projectalign">
+<div id="projectname">GurumDDS C API Reference<span id="projectnumber"> 3.2.36</span>
+</div>
+</td>
+<td class="doc-language-cell"><div class="doc-header-controls"><button aria-label="다크 모드" aria-pressed="false" class="doc-theme" type="button"></button><label class="doc-language"><select aria-label="문서 언어" data-current="1"><option lang="en" value="../en/group__c__tutorial__qos.html">English</option><option lang="ko" selected="selected" value="../ko/group__c__tutorial__qos.html">한국어</option></select></label></div></td></tr>
+</tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 다음에 의해 생성됨 :  Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script id="doxygen-config" type="application/json">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script src="menudata.js" type="text/javascript"></script>
+<script src="menu.js" type="text/javascript"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+<ul class="sm sm-dox" id="main-menu">
+<li id="searchBoxPos2">
+<div class="MSearchBoxInactive" id="MSearchBox">
+<span class="left">
+<span class="search-icon" id="MSearchSelect"><span class="search-icon-dropdown"></span></span>
+<input accesskey="S" id="MSearchField" placeholder="검색" type="text" value=""/>
+</span><span class="right">
+<a href="javascript:searchBox.CloseResultsWindow()" id="MSearchClose"><div class="close-icon" id="MSearchCloseImg"></div></a>
+</span>
+</div>
+</li>
+</ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div class="ui-resizable side-nav-resizable" id="side-nav">
+<div id="nav-tree">
+<div id="nav-tree-contents">
+<div class="sync" id="nav-sync"></div>
+</div>
+</div>
+<div class="ui-resizable-handle" id="splitbar">
+</div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('group__c__tutorial__qos.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">로딩중...</div>
+<div class="SRStatus" id="Searching">검색중...</div>
+<div class="SRStatus" id="NoMatches">일치하는것 없음</div>
+</div>
+</div>
+</div>
+</div>
+<div class="header">
+<div class="headertitle"><div class="title">QoS와 reliable 전달 <div class="ingroups"><a class="el" href="group__c__tutorials.html">Programming Tutorials</a></div></div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><h1 class="doxsection"><a class="anchor" id="c_qos_defaults"></a>
+QoS 기본값과 적용 범위</h1>
+<p>아래는 설정 파일로 덮어쓰기 전의 C 내장 기본값입니다. 예를 들어 저장소의 <span class="tt">gurumdds.yaml</span>은 Topic, Writer, Reader의 history 깊이를 <span class="tt">1</span>로 설정합니다. 내장 기본값을 가정하지 말고 사용 중인 설정과 실제 QoS를 조회합니다.</p>
+<div class="dds-table-scroll"><table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">정책  </th><th class="markdownTableHeadNone">적용 객체와 내장 기본값  </th><th class="markdownTableHeadNone">Endpoint 매칭에 미치는 영향  </th><th class="markdownTableHeadNone">생성 후 변경  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Reliability  </td><td class="markdownTableBodyNone">Topic과 Reader: <span class="tt">BEST_EFFORT</span>, Writer: <span class="tt">RELIABLE</span>. 세 객체의 <span class="tt">max_blocking_time</span>은 모두 100 ms.  </td><td class="markdownTableBodyNone">Writer가 제공하는 kind가 Reader의 요구를 충족해야 합니다. <span class="tt">max_blocking_time</span>은 매칭 조건이 아닙니다.  </td><td class="markdownTableBodyNone">불가  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">Durability  </td><td class="markdownTableBodyNone">Topic, Writer, Reader: <span class="tt">VOLATILE</span>.  </td><td class="markdownTableBodyNone">Writer는 Reader가 요구하는 수준 이상의 durability를 제공해야 합니다.  </td><td class="markdownTableBodyNone">불가  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">History  </td><td class="markdownTableBodyNone">Topic, Writer, Reader: <span class="tt">KEEP_LAST</span>, 깊이 <span class="tt"><a class="el" href="dcps_8h.html#a64beddb8607b9f67d48d5465d9dd5075">dds_LENGTH_UNLIMITED</a></span>.  </td><td class="markdownTableBodyNone">매칭 조건이 아닙니다. 로컬에서 instance마다 보관할 sample 수를 정합니다.  </td><td class="markdownTableBodyNone">불가  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">ResourceLimits  </td><td class="markdownTableBodyNone">Topic, Writer, Reader: <span class="tt">max_samples</span>, <span class="tt">max_instances</span>, <span class="tt">max_samples_per_instance</span> 모두 <span class="tt"><a class="el" href="dcps_8h.html#a64beddb8607b9f67d48d5465d9dd5075">dds_LENGTH_UNLIMITED</a></span>.  </td><td class="markdownTableBodyNone">매칭 조건이 아닙니다. 로컬 history의 자원을 제한합니다.  </td><td class="markdownTableBodyNone">불가  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Partition  </td><td class="markdownTableBodyNone">Publisher와 Subscriber: 이름 목록이 비어 있음(기본 Partition).  </td><td class="markdownTableBodyNone">Publisher와 Subscriber의 Partition이 일치해야 소속 endpoint가 통신할 수 있습니다.  </td><td class="markdownTableBodyNone"><a class="el" href="group__c__publication.html#ga6dc44ea227bbbac3b1632d58ca43ab6a" title="Sets the value of the Publisher QoS policies">dds_Publisher_set_qos()</a> 또는 <a class="el" href="group__c__subscription.html#ga09c5673cdb747e112810ab7c2197e919">dds_Subscriber_set_qos()</a>로 변경 가능. DDS Security를 사용한다면 Writer를 만들기 전에 Publisher의 Partition을 설정합니다.  </td></tr>
+</table></div>
+<p>팩터리와 상위 Entity의 기본값 조회 함수는 생성에 쓸 값을 반환하며, 이미 생성한 하위 Entity의 현재 QoS를 반환하지 않습니다. Participant를 만들 때는 <a class="el" href="group__c__domain.html#gaf4871b98631d0eb7a8f35dd98e9c0c17" title="Retrieves the default value of the DomainParticipant QoS">dds_DomainParticipantFactory_get_default_participant_qos()</a>, Topic/Publisher/Subscriber를 만들 때는 Participant의 기본값 조회 함수, endpoint를 만들 때는 <a class="el" href="group__c__publication.html#gac0a2ccd6ea3ae076146ea2c38c81ea7f" title="Retrieves the default value of the DataWriter QoS, that is, the QoS policies which will be used for n...">dds_Publisher_get_default_datawriter_qos()</a> 또는 <a class="el" href="group__c__subscription.html#ga3ef43d7470e27c3ece2e11d93ba1b190" title="DataReader의 기본 QoS를 복사합니다.">dds_Subscriber_get_default_datareader_qos()</a>를 사용합니다. 이 C 구현에서 이들 API는 공유 기본값을 조회합니다. 하위 Entity 하나에만 적용할 설정이라면 <span class="tt">set_default_*_qos()</span>를 호출하지 말고, 기본값을 복사해 수정한 뒤 생성 함수에 직접 전달합니다. 기본값을 바꿔도 기존 Entity는 바뀌지 않습니다. 현재 endpoint의 QoS는 <a class="el" href="group__c__publication.html#gaa2c24a7ddf4f88f79c92cdbebfd25260" title="Retrieves the value of the DataWriter QoS policies">dds_DataWriter_get_qos()</a> 또는 <a class="el" href="group__c__subscription.html#ga5ee2f21d5e0b3d288981ef0e9526d203">dds_DataReader_get_qos()</a>로 확인합니다. 변경이 불가한 정책을 <span class="tt">set_qos</span>로 바꾸면 <span class="tt"><a class="el" href="dcps_8h.html#ab055abab073de859a3943dcf85465644">dds_RETCODE_IMMUTABLE_POLICY</a></span>를 반환하므로 Entity를 다시 생성합니다.</p>
+<p><a class="el" href="group__c__tutorial__partition.html" title="Publisher와 Subscriber의 Partition">Publisher와 Subscriber의 Partition</a>, <a class="el" href="group__c__tutorial__history.html" title="History와 리소스 한도">History와 리소스 한도</a>, <a class="el" href="group__c__xml.html#c_xml_qos_profile" title="이름으로 QoS profile 읽기">이름으로 QoS profile 읽기</a>를 참고하세요.</p>
+<h1 class="doxsection"><a class="anchor" id="c_reader_reliability"></a>
+Reader에 reliable 전달 설정</h1>
+<p>QoS 구조체를 0으로 초기화하고 기본 설정을 가져옵니다. Reader를 생성하기 전에 <span class="tt">reliability.kind</span>를 바꿉니다. 이 Reader는 reliable 전달을 제공하고 나머지 QoS도 호환되는 Writer와 매칭됩니다. 생성 함수가 사용할 정책을 복사하므로, 호출 뒤에는 임시 QoS를 정리합니다.</p>
+<div class="fragment dds-cpp-code"><div class="line"><a class="code hl_struct" href="structdds___data_reader_qos.html"><span data-cpp-color="type">dds_DataReaderQos</span></a> <span data-cpp-color="local">qos</span> <span data-cpp-color="punctuation">=</span> <span data-cpp-color="punctuation">{</span><span data-cpp-color="number">0</span><span data-cpp-color="punctuation">};</span></div>
+<div class="line"><a class="code hl_typedef" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1"><span data-cpp-color="type">dds_ReturnCode_t</span></a> <span data-cpp-color="local">result</span> <span data-cpp-color="punctuation">=</span> <a class="code hl_function" href="group__c__subscription.html#ga3ef43d7470e27c3ece2e11d93ba1b190"><span data-cpp-color="function">dds_Subscriber_get_default_datareader_qos</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="parameter">subscriber</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="punctuation">&amp;</span><span data-cpp-color="local">qos</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"><span class="keywordflow"><span data-cpp-color="control">if</span></span> <span data-cpp-color="punctuation">(</span><span data-cpp-color="local">result</span> <span data-cpp-color="punctuation">!=</span> <a class="code hl_define" href="dcps_8h.html#af1b57418d05eb3a4ec985ea00295c523"><span data-cpp-color="macro">dds_RETCODE_OK</span></a><span data-cpp-color="punctuation">)</span></div>
+<div class="line"><span data-cpp-color="punctuation">{</span></div>
+<div class="line"> <a class="code hl_function" href="group__c__qos.html#gaab5c64a14cbac498706c9709bdaa1dfe"><span data-cpp-color="function">dds_DataReaderQos_finalize</span></a><span data-cpp-color="punctuation">(&amp;</span><span data-cpp-color="local">qos</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <span data-cpp-color="number">1</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"><span data-cpp-color="punctuation">}</span></div>
+<div class="line"> </div>
+<div class="line"><span data-cpp-color="local">qos</span><span data-cpp-color="punctuation">.</span><a class="code hl_variable" href="structdds___data_reader_qos.html#a89848fd343aa5acd39098a899787b05c"><span data-cpp-color="field">reliability</span></a><span data-cpp-color="punctuation">.</span><a class="code hl_variable" href="structdds___reliability_qos_policy.html#a87bbd1ad680f8b4019024b07ad89625b"><span data-cpp-color="field">kind</span></a> <span data-cpp-color="punctuation">=</span> <a class="code hl_enumvalue" href="dcps_8h.html#a79820ce07e457241d5185c32d86d6508afef5cf153d44db2e9d82514f3a976221"><span data-cpp-color="enumerator">dds_RELIABLE_RELIABILITY_QOS</span></a><span data-cpp-color="punctuation">;</span></div>
+<div class="line"><a class="code hl_typedef" href="dcps_8h.html#a2461629f0e081c38b7a2931bf76b6750"><span data-cpp-color="type">dds_DataReader</span></a> <span data-cpp-color="punctuation">*</span><span data-cpp-color="local">reliable_reader</span> <span data-cpp-color="punctuation">=</span> <a class="code hl_function" href="group__c__subscription.html#gac7aa351f8603114ec04adf3dc05da2a6"><span data-cpp-color="function">dds_Subscriber_create_datareader</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="parameter">subscriber</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="parameter">topic</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="punctuation">&amp;</span><span data-cpp-color="local">qos</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="macro">NULL</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="number">0</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"><a class="code hl_function" href="group__c__qos.html#gaab5c64a14cbac498706c9709bdaa1dfe"><span data-cpp-color="function">dds_DataReaderQos_finalize</span></a><span data-cpp-color="punctuation">(&amp;</span><span data-cpp-color="local">qos</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"><span class="keywordflow"><span data-cpp-color="control">if</span></span> <span data-cpp-color="punctuation">(</span><span data-cpp-color="local">reliable_reader</span> <span data-cpp-color="punctuation">==</span> <span data-cpp-color="macro">NULL</span><span data-cpp-color="punctuation">)</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <span data-cpp-color="number">1</span><span data-cpp-color="punctuation">;</span></div>
+<div class="ttc" id="adcps_8h_html_a2461629f0e081c38b7a2931bf76b6750"><div class="ttname"><a href="dcps_8h.html#a2461629f0e081c38b7a2931bf76b6750">dds_DataReader</a></div><div class="ttdeci">struct _dds_DataReader dds_DataReader</div><div class="ttdoc">A DataReader allows the application to make a subscription</div><div class="ttdef"><b>정의</b> dcps.h:320</div></div>
+<div class="ttc" id="adcps_8h_html_a79820ce07e457241d5185c32d86d6508afef5cf153d44db2e9d82514f3a976221"><div class="ttname"><a href="dcps_8h.html#a79820ce07e457241d5185c32d86d6508afef5cf153d44db2e9d82514f3a976221">dds_RELIABLE_RELIABILITY_QOS</a></div><div class="ttdeci">@ dds_RELIABLE_RELIABILITY_QOS</div><div class="ttdef"><b>정의</b> dcps.h:956</div></div>
+<div class="ttc" id="adcps_8h_html_a8676975ab115c06d348823d543db5ae1"><div class="ttname"><a href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a></div><div class="ttdeci">int32_t dds_ReturnCode_t</div><div class="ttdef"><b>정의</b> dcps.h:87</div></div>
+<div class="ttc" id="adcps_8h_html_af1b57418d05eb3a4ec985ea00295c523"><div class="ttname"><a href="dcps_8h.html#af1b57418d05eb3a4ec985ea00295c523">dds_RETCODE_OK</a></div><div class="ttdeci">#define dds_RETCODE_OK</div><div class="ttdef"><b>정의</b> dcps.h:157</div></div>
+<div class="ttc" id="agroup__c__qos_html_gaab5c64a14cbac498706c9709bdaa1dfe"><div class="ttname"><a href="group__c__qos.html#gaab5c64a14cbac498706c9709bdaa1dfe">dds_DataReaderQos_finalize</a></div><div class="ttdeci">dds_ReturnCode_t dds_DataReaderQos_finalize(dds_DataReaderQos *qos)</div><div class="ttdoc">Finalizes the QoS policies of the DataReader.</div></div>
+<div class="ttc" id="agroup__c__subscription_html_ga3ef43d7470e27c3ece2e11d93ba1b190"><div class="ttname"><a href="group__c__subscription.html#ga3ef43d7470e27c3ece2e11d93ba1b190">dds_Subscriber_get_default_datareader_qos</a></div><div class="ttdeci">dds_ReturnCode_t dds_Subscriber_get_default_datareader_qos(dds_Subscriber *self, dds_DataReaderQos *qos)</div><div class="ttdoc">DataReader의 기본 QoS를 복사합니다.</div></div>
+<div class="ttc" id="agroup__c__subscription_html_gac7aa351f8603114ec04adf3dc05da2a6"><div class="ttname"><a href="group__c__subscription.html#gac7aa351f8603114ec04adf3dc05da2a6">dds_Subscriber_create_datareader</a></div><div class="ttdeci">dds_DataReader * dds_Subscriber_create_datareader(dds_Subscriber *self, const dds_TopicDescription *a_topic, const dds_DataReaderQos *qos, const dds_DataReaderListener *a_listener, dds_StatusMask mask)</div><div class="ttdoc">Subscriber에 Topic을 구독하는 DataReader를 만듭니다.</div></div>
+<div class="ttc" id="astructdds___data_reader_qos_html"><div class="ttname"><a href="structdds___data_reader_qos.html">dds_DataReaderQos</a></div><div class="ttdef"><b>정의</b> dcps.h:1093</div></div>
+<div class="ttc" id="astructdds___data_reader_qos_html_a89848fd343aa5acd39098a899787b05c"><div class="ttname"><a href="structdds___data_reader_qos.html#a89848fd343aa5acd39098a899787b05c">dds_DataReaderQos::reliability</a></div><div class="ttdeci">dds_ReliabilityQosPolicy reliability</div><div class="ttdef"><b>정의</b> dcps.h:1098</div></div>
+<div class="ttc" id="astructdds___reliability_qos_policy_html_a87bbd1ad680f8b4019024b07ad89625b"><div class="ttname"><a href="structdds___reliability_qos_policy.html#a87bbd1ad680f8b4019024b07ad89625b">dds_ReliabilityQosPolicy::kind</a></div><div class="ttdeci">dds_ReliabilityQosPolicyKind kind</div><div class="ttdef"><b>정의</b> dcps.h:960</div></div>
+</div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="c_writer_reliability"></a>
+Writer에서 reliable 전달 제공</h1>
+<p>송신 측의 <span class="tt">publisher</span>와 <span class="tt">topic</span>을 사용합니다. 기본 DataWriter QoS를 읽고 Writer를 생성하기 전에 Reliability를 설정합니다. 비호환 동작을 보려면 reliable Reader에 BEST_EFFORT Writer를 먼저 연결하고, 그 Writer를 RELIABLE로 다시 만들어 비교합니다. 두 번 모두 domain, Topic, Partition은 그대로 두고 <a class="el" href="group__c__tutorial__matching.html#c_diagnose_matching" title="수신 장애 진단">수신 장애 진단</a>에서처럼 Reader 매칭 수와 비호환 상태를 확인합니다.</p>
+<div class="fragment dds-cpp-code"><div class="line"><a class="code hl_struct" href="structdds___data_writer_qos.html"><span data-cpp-color="type">dds_DataWriterQos</span></a> <span data-cpp-color="local">offered_qos</span> <span data-cpp-color="punctuation">=</span> <span data-cpp-color="punctuation">{</span><span data-cpp-color="number">0</span><span data-cpp-color="punctuation">};</span></div>
+<div class="line"><span class="keywordflow"><span data-cpp-color="control">if</span></span> <span data-cpp-color="punctuation">(</span><a class="code hl_function" href="group__c__publication.html#gac0a2ccd6ea3ae076146ea2c38c81ea7f"><span data-cpp-color="function">dds_Publisher_get_default_datawriter_qos</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="parameter">publisher</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="punctuation">&amp;</span><span data-cpp-color="local">offered_qos</span><span data-cpp-color="punctuation">)</span> <span data-cpp-color="punctuation">!=</span> <a class="code hl_define" href="dcps_8h.html#af1b57418d05eb3a4ec985ea00295c523"><span data-cpp-color="macro">dds_RETCODE_OK</span></a><span data-cpp-color="punctuation">)</span></div>
+<div class="line"><span data-cpp-color="punctuation">{</span></div>
+<div class="line"> <a class="code hl_function" href="group__c__qos.html#ga9a29f786419128224bc05a596630e862"><span data-cpp-color="function">dds_DataWriterQos_finalize</span></a><span data-cpp-color="punctuation">(&amp;</span><span data-cpp-color="local">offered_qos</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <span data-cpp-color="number">1</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"><span data-cpp-color="punctuation">}</span></div>
+<div class="line"> </div>
+<div class="line"><span data-cpp-color="local">offered_qos</span><span data-cpp-color="punctuation">.</span><a class="code hl_variable" href="structdds___data_writer_qos.html#ade1da2414ee2a88675727689a7be3bc9"><span data-cpp-color="field">reliability</span></a><span data-cpp-color="punctuation">.</span><a class="code hl_variable" href="structdds___reliability_qos_policy.html#a87bbd1ad680f8b4019024b07ad89625b"><span data-cpp-color="field">kind</span></a> <span data-cpp-color="punctuation">=</span> <a class="code hl_enumvalue" href="dcps_8h.html#a79820ce07e457241d5185c32d86d6508afef5cf153d44db2e9d82514f3a976221"><span data-cpp-color="enumerator">dds_RELIABLE_RELIABILITY_QOS</span></a><span data-cpp-color="punctuation">;</span></div>
+<div class="line"><a class="code hl_typedef" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a"><span data-cpp-color="type">dds_DataWriter</span></a> <span data-cpp-color="punctuation">*</span><span data-cpp-color="local">reliable_writer</span> <span data-cpp-color="punctuation">=</span> <a class="code hl_function" href="group__c__publication.html#ga958e268a7f8a23565b240d8ddd7b02bc"><span data-cpp-color="function">dds_Publisher_create_datawriter</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="parameter">publisher</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="parameter">topic</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="punctuation">&amp;</span><span data-cpp-color="local">offered_qos</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="macro">NULL</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="number">0</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"><a class="code hl_function" href="group__c__qos.html#ga9a29f786419128224bc05a596630e862"><span data-cpp-color="function">dds_DataWriterQos_finalize</span></a><span data-cpp-color="punctuation">(&amp;</span><span data-cpp-color="local">offered_qos</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"><span class="keywordflow"><span data-cpp-color="control">if</span></span> <span data-cpp-color="punctuation">(</span><span data-cpp-color="local">reliable_writer</span> <span data-cpp-color="punctuation">==</span> <span data-cpp-color="macro">NULL</span><span data-cpp-color="punctuation">)</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <span data-cpp-color="number">1</span><span data-cpp-color="punctuation">;</span></div>
+<div class="ttc" id="adcps_8h_html_aef050d156bdedb8420512d768ee2056a"><div class="ttname"><a href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a></div><div class="ttdeci">struct _dds_DataWriter dds_DataWriter</div><div class="ttdoc">DataWriter allows the application to set the value of the data to be published under a given Topic</div><div class="ttdef"><b>정의</b> dcps.h:314</div></div>
+<div class="ttc" id="agroup__c__publication_html_ga958e268a7f8a23565b240d8ddd7b02bc"><div class="ttname"><a href="group__c__publication.html#ga958e268a7f8a23565b240d8ddd7b02bc">dds_Publisher_create_datawriter</a></div><div class="ttdeci">dds_DataWriter * dds_Publisher_create_datawriter(dds_Publisher *self, const dds_Topic *a_topic, const dds_DataWriterQos *qos, const dds_DataWriterListener *a_listener, dds_StatusMask mask)</div><div class="ttdoc">Creates a DataWriter</div></div>
+<div class="ttc" id="agroup__c__publication_html_gac0a2ccd6ea3ae076146ea2c38c81ea7f"><div class="ttname"><a href="group__c__publication.html#gac0a2ccd6ea3ae076146ea2c38c81ea7f">dds_Publisher_get_default_datawriter_qos</a></div><div class="ttdeci">dds_ReturnCode_t dds_Publisher_get_default_datawriter_qos(dds_Publisher *self, dds_DataWriterQos *qos)</div><div class="ttdoc">Retrieves the default value of the DataWriter QoS, that is, the QoS policies which will be used for n...</div></div>
+<div class="ttc" id="agroup__c__qos_html_ga9a29f786419128224bc05a596630e862"><div class="ttname"><a href="group__c__qos.html#ga9a29f786419128224bc05a596630e862">dds_DataWriterQos_finalize</a></div><div class="ttdeci">dds_ReturnCode_t dds_DataWriterQos_finalize(dds_DataWriterQos *qos)</div><div class="ttdoc">Finalizes the QoS policies of the DataWriter.</div></div>
+<div class="ttc" id="astructdds___data_writer_qos_html"><div class="ttname"><a href="structdds___data_writer_qos.html">dds_DataWriterQos</a></div><div class="ttdef"><b>정의</b> dcps.h:1065</div></div>
+<div class="ttc" id="astructdds___data_writer_qos_html_ade1da2414ee2a88675727689a7be3bc9"><div class="ttname"><a href="structdds___data_writer_qos.html#ade1da2414ee2a88675727689a7be3bc9">dds_DataWriterQos::reliability</a></div><div class="ttdeci">dds_ReliabilityQosPolicy reliability</div><div class="ttdef"><b>정의</b> dcps.h:1071</div></div>
+</div><!-- fragment --> </div></div><!-- contents -->
+</div><!-- doc-content -->
+<div class="page-nav-panel" id="page-nav">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div class="navpath" id="nav-path"><!-- id is needed for treeview function! -->
+<ul>
+<li class="footer">다음에 의해 생성됨 :  <a href="https://www.doxygen.org/index.html"><img alt="doxygen" class="footer" height="31" src="doxygen.svg" width="104"/></a> 1.18.0 </li>
+</ul>
+</div>
+</body>
+</html>

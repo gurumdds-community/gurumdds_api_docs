@@ -1,0 +1,27 @@
+var searchData=
+[
+  ['read_20or_20take_20samples_0',['Read or take samples',['../group__c__tutorial__receive.html#c_receive_samples',1,'']]],
+  ['reader_1',['Reader',['../group__c__tutorial__endpoints.html#c_create_endpoints',1,'Create a Writer and a Reader'],['../group__c__tutorial__endpoints.html',1,'Publisher, Subscriber, Writer, and Reader']]],
+  ['reader_5fdata_5flifecycle_2',['reader_data_lifecycle',['../structdds___data_reader_qos.html#a11605d369a6f2d5594490426c9e96c94',1,'dds_DataReaderQos']]],
+  ['readers_3',['Late-joining Readers',['../group__c__tutorial__late__join.html',1,'']]],
+  ['receive_20loop_4',['Stop a receive loop',['../group__c__tutorial__receive.html#c_wait_shutdown',1,'']]],
+  ['receive_20on_20linux_5',['First send and receive on Linux',['../c_example_hello.html#c_first_exchange',1,'']]],
+  ['receive_20only_20matching_20samples_6',['Receive only matching samples',['../group__c__tutorial__filter.html#c_filter_samples',1,'']]],
+  ['receive_20sequences_7',['Allocate and release receive sequences',['../group__c__tutorial__buffers.html',1,'']]],
+  ['reception_5ftimestamp_8',['reception_timestamp',['../structdds___sample_info_ex.html#a18bd3f129e10fc4a15d419d804cb226c',1,'dds_SampleInfoEx']]],
+  ['reference_9',['GurumDDS C API Reference',['../index.html',1,'']]],
+  ['reference_2edox_10',['Reference.dox',['../_reference_8dox.html',1,'']]],
+  ['register_20a_20c_20type_20and_20create_20a_20topic_11',['Register a C type and create a Topic',['../group__c__tutorial__topic.html#c_generate_type',1,'']]],
+  ['release_20receive_20sequences_12',['Allocate and release receive sequences',['../group__c__tutorial__buffers.html',1,'']]],
+  ['reliability_13',['reliability',['../structdds___topic_qos.html#a288016b077501332d411cd3b169896f1',1,'dds_TopicQos::reliability'],['../structdds___data_writer_qos.html#ade1da2414ee2a88675727689a7be3bc9',1,'dds_DataWriterQos::reliability'],['../structdds___data_reader_qos.html#a89848fd343aa5acd39098a899787b05c',1,'dds_DataReaderQos::reliability'],['../structdds___topic_builtin_topic_data.html#ae4c767d13e282ea9fa7f36052317758c',1,'dds_TopicBuiltinTopicData::reliability'],['../structdds___publication_builtin_topic_data.html#ac18146aa4e867a0271045122618df382',1,'dds_PublicationBuiltinTopicData::reliability'],['../structdds___subscription_builtin_topic_data.html#afe64e6901c5b57986ed923b1f41fc925',1,'dds_SubscriptionBuiltinTopicData::reliability']]],
+  ['reliability_20mismatch_14',['Reproduce and correct a Reliability mismatch',['../group__c__tutorial__matching.html#c_retry_reliability',1,'']]],
+  ['reliable_20delivery_15',['reliable delivery',['../group__c__tutorial__qos.html#c_writer_reliability',1,'Offer reliable delivery'],['../group__c__tutorial__qos.html',1,'QoS and reliable delivery'],['../group__c__tutorial__qos.html#c_reader_reliability',1,'Request reliable delivery']]],
+  ['reproduce_20and_20correct_20a_20reliability_20mismatch_16',['Reproduce and correct a Reliability mismatch',['../group__c__tutorial__matching.html#c_retry_reliability',1,'']]],
+  ['request_20reliable_20delivery_17',['Request reliable delivery',['../group__c__tutorial__qos.html#c_reader_reliability',1,'']]],
+  ['resource_20limits_18',['History and resource limits',['../group__c__tutorial__history.html',1,'']]],
+  ['resource_5flimits_19',['resource_limits',['../structdds___topic_qos.html#ad21bf4a75d8b008a7c32939bf2b797f0',1,'dds_TopicQos::resource_limits'],['../structdds___data_writer_qos.html#aab062f9d4ea78881e9dc6206248e50f1',1,'dds_DataWriterQos::resource_limits'],['../structdds___data_reader_qos.html#a87a406a0cbe62e66618fee4afe907f81',1,'dds_DataReaderQos::resource_limits'],['../structdds___topic_builtin_topic_data.html#a0fd3f6f2d620a298949885b8b6605002',1,'dds_TopicBuiltinTopicData::resource_limits']]],
+  ['return_20loans_20and_20delete_20entities_20',['Return loans and delete entities',['../group__c__tutorial__cleanup.html#c_cleanup_entities',1,'']]],
+  ['return_20values_21',['Return values',['../group__c__conventions.html#c_conventions_results',1,'']]],
+  ['returning_20the_20loan_22',['Keep a string after returning the loan',['../group__c__tutorial__reader__selection.html#c_reader_copy_payload',1,'']]],
+  ['run_23',['Generate, build, and run',['../group__c__tutorial__idl__project.html#c_idl_build',1,'']]]
+];

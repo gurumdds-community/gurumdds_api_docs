@@ -32,7 +32,7 @@
    <div id="projectname">GurumDDS C++ API Reference<span id="projectnumber"> 1.3.2</span>
    </div>
   </td>
- <td class="doc-language-cell"><div class="doc-header-controls"><button aria-pressed="false" class="doc-theme" type="button">Dark mode</button><label class="doc-language"><select aria-label="Documentation language" data-current="0"><option lang="en" selected="selected" value="../en/group__dds__howto.html">English</option><option lang="en" value="../ko/group__dds__howto.html">Korean</option></select></label></div></td></tr>
+ <td class="doc-language-cell"><div class="doc-header-controls"><button aria-pressed="false" class="doc-theme" type="button">Dark mode</button><label class="doc-language"><select aria-label="Documentation language" data-current="0"><option lang="en" selected="selected" value="../en/group__dds__howto.html">English</option><option lang="ko" value="../ko/group__dds__howto.html">한국어</option></select></label></div></td></tr>
  </tbody>
 </table>
 </div>
@@ -119,10 +119,11 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('group__dds__ho
 <div class="textblock"><p>Start with <a class="el" href="group__dds__tutorial__participant.html" title="Domain participants">Domain participants</a>. Create a Topic, then create a Publisher and DataWriter on the sending side and a Subscriber and DataReader on the receiving side. Follow <a class="el" href="group__dds__tutorial__idl__example.html" title="Generate and use C++ code from IDL">Generate and use C++ code from IDL</a> when you are ready to define your own type.</p>
 <p>The object tutorials explain this sequence using the same names for handles. Each complete program sets its own domain ID and topic name. When combining snippets in your program, use the same domain and topic name on both sides.</p>
 <h1 class="doxsection"><a class="anchor" id="dds_tutorial_build"></a>
-Build and run the tutorial programs</h1>
-<p>Set up the Linux build in <a class="el" href="group__dds__domain.html#getting_started_build" title="Build the C++ binding and run a reliable round trip on Linux">Build the C++ binding and run a reliable round trip on Linux</a>. Run each tutorial's build command from <span class="tt">build/tutorials</span> and run the executable from its <span class="tt">bin</span> directory.</p>
-<p>The send-and-receive programs create both endpoints in one process. Most use <span class="tt">Hello::Msg</span> from <span class="tt">example/helloworld_keyed/HelloWorld.idl</span>. Shared checks and waits are defined in <span class="tt">example/howto/demo.hpp</span>.</p>
-<p>For a first send-and-receive run, follow <a class="el" href="group__dds__tutorial__reader.html#dds_tutorial_src_reliable_receive" title="Reliable send and receive">Reliable send and receive</a> in the DataReader tutorial. </p>
+Tutorial listings and runnable projects</h1>
+<p>The snippets and full C++ listings under <span class="tt">doc/tutorials</span> illustrate API usage. The normal C++ binding build does not build them as examples.</p>
+<p>The send-and-receive listings create both endpoints in one process. Most use <span class="tt">Hello::Msg</span> from <span class="tt">example/helloworld_keyed/HelloWorld.idl</span>. Shared checks and waits are defined in <span class="tt">doc/tutorials/demo.hpp</span>.</p>
+<p>See <a class="el" href="group__dds__tutorial__reader.html#dds_tutorial_src_reliable_receive" title="Reliable send and receive">Reliable send and receive</a> in the DataReader tutorial for a complete send-and-receive listing.</p>
+<p>To build a standalone program that generates a type and creates a Topic, follow <a class="el" href="group__dds__tutorial__idl__example.html" title="Generate and use C++ code from IDL">Generate and use C++ code from IDL</a>. Its CMake project lives in <span class="tt">doc/tutorials/idl_example</span>. To run separate Publisher and Subscriber processes instead, follow <a class="el" href="group__dds__domain.html#getting_started" title="Send and receive your first sample">Send and receive your first sample</a> or choose a pair from <a class="el" href="examples.html" title="Examples">Examples</a>. </p>
 </div><div class="dds-table-scroll"><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader" id="header-groups"><a id="groups" name="groups"></a>
 Modules</h2></td></tr>

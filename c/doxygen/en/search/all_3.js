@@ -1,0 +1,25 @@
+var searchData=
+[
+  ['c_20api_20reference_0',['GurumDDS C API Reference',['../index.html',1,'']]],
+  ['c_20code_20from_20idl_20and_20build_20a_20program_1',['Generate C code from IDL and build a program',['../group__c__tutorial__idl__project.html',1,'']]],
+  ['c_20type_20and_20create_20a_20topic_2',['Register a C type and create a Topic',['../group__c__tutorial__topic.html#c_generate_type',1,'']]],
+  ['change_20content_20filter_20parameters_3',['Change content filter parameters',['../group__c__tutorial__filter__parameters.html',1,'']]],
+  ['check_20which_20participant_20owns_20an_20entity_4',['Check which participant owns an entity',['../group__c__tutorial__domain.html#c_participant_contains',1,'']]],
+  ['cleanup_5',['Entity cleanup',['../group__c__tutorial__cleanup.html',1,'']]],
+  ['clear_6',['clear',['../struct__dds___type_support__ops.html#a58997d999276f9e0838e5681ba297294',1,'_dds_TypeSupport_ops']]],
+  ['code_20from_20idl_20and_20build_20a_20program_7',['Generate C code from IDL and build a program',['../group__c__tutorial__idl__project.html',1,'']]],
+  ['coherent_5faccess_8',['coherent_access',['../structdds___presentation_qos_policy.html#abcb7570ad45891a93366291096b878f9',1,'dds_PresentationQosPolicy']]],
+  ['conditions_9',['WaitSet and Conditions',['../group__c__conditions.html',1,'']]],
+  ['content_20filter_20parameters_10',['Change content filter parameters',['../group__c__tutorial__filter__parameters.html',1,'']]],
+  ['contentfilteredtopic_11',['ContentFilteredTopic',['../group__c__tutorial__filter.html',1,'ContentFilteredTopic'],['../c_example_contentfiltered.html',1,'ContentFilteredTopic']]],
+  ['context_12',['context',['../struct__dds___type_support__ops.html#afa56cfb3dddec726c39e082330cea1f1',1,'_dds_TypeSupport_ops']]],
+  ['conventions_13',['Conventions',['../group__c__conventions.html',1,'']]],
+  ['correct_20a_20reliability_20mismatch_14',['Reproduce and correct a Reliability mismatch',['../group__c__tutorial__matching.html#c_retry_reliability',1,'']]],
+  ['count_15',['count',['../structdds___qos_policy_count.html#a5121bb713c67845055c5759224819e80',1,'dds_QosPolicyCount']]],
+  ['create_20a_20domainparticipant_16',['Create a DomainParticipant',['../group__c__tutorial__domain.html#c_create_participant',1,'']]],
+  ['create_20a_20topic_17',['Register a C type and create a Topic',['../group__c__tutorial__topic.html#c_generate_type',1,'']]],
+  ['create_20a_20writer_20and_20a_20reader_18',['Create a Writer and a Reader',['../group__c__tutorial__endpoints.html#c_create_endpoints',1,'']]],
+  ['creating_20a_20participant_19',['Set UserData when creating a participant',['../group__c__tutorial__domain.html#c_participant_qos',1,'']]],
+  ['current_5fcount_20',['current_count',['../structdds___publication_matched_status.html#ad144c0501e486fbaa9db1597994d54db',1,'dds_PublicationMatchedStatus::current_count'],['../structdds___subscription_matched_status.html#af8d29fee8df974aa2254eedcf1e944a9',1,'dds_SubscriptionMatchedStatus::current_count']]],
+  ['current_5fcount_5fchange_21',['current_count_change',['../structdds___publication_matched_status.html#a5928126ccbe24afea71884444860d499',1,'dds_PublicationMatchedStatus::current_count_change'],['../structdds___subscription_matched_status.html#af49dfb32310f8005679e1e63879755fd',1,'dds_SubscriptionMatchedStatus::current_count_change']]]
+];

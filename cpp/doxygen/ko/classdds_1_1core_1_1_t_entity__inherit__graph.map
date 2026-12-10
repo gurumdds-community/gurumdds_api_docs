@@ -1,11 +1,11 @@
 <map id="dds::core::TEntity&lt; DELEGATE &gt;" name="dds::core::TEntity&lt; DELEGATE &gt;">
-<area shape="rect" id="Node000001" target="_top" title="DDS Entity handle에 대한 일반적인 작업을 제공합니다." alt="" coords="268,93,393,133"/>
-<area shape="rect" id="Node000003" href="$classdds_1_1domain_1_1_t_domain_participant.html" target="_top" title="DDS domain에 참여하고 그 안에서 생성된 Entity를 소유합니다." alt="" coords="5,181,235,221"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="273,141,167,184,165,179,271,136"/>
-<area shape="rect" id="Node000004" href="$classdds_1_1pub_1_1_t_publisher.html" target="_top" title="DataWriter를 소유하고 게시 기본값을 구성합니다." alt="" coords="259,181,403,221"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="333,147,333,181,328,181,328,147"/>
-<area shape="rect" id="Node000005" href="$classdds_1_1sub_1_1_t_subscriber.html" target="_top" title="DataReader를 소유하고 구독 기본값을 구성합니다." alt="" coords="427,181,576,221"/>
-<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="382,137,465,179,463,184,379,142"/>
-<area shape="rect" id="Node000002" href="$classdds_1_1core_1_1_reference.html" target="_top" title="DDS 참조 타입에 대한 공유&#45;handle 연산을 정의합니다." alt="" coords="259,5,403,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="333,59,333,93,328,93,328,59"/>
+<area shape="rect" id="Node000001" target="_top" title="DDS Entity handle에 대한 일반적인 작업을 제공합니다." alt="" coords="242,96,357,139"/>
+<area shape="rect" id="Node000003" href="$classdds_1_1domain_1_1_t_domain_participant.html" target="_top" title="DDS domain에 참여하고 그 안에서 생성된 Entity를 소유합니다." alt="" coords="5,187,210,229"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="245,144,152,189,150,184,240,146"/>
+<area shape="rect" id="Node000004" href="$classdds_1_1pub_1_1_t_publisher.html" target="_top" title="DataWriter를 소유하고 게시 기본값을 구성합니다." alt="" coords="234,187,365,229"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="302,152,302,188,297,185,298,156"/>
+<area shape="rect" id="Node000005" href="$classdds_1_1sub_1_1_t_subscriber.html" target="_top" title="DataReader를 소유하고 구독 기본값을 구성합니다." alt="" coords="389,187,528,229"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="350,143,425,187,420,187,348,149"/>
+<area shape="rect" id="Node000002" href="$classdds_1_1core_1_1_reference.html" target="_top" title="DDS 참조 타입에 대한 공유&#45;handle 연산을 정의합니다." alt="" coords="233,5,366,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="301,61,302,97,297,95,298,65"/>
 </map>

@@ -1,0 +1,1641 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html lang="ko" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta content="text/xhtml;charset=utf-8" http-equiv="Content-Type"/>
+<meta content="IE=11" http-equiv="X-UA-Compatible"/>
+<meta content="Doxygen 1.18.0" name="generator"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>GurumDDS C API Reference: Domain</title>
+<link href="gurum-networks-logo.png" rel="icon" type="image/x-icon"/>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script src="codefolding.js" type="text/javascript"></script>
+<script src="clipboard.js" type="text/javascript"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script src="navtreedata.js" type="text/javascript"></script>
+<script src="navtree.js" type="text/javascript"></script>
+<script src="cookie.js" type="text/javascript"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script src="search/searchdata.js" type="text/javascript"></script>
+<script src="search/search.js" type="text/javascript"></script>
+<script src="theme.js" type="text/javascript"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css"/>
+<link href="reference.css" rel="stylesheet" type="text/css"/>
+<link href="../en/group__c__domain.html" hreflang="en" rel="alternate"/><link href="../ko/group__c__domain.html" hreflang="ko" rel="alternate"/><script defer="defer" src="ReferenceUi.js"></script><script defer="defer" src="language.js"></script></head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellpadding="0" cellspacing="0">
+<tbody>
+<tr id="projectrow">
+
+<td id="projectalign">
+<div id="projectname">GurumDDS C API Reference<span id="projectnumber"> 3.2.36</span>
+</div>
+</td>
+<td class="doc-language-cell"><div class="doc-header-controls"><button aria-label="다크 모드" aria-pressed="false" class="doc-theme" type="button"></button><label class="doc-language"><select aria-label="문서 언어" data-current="1"><option lang="en" value="../en/group__c__domain.html">English</option><option lang="ko" selected="selected" value="../ko/group__c__domain.html">한국어</option></select></label></div></td></tr>
+</tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 다음에 의해 생성됨 :  Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script id="doxygen-config" type="application/json">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script src="menudata.js" type="text/javascript"></script>
+<script src="menu.js" type="text/javascript"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+<ul class="sm sm-dox" id="main-menu">
+<li id="searchBoxPos2">
+<div class="MSearchBoxInactive" id="MSearchBox">
+<span class="left">
+<span class="search-icon" id="MSearchSelect"><span class="search-icon-dropdown"></span></span>
+<input accesskey="S" id="MSearchField" placeholder="검색" type="text" value=""/>
+</span><span class="right">
+<a href="javascript:searchBox.CloseResultsWindow()" id="MSearchClose"><div class="close-icon" id="MSearchCloseImg"></div></a>
+</span>
+</div>
+</li>
+</ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div class="ui-resizable side-nav-resizable" id="side-nav">
+<div id="nav-tree">
+<div id="nav-tree-contents">
+<div class="sync" id="nav-sync"></div>
+</div>
+</div>
+<div class="ui-resizable-handle" id="splitbar">
+</div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('group__c__domain.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">로딩중...</div>
+<div class="SRStatus" id="Searching">검색중...</div>
+<div class="SRStatus" id="NoMatches">일치하는것 없음</div>
+</div>
+</div>
+</div>
+</div>
+<div class="header">
+<div class="headertitle"><div class="title">Domain <div class="ingroups"><a class="el" href="group__c__api.html">API 모듈</a></div></div></div>
+</div><!--header-->
+<div class="contents">
+<a id="details" name="details"></a><h2 class="groupheader" id="header-details">상세 설명</h2>
+<div class="textblock"><p>DomainParticipant로 domain에 참가하고 Topic, Publisher, Subscriber를 생성합니다. </p>
+<p><a class="el" href="#ga31983f682e1972fd6c0dd4a7fe385d62" title="Returns the DomainParticipantFactory singleton">dds_DomainParticipantFactory_get_instance()</a>로 팩터리를 얻습니다. 하위 Entity를 삭제한 뒤 <a class="el" href="#gaab3af94f9b22bdcbbab0b48c56e7e693" title="Deletes an existing DomainParticipant">dds_DomainParticipantFactory_delete_participant()</a>로 Participant를 삭제합니다.</p>
+<p>Domain ID는 discovery 범위를 정합니다. Topic 이름이 같아도 domain이 다르면 연결되지 않습니다. 기존 Participant의 domain은 <a class="el" href="#ga706106babb9e042e43e286c7601b4212" title="Retrieves the domain_id used to create the DomainParticipant The domain_id identifies the DDS domain ...">dds_DomainParticipant_get_domain_id()</a>로 확인합니다. 삭제 순서는 <a class="el" href="group__c__tutorial__cleanup.html#c_cleanup_entities" title="Entity 정리">Entity 정리</a>를 참조하세요. </p>
+</div><div class="dds-table-scroll"><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader" id="header-func-members"><a id="func-members" name="func-members"></a>
+함수</h2></td></tr>
+<tr class="memitem:gabffbc9a64fd3e4c3ab7cd53810d75f69" id="r_gabffbc9a64fd3e4c3ab7cd53810d75f69"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#gabffbc9a64fd3e4c3ab7cd53810d75f69">dds_DomainParticipant_set_qos</a> (<a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *self, const <a class="el" href="structdds___domain_participant_qos.html">dds_DomainParticipantQos</a> *qos)</td></tr>
+<tr class="memdesc:gabffbc9a64fd3e4c3ab7cd53810d75f69"><td class="mdescLeft"> </td><td class="mdescRight">Sets the QoS policies of the DomainParticipant  <br/></td></tr>
+<tr class="memitem:ga39c108f6557148569cf1f5119c4e1f90" id="r_ga39c108f6557148569cf1f5119c4e1f90"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga39c108f6557148569cf1f5119c4e1f90">dds_DomainParticipant_get_qos</a> (<a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *self, <a class="el" href="structdds___domain_participant_qos.html">dds_DomainParticipantQos</a> *qos)</td></tr>
+<tr class="memdesc:ga39c108f6557148569cf1f5119c4e1f90"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the QoS policies of the DomainParticipant  <br/></td></tr>
+<tr class="memitem:ga132a002e0734708540f290d5e0812bd8" id="r_ga132a002e0734708540f290d5e0812bd8"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga132a002e0734708540f290d5e0812bd8">dds_DomainParticipant_set_listener</a> (<a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *self, const <a class="el" href="dcps_8h.html#a693babaa5daf6ed62ff9347795e5ea25">dds_DomainParticipantListener</a> *l, <a class="el" href="dcps_8h.html#a396c68c0452099c1dfb0c78c7ce7cf4f">dds_StatusMask</a> mask)</td></tr>
+<tr class="memdesc:ga132a002e0734708540f290d5e0812bd8"><td class="mdescLeft"> </td><td class="mdescRight">Installs a Listener on the DomainParticipant.  <br/></td></tr>
+<tr class="memitem:ga9a8e8230980ed6163c9498cc2bffdc91" id="r_ga9a8e8230980ed6163c9498cc2bffdc91"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a693babaa5daf6ed62ff9347795e5ea25">dds_DomainParticipantListener</a> </td><td class="memItemRight"><a class="el" href="#ga9a8e8230980ed6163c9498cc2bffdc91">dds_DomainParticipant_get_listener</a> (<a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *self)</td></tr>
+<tr class="memdesc:ga9a8e8230980ed6163c9498cc2bffdc91"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the existing Listener attached to the DomainParticipant  <br/></td></tr>
+<tr class="memitem:ga41940c2d26e6f6696de7ed138431ac0b" id="r_ga41940c2d26e6f6696de7ed138431ac0b"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga41940c2d26e6f6696de7ed138431ac0b">dds_DomainParticipant_enable</a> (<a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *self)</td></tr>
+<tr class="memdesc:ga41940c2d26e6f6696de7ed138431ac0b"><td class="mdescLeft"> </td><td class="mdescRight">Enables the DomainParticipant  <br/></td></tr>
+<tr class="memitem:ga398f23aa143bc1243dcff51aebf5c9a6" id="r_ga398f23aa143bc1243dcff51aebf5c9a6"><td class="memItemLeft"><a class="el" href="dcps_8h.html#afa104ae24e5e37258ff865fd4d718c7d">dds_StatusCondition</a> * </td><td class="memItemRight"><a class="el" href="#ga398f23aa143bc1243dcff51aebf5c9a6">dds_DomainParticipant_get_statuscondition</a> (<a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *self)</td></tr>
+<tr class="memdesc:ga398f23aa143bc1243dcff51aebf5c9a6"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the StatusCondition associated with the DomainParticipant  <br/></td></tr>
+<tr class="memitem:ga213bae0f1c8872e232bade45bc07f5e1" id="r_ga213bae0f1c8872e232bade45bc07f5e1"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a396c68c0452099c1dfb0c78c7ce7cf4f">dds_StatusMask</a> </td><td class="memItemRight"><a class="el" href="#ga213bae0f1c8872e232bade45bc07f5e1">dds_DomainParticipant_get_status_changes</a> (<a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *self)</td></tr>
+<tr class="memdesc:ga213bae0f1c8872e232bade45bc07f5e1"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the list of communication statuses in the Entity that are 'triggered'  <br/></td></tr>
+<tr class="memitem:ga0238a09e456f8dd9294ce85ea86b2b3d" id="r_ga0238a09e456f8dd9294ce85ea86b2b3d"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a> </td><td class="memItemRight"><a class="el" href="#ga0238a09e456f8dd9294ce85ea86b2b3d">dds_DomainParticipant_get_instance_handle</a> (<a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *self)</td></tr>
+<tr class="memdesc:ga0238a09e456f8dd9294ce85ea86b2b3d"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the InstanceHandle_t that represents the DomainParticipant  <br/></td></tr>
+<tr class="memitem:ga546725460cc57bb77f7b977b2cb9dc80" id="r_ga546725460cc57bb77f7b977b2cb9dc80"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> * </td><td class="memItemRight"><a class="el" href="#ga546725460cc57bb77f7b977b2cb9dc80">dds_DomainParticipant_create_publisher</a> (<a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *self, const <a class="el" href="structdds___publisher_qos.html">dds_PublisherQos</a> *qos, const <a class="el" href="dcps_8h.html#ab9c406cb44384b9e97312f157f59b20c">dds_PublisherListener</a> *a_listener, <a class="el" href="dcps_8h.html#a396c68c0452099c1dfb0c78c7ce7cf4f">dds_StatusMask</a> mask)</td></tr>
+<tr class="memdesc:ga546725460cc57bb77f7b977b2cb9dc80"><td class="mdescLeft"> </td><td class="mdescRight">Creates a Publisher with the desired QoS policies and attaches to it the specified PublisherListener.  <br/></td></tr>
+<tr class="memitem:ga6c769063d3be3b1c259575431c2daf20" id="r_ga6c769063d3be3b1c259575431c2daf20"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga6c769063d3be3b1c259575431c2daf20">dds_DomainParticipant_delete_publisher</a> (<a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *self, <a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *publisher)</td></tr>
+<tr class="memdesc:ga6c769063d3be3b1c259575431c2daf20"><td class="mdescLeft"> </td><td class="mdescRight">Deletes an existing Publisher  <br/></td></tr>
+<tr class="memitem:ga3114bf8d60031ebe371d30e4158406ca" id="r_ga3114bf8d60031ebe371d30e4158406ca"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a9d9aee711d083c809fd118fd18837639">dds_Subscriber</a> * </td><td class="memItemRight"><a class="el" href="#ga3114bf8d60031ebe371d30e4158406ca">dds_DomainParticipant_create_subscriber</a> (<a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *self, const <a class="el" href="structdds___subscriber_qos.html">dds_SubscriberQos</a> *qos, const <a class="el" href="dcps_8h.html#a68c873cfd0e1b0bc98d699bd19ea87f6">dds_SubscriberListener</a> *a_listener, <a class="el" href="dcps_8h.html#a396c68c0452099c1dfb0c78c7ce7cf4f">dds_StatusMask</a> mask)</td></tr>
+<tr class="memdesc:ga3114bf8d60031ebe371d30e4158406ca"><td class="mdescLeft"> </td><td class="mdescRight">Creates a Subscriber with the desired QoS policies and attaches to it the specified SubscriberListener  <br/></td></tr>
+<tr class="memitem:ga712f55b0c4e1ee1594fd83470ebb1146" id="r_ga712f55b0c4e1ee1594fd83470ebb1146"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga712f55b0c4e1ee1594fd83470ebb1146">dds_DomainParticipant_delete_subscriber</a> (<a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *self, <a class="el" href="dcps_8h.html#a9d9aee711d083c809fd118fd18837639">dds_Subscriber</a> *subscriber)</td></tr>
+<tr class="memdesc:ga712f55b0c4e1ee1594fd83470ebb1146"><td class="mdescLeft"> </td><td class="mdescRight">Deletes an existing Subscriber  <br/></td></tr>
+<tr class="memitem:gaff1bf93c11e15aa0ec062ae65ed5e844" id="r_gaff1bf93c11e15aa0ec062ae65ed5e844"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a9d9aee711d083c809fd118fd18837639">dds_Subscriber</a> * </td><td class="memItemRight"><a class="el" href="#gaff1bf93c11e15aa0ec062ae65ed5e844">dds_DomainParticipant_get_builtin_subscriber</a> (<a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *self)</td></tr>
+<tr class="memdesc:gaff1bf93c11e15aa0ec062ae65ed5e844"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the built-in Subscriber  <br/></td></tr>
+<tr class="memitem:ga1cc22a7d49d597295c93e1764fdbce97" id="r_ga1cc22a7d49d597295c93e1764fdbce97"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga1cc22a7d49d597295c93e1764fdbce97">dds_DomainParticipant_delete_topic</a> (<a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *self, <a class="el" href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2">dds_Topic</a> *a_topic)</td></tr>
+<tr class="memdesc:ga1cc22a7d49d597295c93e1764fdbce97"><td class="mdescLeft"> </td><td class="mdescRight">Deletes a Topic  <br/></td></tr>
+<tr class="memitem:ga12e770857ee65db4569fda177909a5ee" id="r_ga12e770857ee65db4569fda177909a5ee"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2">dds_Topic</a> * </td><td class="memItemRight"><a class="el" href="#ga12e770857ee65db4569fda177909a5ee">dds_DomainParticipant_find_topic</a> (<a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *self, const char *topic_name, const <a class="el" href="structdds___duration__t.html">dds_Duration_t</a> *timeout)</td></tr>
+<tr class="memdesc:ga12e770857ee65db4569fda177909a5ee"><td class="mdescLeft"> </td><td class="mdescRight">Finds an existing (or ready to exist) enabled Topic, based on its name  <br/></td></tr>
+<tr class="memitem:gace5356a3ea91958df3cc6207bed2b501" id="r_gace5356a3ea91958df3cc6207bed2b501"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a0b1680ce93bf62d82822da4b85c151b1">dds_TopicDescription</a> * </td><td class="memItemRight"><a class="el" href="#gace5356a3ea91958df3cc6207bed2b501">dds_DomainParticipant_lookup_topicdescription</a> (<a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *self, const char *name)</td></tr>
+<tr class="memdesc:gace5356a3ea91958df3cc6207bed2b501"><td class="mdescLeft"> </td><td class="mdescRight">Gives access to an existing locally-created TopicDescription, based on its name  <br/></td></tr>
+<tr class="memitem:ga88c54080700e228d173d864e68f6221e" id="r_ga88c54080700e228d173d864e68f6221e"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a0b1680ce93bf62d82822da4b85c151b1">dds_TopicDescription</a> * </td><td class="memItemRight"><a class="el" href="#ga88c54080700e228d173d864e68f6221e">dds_DomainParticipant_lookup_topicdescription_w_index</a> (<a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *self, const char *name, <a class="el" href="dcps_8h.html#aae0aef117b6329b544b1b4831349934e">dds_UnsignedLong</a> index)</td></tr>
+<tr class="memdesc:ga88c54080700e228d173d864e68f6221e"><td class="mdescLeft"> </td><td class="mdescRight">Gives access to an existing locally-created TopicDescription, based on its name and index.  <br/></td></tr>
+<tr class="memitem:ga542b8adb1f57a13821540da1c12bf1e3" id="r_ga542b8adb1f57a13821540da1c12bf1e3"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga542b8adb1f57a13821540da1c12bf1e3">dds_DomainParticipant_delete_contentfilteredtopic</a> (<a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *self, <a class="el" href="dcps_8h.html#aa5803a83a21c6bef4f73a02a22a4bbc1">dds_ContentFilteredTopic</a> *a_contentfilteredtopic)</td></tr>
+<tr class="memdesc:ga542b8adb1f57a13821540da1c12bf1e3"><td class="mdescLeft"> </td><td class="mdescRight">Deletes a ContentFilteredTopic  <br/></td></tr>
+<tr class="memitem:ga1fb8cf21f763f2d1d97829fdc73e7808" id="r_ga1fb8cf21f763f2d1d97829fdc73e7808"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a7a6435432aaacefd92438f7b1e79ed7f">dds_MultiTopic</a> * </td><td class="memItemRight"><a class="el" href="#ga1fb8cf21f763f2d1d97829fdc73e7808">dds_DomainParticipant_create_multitopic</a> (<a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *self, const char *name, const char *type_name, const char *subscription_expression, const <a class="el" href="dcps_8h.html#a31640f8cf66add02c1a95933e07e2da5">dds_StringSeq</a> *expression_parameters)</td></tr>
+<tr class="memdesc:ga1fb8cf21f763f2d1d97829fdc73e7808"><td class="mdescLeft"> </td><td class="mdescRight">Creates a MultiTopic  <br/></td></tr>
+<tr class="memitem:ga2ada3c69dde3e883fb5c0a5445e184c2" id="r_ga2ada3c69dde3e883fb5c0a5445e184c2"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga2ada3c69dde3e883fb5c0a5445e184c2">dds_DomainParticipant_delete_multitopic</a> (<a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *self, <a class="el" href="dcps_8h.html#a7a6435432aaacefd92438f7b1e79ed7f">dds_MultiTopic</a> *a_multitopic)</td></tr>
+<tr class="memdesc:ga2ada3c69dde3e883fb5c0a5445e184c2"><td class="mdescLeft"> </td><td class="mdescRight">Deletes a MultiTopic  <br/></td></tr>
+<tr class="memitem:gab9bdd8133249b2caafc9b94e3159ec04" id="r_gab9bdd8133249b2caafc9b94e3159ec04"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#gab9bdd8133249b2caafc9b94e3159ec04">dds_DomainParticipant_delete_contained_entities</a> (<a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *self)</td></tr>
+<tr class="memdesc:gab9bdd8133249b2caafc9b94e3159ec04"><td class="mdescLeft"> </td><td class="mdescRight">Deletes all the entities that were created by means of the "create" operations on the DomainParticipant  <br/></td></tr>
+<tr class="memitem:ga23b5d27c9e25be63c653e71d3ff09865" id="r_ga23b5d27c9e25be63c653e71d3ff09865"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga23b5d27c9e25be63c653e71d3ff09865">dds_DomainParticipant_ignore_participant</a> (<a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *self, <a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a> handle)</td></tr>
+<tr class="memdesc:ga23b5d27c9e25be63c653e71d3ff09865"><td class="mdescLeft"> </td><td class="mdescRight">Instruct the Service to locally ignore a remote domain participant.  <br/></td></tr>
+<tr class="memitem:ga21affffb47873a788f7f2dd0f83c6fc0" id="r_ga21affffb47873a788f7f2dd0f83c6fc0"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga21affffb47873a788f7f2dd0f83c6fc0">dds_DomainParticipant_ignore_topic</a> (<a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *self, <a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a> handle)</td></tr>
+<tr class="memdesc:ga21affffb47873a788f7f2dd0f83c6fc0"><td class="mdescLeft"> </td><td class="mdescRight">Instruct the Service to locally ignore a Topic.  <br/></td></tr>
+<tr class="memitem:gab79c5be81bae52472ed6463696fa4731" id="r_gab79c5be81bae52472ed6463696fa4731"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#gab79c5be81bae52472ed6463696fa4731">dds_DomainParticipant_ignore_publication</a> (<a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *self, <a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a> handle)</td></tr>
+<tr class="memdesc:gab79c5be81bae52472ed6463696fa4731"><td class="mdescLeft"> </td><td class="mdescRight">Instruct the Service to locally ignore a remote publication.  <br/></td></tr>
+<tr class="memitem:ga698d6a5ade128ddb5373070ce25286b8" id="r_ga698d6a5ade128ddb5373070ce25286b8"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga698d6a5ade128ddb5373070ce25286b8">dds_DomainParticipant_ignore_subscription</a> (<a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *self, <a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a> handle)</td></tr>
+<tr class="memdesc:ga698d6a5ade128ddb5373070ce25286b8"><td class="mdescLeft"> </td><td class="mdescRight">Instruct the Service to locally ignore a remote subscription.  <br/></td></tr>
+<tr class="memitem:ga706106babb9e042e43e286c7601b4212" id="r_ga706106babb9e042e43e286c7601b4212"><td class="memItemLeft"><a class="el" href="dcps_8h.html#ad56b0470068eaab7c07eeef54607c006">dds_DomainId_t</a> </td><td class="memItemRight"><a class="el" href="#ga706106babb9e042e43e286c7601b4212">dds_DomainParticipant_get_domain_id</a> (<a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *self)</td></tr>
+<tr class="memdesc:ga706106babb9e042e43e286c7601b4212"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the domain_id used to create the DomainParticipant The domain_id identifies the DDS domain to which the DomainParticipant belongs.  <br/></td></tr>
+<tr class="memitem:ga6d72884bea471bd5008531c701790750" id="r_ga6d72884bea471bd5008531c701790750"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga6d72884bea471bd5008531c701790750">dds_DomainParticipant_assert_liveliness</a> (<a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *self)</td></tr>
+<tr class="memdesc:ga6d72884bea471bd5008531c701790750"><td class="mdescLeft"> </td><td class="mdescRight">Manually asserts the liveliness of the DomainParticipant.  <br/></td></tr>
+<tr class="memitem:gac5b311737d5bb2d9d4f66e650ffc1359" id="r_gac5b311737d5bb2d9d4f66e650ffc1359"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#gac5b311737d5bb2d9d4f66e650ffc1359">dds_DomainParticipant_set_default_publisher_qos</a> (<a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *self, const <a class="el" href="structdds___publisher_qos.html">dds_PublisherQos</a> *qos)</td></tr>
+<tr class="memdesc:gac5b311737d5bb2d9d4f66e650ffc1359"><td class="mdescLeft"> </td><td class="mdescRight">Sets a default value of the Publisher QoS policies  <br/></td></tr>
+<tr class="memitem:ga2aadb3afed7b23d0ee7f151afd85007a" id="r_ga2aadb3afed7b23d0ee7f151afd85007a"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga2aadb3afed7b23d0ee7f151afd85007a">dds_DomainParticipant_get_default_publisher_qos</a> (<a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *self, <a class="el" href="structdds___publisher_qos.html">dds_PublisherQos</a> *qos)</td></tr>
+<tr class="memdesc:ga2aadb3afed7b23d0ee7f151afd85007a"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves a default value of the Publisher QoS policies  <br/></td></tr>
+<tr class="memitem:ga5124f7e84d3eea40a572e0bf347f4761" id="r_ga5124f7e84d3eea40a572e0bf347f4761"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga5124f7e84d3eea40a572e0bf347f4761">dds_DomainParticipant_set_default_subscriber_qos</a> (<a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *self, const <a class="el" href="structdds___subscriber_qos.html">dds_SubscriberQos</a> *qos)</td></tr>
+<tr class="memdesc:ga5124f7e84d3eea40a572e0bf347f4761"><td class="mdescLeft"> </td><td class="mdescRight">Sets a default value of the Subscriber QoS policies  <br/></td></tr>
+<tr class="memitem:gab359e726de6c067bb9663b853f26e566" id="r_gab359e726de6c067bb9663b853f26e566"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#gab359e726de6c067bb9663b853f26e566">dds_DomainParticipant_get_default_subscriber_qos</a> (<a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *self, <a class="el" href="structdds___subscriber_qos.html">dds_SubscriberQos</a> *qos)</td></tr>
+<tr class="memdesc:gab359e726de6c067bb9663b853f26e566"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves a default value of the Subscriber QoS policies  <br/></td></tr>
+<tr class="memitem:gaeb5fe642ddf5f748b3d761988d33c0e9" id="r_gaeb5fe642ddf5f748b3d761988d33c0e9"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#gaeb5fe642ddf5f748b3d761988d33c0e9">dds_DomainParticipant_set_default_topic_qos</a> (<a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *self, const <a class="el" href="structdds___topic_qos.html">dds_TopicQos</a> *qos)</td></tr>
+<tr class="memdesc:gaeb5fe642ddf5f748b3d761988d33c0e9"><td class="mdescLeft"> </td><td class="mdescRight">Sets a default value of the Topic QoS policies  <br/></td></tr>
+<tr class="memitem:ga0acd0ae6bab15b9d4996c6a9cb37f6be" id="r_ga0acd0ae6bab15b9d4996c6a9cb37f6be"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga0acd0ae6bab15b9d4996c6a9cb37f6be">dds_DomainParticipant_get_default_topic_qos</a> (<a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *self, <a class="el" href="structdds___topic_qos.html">dds_TopicQos</a> *qos)</td></tr>
+<tr class="memdesc:ga0acd0ae6bab15b9d4996c6a9cb37f6be"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves a default value of the Topic QoS policies  <br/></td></tr>
+<tr class="memitem:ga52c06854fdcbdd73569e0a895825c3f6" id="r_ga52c06854fdcbdd73569e0a895825c3f6"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga52c06854fdcbdd73569e0a895825c3f6">dds_DomainParticipant_get_discovered_participants</a> (<a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *self, <a class="el" href="dcps_8h.html#ae4f7a81b1442db057413d98c4d45a8e5">dds_InstanceHandleSeq</a> *participant_handles)</td></tr>
+<tr class="memdesc:ga52c06854fdcbdd73569e0a895825c3f6"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the list of DomainParticipants that have been discovered in the domain  <br/></td></tr>
+<tr class="memitem:ga26437b670271deb4134edc4f0260c589" id="r_ga26437b670271deb4134edc4f0260c589"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga26437b670271deb4134edc4f0260c589">dds_DomainParticipant_get_discovered_participant_data</a> (<a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *self, <a class="el" href="structdds___participant_builtin_topic_data.html">dds_ParticipantBuiltinTopicData</a> *participant_data, <a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a> participant_handle)</td></tr>
+<tr class="memdesc:ga26437b670271deb4134edc4f0260c589"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves information on a DomainParticipant that has been discovered on the network  <br/></td></tr>
+<tr class="memitem:ga655ae7829581bb28baec77f511519a77" id="r_ga655ae7829581bb28baec77f511519a77"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga655ae7829581bb28baec77f511519a77">dds_DomainParticipant_get_discovered_topics</a> (<a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *self, <a class="el" href="dcps_8h.html#ae4f7a81b1442db057413d98c4d45a8e5">dds_InstanceHandleSeq</a> *topic_handles)</td></tr>
+<tr class="memdesc:ga655ae7829581bb28baec77f511519a77"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the list of Topics that have been discovered in the domain  <br/></td></tr>
+<tr class="memitem:ga8f199a6bde59c7cca55f02274cceea41" id="r_ga8f199a6bde59c7cca55f02274cceea41"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga8f199a6bde59c7cca55f02274cceea41">dds_DomainParticipant_get_discovered_topic_data</a> (<a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *self, <a class="el" href="structdds___topic_builtin_topic_data.html">dds_TopicBuiltinTopicData</a> *topic_data, <a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a> topic_handle)</td></tr>
+<tr class="memdesc:ga8f199a6bde59c7cca55f02274cceea41"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves information on a Topic that has been discovered on the network  <br/></td></tr>
+<tr class="memitem:gaafd681e42f5441a79770123c3f021126" id="r_gaafd681e42f5441a79770123c3f021126"><td class="memItemLeft">bool </td><td class="memItemRight"><a class="el" href="#gaafd681e42f5441a79770123c3f021126">dds_DomainParticipant_contains_entity</a> (<a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *self, <a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a> a_handle)</td></tr>
+<tr class="memdesc:gaafd681e42f5441a79770123c3f021126"><td class="mdescLeft"> </td><td class="mdescRight">Checks whether or not the given a_handle represents an Entity that was created from the DomainParticipant  <br/></td></tr>
+<tr class="memitem:ga191cc6af74da31ae58596e24c7cd4ea5" id="r_ga191cc6af74da31ae58596e24c7cd4ea5"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga191cc6af74da31ae58596e24c7cd4ea5">dds_DomainParticipant_get_current_time</a> (<a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *self, <a class="el" href="structdds___time__t.html">dds_Time_t</a> *current_time)</td></tr>
+<tr class="memdesc:ga191cc6af74da31ae58596e24c7cd4ea5"><td class="mdescLeft"> </td><td class="mdescRight">Returns the current value of the time that the service uses  <br/></td></tr>
+<tr class="memitem:ga31983f682e1972fd6c0dd4a7fe385d62" id="r_ga31983f682e1972fd6c0dd4a7fe385d62"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a1e1bca3a54fdec79250ca161021d8b65">dds_DomainParticipantFactory</a> * </td><td class="memItemRight"><a class="el" href="#ga31983f682e1972fd6c0dd4a7fe385d62">dds_DomainParticipantFactory_get_instance</a> (void)</td></tr>
+<tr class="memdesc:ga31983f682e1972fd6c0dd4a7fe385d62"><td class="mdescLeft"> </td><td class="mdescRight">Returns the DomainParticipantFactory singleton  <br/></td></tr>
+<tr class="memitem:ga78251eb2c0a554413e2cbe7f433b733e" id="r_ga78251eb2c0a554413e2cbe7f433b733e"><td class="memItemLeft">void </td><td class="memItemRight"><a class="el" href="#ga78251eb2c0a554413e2cbe7f433b733e">dds_DomainParticipantFactory_shutdown</a> (void)</td></tr>
+<tr class="memdesc:ga78251eb2c0a554413e2cbe7f433b733e"><td class="mdescLeft"> </td><td class="mdescRight">Explicitly releases all of data, entities, and system resources that used by service  <br/></td></tr>
+<tr class="memitem:ga3644bbf627b8fb627049ea74732eb7e2" id="r_ga3644bbf627b8fb627049ea74732eb7e2"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> * </td><td class="memItemRight"><a class="el" href="#ga3644bbf627b8fb627049ea74732eb7e2">dds_DomainParticipantFactory_create_participant</a> (<a class="el" href="dcps_8h.html#a1e1bca3a54fdec79250ca161021d8b65">dds_DomainParticipantFactory</a> *self, <a class="el" href="dcps_8h.html#ad56b0470068eaab7c07eeef54607c006">dds_DomainId_t</a> domain_id, const <a class="el" href="structdds___domain_participant_qos.html">dds_DomainParticipantQos</a> *qos, const <a class="el" href="dcps_8h.html#a693babaa5daf6ed62ff9347795e5ea25">dds_DomainParticipantListener</a> *a_listener, <a class="el" href="dcps_8h.html#a396c68c0452099c1dfb0c78c7ce7cf4f">dds_StatusMask</a> mask)</td></tr>
+<tr class="memdesc:ga3644bbf627b8fb627049ea74732eb7e2"><td class="mdescLeft"> </td><td class="mdescRight">DDS domain에 DomainParticipant를 생성합니다.  <br/></td></tr>
+<tr class="memitem:gaab3af94f9b22bdcbbab0b48c56e7e693" id="r_gaab3af94f9b22bdcbbab0b48c56e7e693"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#gaab3af94f9b22bdcbbab0b48c56e7e693">dds_DomainParticipantFactory_delete_participant</a> (<a class="el" href="dcps_8h.html#a1e1bca3a54fdec79250ca161021d8b65">dds_DomainParticipantFactory</a> *self, <a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *a_participant)</td></tr>
+<tr class="memdesc:gaab3af94f9b22bdcbbab0b48c56e7e693"><td class="mdescLeft"> </td><td class="mdescRight">Deletes an existing DomainParticipant  <br/></td></tr>
+<tr class="memitem:gaae0fab3af6a4d3e88d59e6f7cd3164de" id="r_gaae0fab3af6a4d3e88d59e6f7cd3164de"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> * </td><td class="memItemRight"><a class="el" href="#gaae0fab3af6a4d3e88d59e6f7cd3164de">dds_DomainParticipantFactory_lookup_participant</a> (<a class="el" href="dcps_8h.html#a1e1bca3a54fdec79250ca161021d8b65">dds_DomainParticipantFactory</a> *self, <a class="el" href="dcps_8h.html#ad56b0470068eaab7c07eeef54607c006">dds_DomainId_t</a> domain_id)</td></tr>
+<tr class="memdesc:gaae0fab3af6a4d3e88d59e6f7cd3164de"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves a previously created DomainParticipant belonging to specified domain_id  <br/></td></tr>
+<tr class="memitem:ga51a4eb7dcb0ab07b89d8647aa20e6d90" id="r_ga51a4eb7dcb0ab07b89d8647aa20e6d90"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga51a4eb7dcb0ab07b89d8647aa20e6d90">dds_DomainParticipantFactory_set_default_participant_qos</a> (<a class="el" href="dcps_8h.html#a1e1bca3a54fdec79250ca161021d8b65">dds_DomainParticipantFactory</a> *self, const <a class="el" href="structdds___domain_participant_qos.html">dds_DomainParticipantQos</a> *qos)</td></tr>
+<tr class="memdesc:ga51a4eb7dcb0ab07b89d8647aa20e6d90"><td class="mdescLeft"> </td><td class="mdescRight">Sets a default value of the DomainParticipant QoS policies which will be used for newly created DomainParticipant entities in the case where the QoS policies are defaulted in the create_participant operation  <br/></td></tr>
+<tr class="memitem:gaf4871b98631d0eb7a8f35dd98e9c0c17" id="r_gaf4871b98631d0eb7a8f35dd98e9c0c17"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#gaf4871b98631d0eb7a8f35dd98e9c0c17">dds_DomainParticipantFactory_get_default_participant_qos</a> (<a class="el" href="dcps_8h.html#a1e1bca3a54fdec79250ca161021d8b65">dds_DomainParticipantFactory</a> *self, <a class="el" href="structdds___domain_participant_qos.html">dds_DomainParticipantQos</a> *qos)</td></tr>
+<tr class="memdesc:gaf4871b98631d0eb7a8f35dd98e9c0c17"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the default value of the DomainParticipant QoS  <br/></td></tr>
+<tr class="memitem:ga830c3beb7c21c0111c918b11d4c4c763" id="r_ga830c3beb7c21c0111c918b11d4c4c763"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga830c3beb7c21c0111c918b11d4c4c763">dds_DomainParticipantFactory_set_qos</a> (<a class="el" href="dcps_8h.html#a1e1bca3a54fdec79250ca161021d8b65">dds_DomainParticipantFactory</a> *self, const <a class="el" href="structdds___domain_participant_factory_qos.html">dds_DomainParticipantFactoryQos</a> *qos)</td></tr>
+<tr class="memdesc:ga830c3beb7c21c0111c918b11d4c4c763"><td class="mdescLeft"> </td><td class="mdescRight">Sets the value of the DomainParticipantFactory QoS policies  <br/></td></tr>
+<tr class="memitem:ga212fe3b7ad62ef643ea844ed8cfc0732" id="r_ga212fe3b7ad62ef643ea844ed8cfc0732"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga212fe3b7ad62ef643ea844ed8cfc0732">dds_DomainParticipantFactory_get_qos</a> (<a class="el" href="dcps_8h.html#a1e1bca3a54fdec79250ca161021d8b65">dds_DomainParticipantFactory</a> *self, <a class="el" href="structdds___domain_participant_factory_qos.html">dds_DomainParticipantFactoryQos</a> *qos)</td></tr>
+<tr class="memdesc:ga212fe3b7ad62ef643ea844ed8cfc0732"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the value of the DomainParticipantFactory QoS policies  <br/></td></tr>
+</table></div>
+<a id="doc-func-members" name="doc-func-members"></a><h2 class="groupheader" id="header-doc-func-members">함수</h2>
+<a id="ga6d72884bea471bd5008531c701790750" name="ga6d72884bea471bd5008531c701790750"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga6d72884bea471bd5008531c701790750">◆ </a></span>dds_DomainParticipant_assert_liveliness()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DomainParticipant_assert_liveliness </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Manually asserts the liveliness of the DomainParticipant. </p>
+<p>This is used in combination with the LIVELINESS QoS policy to indicate to the Service that the entity remains active. This operation needs to only be used if the DomainParticipant contains DataWriter entities with the LIVELINESS set to MANUAL_BY_PARTICIPANT and it only affects the liveliness of those DataWriter entities. Otherwise, it has no effect</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domain participant</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="gaafd681e42f5441a79770123c3f021126" name="gaafd681e42f5441a79770123c3f021126"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaafd681e42f5441a79770123c3f021126">◆ </a></span>dds_DomainParticipant_contains_entity()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname">bool dds_DomainParticipant_contains_entity </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a></td> <td class="paramname"><span class="paramname"><em>a_handle</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Checks whether or not the given a_handle represents an Entity that was created from the DomainParticipant </p>
+<p>The containment applies recursively. That is, it applies both to entities (TopicDescription, Publisher, or Subscriber) created directly using the DomainParticipant as well as entities created using a contained Publisher, or Subscriber as the factory, and so forth</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domain participant </td></tr>
+<tr><td class="paramname">a_handle</td><td>entity handle</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>entity is contained or not </dd></dl>
+</div>
+</div>
+<a id="ga1fb8cf21f763f2d1d97829fdc73e7808" name="ga1fb8cf21f763f2d1d97829fdc73e7808"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga1fb8cf21f763f2d1d97829fdc73e7808">◆ </a></span>dds_DomainParticipant_create_multitopic()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a7a6435432aaacefd92438f7b1e79ed7f">dds_MultiTopic</a> * dds_DomainParticipant_create_multitopic </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const char *</td> <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const char *</td> <td class="paramname"><span class="paramname"><em>type_name</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const char *</td> <td class="paramname"><span class="paramname"><em>subscription_expression</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="dcps_8h.html#a31640f8cf66add02c1a95933e07e2da5">dds_StringSeq</a> *</td> <td class="paramname"><span class="paramname"><em>expression_parameters</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Creates a MultiTopic </p>
+<p>MultiTopic can be used to subscribe to multiple topics and combine/filter the received data into a resulting type. In particular, MultiTopic provides a content-based subscription mechanism. The resulting type is specified by the type_name argument. Prior to creating a MultiTopic the type must have been registered with the Service. This is done using the register_type operation on a derived class of the TypeSupport</p>
+<p>The list of topics and the logic used to combine filter and re-arrange the information from each Topic are specified using the subscription_expression and expression_parameters arguments. The syntax of the expression and parameters is described in OMG DCPS Standard</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domain participant </td></tr>
+<tr><td class="paramname">name</td><td>topic name </td></tr>
+<tr><td class="paramname">type_name</td><td>type name </td></tr>
+<tr><td class="paramname">subscription_expression</td><td>subscription expression </td></tr>
+<tr><td class="paramname">expression_parameters</td><td>expression parameters</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>newly created MultiTopic </dd></dl>
+</div>
+</div>
+<a id="ga546725460cc57bb77f7b977b2cb9dc80" name="ga546725460cc57bb77f7b977b2cb9dc80"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga546725460cc57bb77f7b977b2cb9dc80">◆ </a></span>dds_DomainParticipant_create_publisher()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> * dds_DomainParticipant_create_publisher </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="structdds___publisher_qos.html">dds_PublisherQos</a> *</td> <td class="paramname"><span class="paramname"><em>qos</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="dcps_8h.html#ab9c406cb44384b9e97312f157f59b20c">dds_PublisherListener</a> *</td> <td class="paramname"><span class="paramname"><em>a_listener</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a396c68c0452099c1dfb0c78c7ce7cf4f">dds_StatusMask</a></td> <td class="paramname"><span class="paramname"><em>mask</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Creates a Publisher with the desired QoS policies and attaches to it the specified PublisherListener. </p>
+<p>The created Publisher belongs to the DomainParticipant that is its factory</p>
+<p>If the specified QoS policies are not consistent, the operation will fail and no Publisher will be created. The special value PUBLISHER_QOS_DEFAULT can be used to indicate that the Publisher should be created with the default Publisher QoS set in the factory. The use of this value is equivalent to the application obtaining the default Publisher QoS by means of the operation get_default_publisher_qos and using the resulting QoS to create the Publisher</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domain participant </td></tr>
+<tr><td class="paramname">qos</td><td>publisher qos </td></tr>
+<tr><td class="paramname">a_listener</td><td>publisher listener </td></tr>
+<tr><td class="paramname">mask</td><td>publisher listener mask</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>newly created publisher </dd></dl>
+</div>
+</div>
+<a id="ga3114bf8d60031ebe371d30e4158406ca" name="ga3114bf8d60031ebe371d30e4158406ca"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga3114bf8d60031ebe371d30e4158406ca">◆ </a></span>dds_DomainParticipant_create_subscriber()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a9d9aee711d083c809fd118fd18837639">dds_Subscriber</a> * dds_DomainParticipant_create_subscriber </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="structdds___subscriber_qos.html">dds_SubscriberQos</a> *</td> <td class="paramname"><span class="paramname"><em>qos</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="dcps_8h.html#a68c873cfd0e1b0bc98d699bd19ea87f6">dds_SubscriberListener</a> *</td> <td class="paramname"><span class="paramname"><em>a_listener</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a396c68c0452099c1dfb0c78c7ce7cf4f">dds_StatusMask</a></td> <td class="paramname"><span class="paramname"><em>mask</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Creates a Subscriber with the desired QoS policies and attaches to it the specified SubscriberListener </p>
+<p>If the specified QoS policies are not consistent, the operation will fail and no Subscriber will be created. The special value SUBSCRIBER_QOS_DEFAULT can be used to indicate that the Subscriber should be created with the default Subscriber QoS set in the factory. The use of this value is equivalent to the application obtaining the default Subscriber QoS by means of the operation get_default_subscriber_qos and using the resulting QoS to create the Subscriber</p>
+<p>The created Subscriber belongs to the DomainParticipant that is its factory</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domain participant </td></tr>
+<tr><td class="paramname">qos</td><td>subscriber qos </td></tr>
+<tr><td class="paramname">a_listener</td><td>subscriber listener </td></tr>
+<tr><td class="paramname">mask</td><td>subscriber listener mask</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>newly created subscriber </dd></dl>
+</div>
+</div>
+<a id="gab9bdd8133249b2caafc9b94e3159ec04" name="gab9bdd8133249b2caafc9b94e3159ec04"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gab9bdd8133249b2caafc9b94e3159ec04">◆ </a></span>dds_DomainParticipant_delete_contained_entities()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DomainParticipant_delete_contained_entities </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Deletes all the entities that were created by means of the "create" operations on the DomainParticipant </p>
+<p>Deletes all contained Publisher, Subscriber, Topic, ContentFilteredTopic, and MultiTopic. Prior to deleting each contained entity, this operation will recursively call the corresponding delete_contained_entitiesoperation on each contained entity (if applicable). This pattern is applied recursively. In this manner the operation delete_contained_entities on the DomainParticipant will end up deleting all the entities recursively contained in the DomainParticipant, that is also the DataWriter, DataReader, as well as the QueryCondition and ReadCondition objects belonging to the contained DataReaders.The operation will return PRECONDITION_NOT_MET if the any of the contained entities is in a state where it cannot be deleted</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domain participant</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga542b8adb1f57a13821540da1c12bf1e3" name="ga542b8adb1f57a13821540da1c12bf1e3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga542b8adb1f57a13821540da1c12bf1e3">◆ </a></span>dds_DomainParticipant_delete_contentfilteredtopic()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DomainParticipant_delete_contentfilteredtopic </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#aa5803a83a21c6bef4f73a02a22a4bbc1">dds_ContentFilteredTopic</a> *</td> <td class="paramname"><span class="paramname"><em>a_contentfilteredtopic</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Deletes a ContentFilteredTopic </p>
+<p>The deletion of a ContentFilteredTopic is not allowed if there are any existing DataReader objects that are using the ContentFilteredTopic. If the delete_contentfilteredtopic operation is called on a ContentFilteredTopic with existing DataReader objects attached to it, it will return PRECONDITION_NOT_MET.The delete_contentfilteredtopic operation must be called on the same DomainParticipant object used to create the ContentFilteredTopic. If delete_contentfilteredtopic is called on a different DomainParticipant, the operation will have no effect and it will return PRECONDITION_NOT_MET</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domain participant </td></tr>
+<tr><td class="paramname">a_contentfilteredtopic</td><td>contentfilteredtopic</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga2ada3c69dde3e883fb5c0a5445e184c2" name="ga2ada3c69dde3e883fb5c0a5445e184c2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga2ada3c69dde3e883fb5c0a5445e184c2">◆ </a></span>dds_DomainParticipant_delete_multitopic()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DomainParticipant_delete_multitopic </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a7a6435432aaacefd92438f7b1e79ed7f">dds_MultiTopic</a> *</td> <td class="paramname"><span class="paramname"><em>a_multitopic</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Deletes a MultiTopic </p>
+<p>The deletion of a MultiTopic is not allowed if there are any existing DataReader objects that are using the MultiTopic. If the delete_multitopic operation is called on a MultiTopic with existing DataReader objects attached to it, it will return PRECONDITION_NOT_MET. The delete_multitopic operation must be called on the same DomainParticipant object used to create the MultiTopic. If delete_multitopic is called on a different DomainParticipant, the operation will have no effect and it will return PRECONDITION_NOT_MET</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domain participant </td></tr>
+<tr><td class="paramname">a_multitopic</td><td>multitopic</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga6c769063d3be3b1c259575431c2daf20" name="ga6c769063d3be3b1c259575431c2daf20"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga6c769063d3be3b1c259575431c2daf20">◆ </a></span>dds_DomainParticipant_delete_publisher()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DomainParticipant_delete_publisher </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *</td> <td class="paramname"><span class="paramname"><em>publisher</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Deletes an existing Publisher </p>
+<p>A Publisher cannot be deleted if it has any attached DataWriter objects. If delete_publisher is called on a Publisher with existing DataWriter object, it will return PRECONDITION_NOT_MET. The delete_publisher operation must be called on the same DomainParticipant object used to create the Publisher. If delete_publisher is called on a different DomainParticipant, the operation will have no effect and it will return PRECONDITION_NOT_MET</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domain participant </td></tr>
+<tr><td class="paramname">publisher</td><td>publisher</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga712f55b0c4e1ee1594fd83470ebb1146" name="ga712f55b0c4e1ee1594fd83470ebb1146"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga712f55b0c4e1ee1594fd83470ebb1146">◆ </a></span>dds_DomainParticipant_delete_subscriber()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DomainParticipant_delete_subscriber </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a9d9aee711d083c809fd118fd18837639">dds_Subscriber</a> *</td> <td class="paramname"><span class="paramname"><em>subscriber</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Deletes an existing Subscriber </p>
+<p>A Subscriber cannot be deleted if it has any attached DataReader objects. If the delete_subscriber operation is called on a Subscriber with existing DataReader objects, it will return PRECONDITION_NOT_MET.The delete_subscriber operation must be called on the same DomainParticipant object used to create the Subscriber. If delete_subscriber is called on a different DomainParticipant, the operation will have no effect and it will return PRECONDITION_NOT_MET</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domain participant </td></tr>
+<tr><td class="paramname">subscriber</td><td>subscriber</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga1cc22a7d49d597295c93e1764fdbce97" name="ga1cc22a7d49d597295c93e1764fdbce97"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga1cc22a7d49d597295c93e1764fdbce97">◆ </a></span>dds_DomainParticipant_delete_topic()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DomainParticipant_delete_topic </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2">dds_Topic</a> *</td> <td class="paramname"><span class="paramname"><em>a_topic</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Deletes a Topic </p>
+<p>The deletion of a Topic is not allowed if there are any existing DataReader, DataWriter, ContentFilteredTopic, or MultiTopicobjects that are using the Topic. If the delete_topic operation is called on a Topic with any of these existing objects attached to it, it will return PRECONDITION_NOT_MET. The delete_topic operation must be called on the same DomainParticipant object used to create the Topic. If delete_topic is called on a different DomainParticipant, the operation will have no effect and it will return PRECONDITION_NOT_MET</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domain participant </td></tr>
+<tr><td class="paramname">a_topic</td><td>topic</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga41940c2d26e6f6696de7ed138431ac0b" name="ga41940c2d26e6f6696de7ed138431ac0b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga41940c2d26e6f6696de7ed138431ac0b">◆ </a></span>dds_DomainParticipant_enable()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DomainParticipant_enable </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Enables the DomainParticipant </p>
+<p>The enable operation is idempotent. Calling enable on an already enabled Entity returns OK and has no effect</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domain participant</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga12e770857ee65db4569fda177909a5ee" name="ga12e770857ee65db4569fda177909a5ee"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga12e770857ee65db4569fda177909a5ee">◆ </a></span>dds_DomainParticipant_find_topic()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2">dds_Topic</a> * dds_DomainParticipant_find_topic </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const char *</td> <td class="paramname"><span class="paramname"><em>topic_name</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="structdds___duration__t.html">dds_Duration_t</a> *</td> <td class="paramname"><span class="paramname"><em>timeout</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Finds an existing (or ready to exist) enabled Topic, based on its name </p>
+<p>This operation takes as arguments the name of the Topic and a timeout. If a Topic of the same name already exists, it gives access to it, otherwise it waits (blocks the caller) until another mechanism creates it. If the operation times-out, a 'nil' value is returned</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domain participant </td></tr>
+<tr><td class="paramname">topic_name</td><td>topic name </td></tr>
+<tr><td class="paramname">timeout</td><td>timeout</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>topic </dd></dl>
+</div>
+</div>
+<a id="gaff1bf93c11e15aa0ec062ae65ed5e844" name="gaff1bf93c11e15aa0ec062ae65ed5e844"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaff1bf93c11e15aa0ec062ae65ed5e844">◆ </a></span>dds_DomainParticipant_get_builtin_subscriber()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a9d9aee711d083c809fd118fd18837639">dds_Subscriber</a> * dds_DomainParticipant_get_builtin_subscriber </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the built-in Subscriber </p>
+<p>Each DomainParticipant contains several built-in Topic objects as well as corresponding DataReader objects to access them. All these DataReader objects belong to a single built-in Subscriber. The built-in Topics are used to communicate information about other DomainParticipant, Topic, DataReader, and DataWriterobjects</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domain participant</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>built-in subscriber </dd></dl>
+</div>
+</div>
+<a id="ga191cc6af74da31ae58596e24c7cd4ea5" name="ga191cc6af74da31ae58596e24c7cd4ea5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga191cc6af74da31ae58596e24c7cd4ea5">◆ </a></span>dds_DomainParticipant_get_current_time()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DomainParticipant_get_current_time </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="structdds___time__t.html">dds_Time_t</a> *</td> <td class="paramname"><span class="paramname"><em>current_time</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Returns the current value of the time that the service uses </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domain participant </td></tr>
+<tr><td class="paramname">current_time</td><td>current time</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga2aadb3afed7b23d0ee7f151afd85007a" name="ga2aadb3afed7b23d0ee7f151afd85007a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga2aadb3afed7b23d0ee7f151afd85007a">◆ </a></span>dds_DomainParticipant_get_default_publisher_qos()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DomainParticipant_get_default_publisher_qos </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="structdds___publisher_qos.html">dds_PublisherQos</a> *</td> <td class="paramname"><span class="paramname"><em>qos</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves a default value of the Publisher QoS policies </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domain participant </td></tr>
+<tr><td class="paramname">qos</td><td>publisher qos</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="gab359e726de6c067bb9663b853f26e566" name="gab359e726de6c067bb9663b853f26e566"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gab359e726de6c067bb9663b853f26e566">◆ </a></span>dds_DomainParticipant_get_default_subscriber_qos()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DomainParticipant_get_default_subscriber_qos </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="structdds___subscriber_qos.html">dds_SubscriberQos</a> *</td> <td class="paramname"><span class="paramname"><em>qos</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves a default value of the Subscriber QoS policies </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domain participant </td></tr>
+<tr><td class="paramname">qos</td><td>subscriber qos</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga0acd0ae6bab15b9d4996c6a9cb37f6be" name="ga0acd0ae6bab15b9d4996c6a9cb37f6be"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga0acd0ae6bab15b9d4996c6a9cb37f6be">◆ </a></span>dds_DomainParticipant_get_default_topic_qos()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DomainParticipant_get_default_topic_qos </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="structdds___topic_qos.html">dds_TopicQos</a> *</td> <td class="paramname"><span class="paramname"><em>qos</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves a default value of the Topic QoS policies </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domain participant </td></tr>
+<tr><td class="paramname">qos</td><td>topic qos</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga26437b670271deb4134edc4f0260c589" name="ga26437b670271deb4134edc4f0260c589"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga26437b670271deb4134edc4f0260c589">◆ </a></span>dds_DomainParticipant_get_discovered_participant_data()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DomainParticipant_get_discovered_participant_data </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="structdds___participant_builtin_topic_data.html">dds_ParticipantBuiltinTopicData</a> *</td> <td class="paramname"><span class="paramname"><em>participant_data</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a></td> <td class="paramname"><span class="paramname"><em>participant_handle</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves information on a DomainParticipant that has been discovered on the network </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domain participant </td></tr>
+<tr><td class="paramname">participant_data</td><td>participant data </td></tr>
+<tr><td class="paramname">participant_handle</td><td>remote domain participants</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga52c06854fdcbdd73569e0a895825c3f6" name="ga52c06854fdcbdd73569e0a895825c3f6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga52c06854fdcbdd73569e0a895825c3f6">◆ </a></span>dds_DomainParticipant_get_discovered_participants()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DomainParticipant_get_discovered_participants </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#ae4f7a81b1442db057413d98c4d45a8e5">dds_InstanceHandleSeq</a> *</td> <td class="paramname"><span class="paramname"><em>participant_handles</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the list of DomainParticipants that have been discovered in the domain </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domain participant </td></tr>
+<tr><td class="paramname">participant_handles</td><td>remote domain participants</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga8f199a6bde59c7cca55f02274cceea41" name="ga8f199a6bde59c7cca55f02274cceea41"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga8f199a6bde59c7cca55f02274cceea41">◆ </a></span>dds_DomainParticipant_get_discovered_topic_data()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DomainParticipant_get_discovered_topic_data </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="structdds___topic_builtin_topic_data.html">dds_TopicBuiltinTopicData</a> *</td> <td class="paramname"><span class="paramname"><em>topic_data</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a></td> <td class="paramname"><span class="paramname"><em>topic_handle</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves information on a Topic that has been discovered on the network </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domain participant </td></tr>
+<tr><td class="paramname">topic_data</td><td>topic data </td></tr>
+<tr><td class="paramname">topic_handle</td><td>topic handle</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga655ae7829581bb28baec77f511519a77" name="ga655ae7829581bb28baec77f511519a77"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga655ae7829581bb28baec77f511519a77">◆ </a></span>dds_DomainParticipant_get_discovered_topics()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DomainParticipant_get_discovered_topics </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#ae4f7a81b1442db057413d98c4d45a8e5">dds_InstanceHandleSeq</a> *</td> <td class="paramname"><span class="paramname"><em>topic_handles</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the list of Topics that have been discovered in the domain </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domain participant </td></tr>
+<tr><td class="paramname">topic_handles</td><td>topic handles</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga706106babb9e042e43e286c7601b4212" name="ga706106babb9e042e43e286c7601b4212"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga706106babb9e042e43e286c7601b4212">◆ </a></span>dds_DomainParticipant_get_domain_id()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#ad56b0470068eaab7c07eeef54607c006">dds_DomainId_t</a> dds_DomainParticipant_get_domain_id </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the domain_id used to create the DomainParticipant The domain_id identifies the DDS domain to which the DomainParticipant belongs. </p>
+<p>each DDS domain represents a separate data "communication plane" isolated from other domains</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domain participant</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga0238a09e456f8dd9294ce85ea86b2b3d" name="ga0238a09e456f8dd9294ce85ea86b2b3d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga0238a09e456f8dd9294ce85ea86b2b3d">◆ </a></span>dds_DomainParticipant_get_instance_handle()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a> dds_DomainParticipant_get_instance_handle </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the InstanceHandle_t that represents the DomainParticipant </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domain participant</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>instance handle </dd></dl>
+</div>
+</div>
+<a id="ga9a8e8230980ed6163c9498cc2bffdc91" name="ga9a8e8230980ed6163c9498cc2bffdc91"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga9a8e8230980ed6163c9498cc2bffdc91">◆ </a></span>dds_DomainParticipant_get_listener()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a693babaa5daf6ed62ff9347795e5ea25">dds_DomainParticipantListener</a> dds_DomainParticipant_get_listener </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the existing Listener attached to the DomainParticipant </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domain participant</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>domain participant listener </dd></dl>
+</div>
+</div>
+<a id="ga39c108f6557148569cf1f5119c4e1f90" name="ga39c108f6557148569cf1f5119c4e1f90"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga39c108f6557148569cf1f5119c4e1f90">◆ </a></span>dds_DomainParticipant_get_qos()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DomainParticipant_get_qos </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="structdds___domain_participant_qos.html">dds_DomainParticipantQos</a> *</td> <td class="paramname"><span class="paramname"><em>qos</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the QoS policies of the DomainParticipant </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domain participant </td></tr>
+<tr><td class="paramname">qos</td><td>domain participant qos</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga213bae0f1c8872e232bade45bc07f5e1" name="ga213bae0f1c8872e232bade45bc07f5e1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga213bae0f1c8872e232bade45bc07f5e1">◆ </a></span>dds_DomainParticipant_get_status_changes()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a396c68c0452099c1dfb0c78c7ce7cf4f">dds_StatusMask</a> dds_DomainParticipant_get_status_changes </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the list of communication statuses in the Entity that are 'triggered' </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domain participant</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>statusmask </dd></dl>
+</div>
+</div>
+<a id="ga398f23aa143bc1243dcff51aebf5c9a6" name="ga398f23aa143bc1243dcff51aebf5c9a6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga398f23aa143bc1243dcff51aebf5c9a6">◆ </a></span>dds_DomainParticipant_get_statuscondition()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#afa104ae24e5e37258ff865fd4d718c7d">dds_StatusCondition</a> * dds_DomainParticipant_get_statuscondition </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the StatusCondition associated with the DomainParticipant </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domain participant</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>statuscondition </dd></dl>
+</div>
+</div>
+<a id="ga23b5d27c9e25be63c653e71d3ff09865" name="ga23b5d27c9e25be63c653e71d3ff09865"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga23b5d27c9e25be63c653e71d3ff09865">◆ </a></span>dds_DomainParticipant_ignore_participant()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DomainParticipant_ignore_participant </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a></td> <td class="paramname"><span class="paramname"><em>handle</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Instruct the Service to locally ignore a remote domain participant. </p>
+<p>From that point onwards the Service will locally behave as if the remote participant did not exist. This means it will ignore any Topic, publication, or subscription that originates on that domain participant</p>
+<p>This operation is not reversible</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domain participant </td></tr>
+<tr><td class="paramname">handle</td><td>remote domain participant handle</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="gab79c5be81bae52472ed6463696fa4731" name="gab79c5be81bae52472ed6463696fa4731"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gab79c5be81bae52472ed6463696fa4731">◆ </a></span>dds_DomainParticipant_ignore_publication()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DomainParticipant_ignore_publication </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a></td> <td class="paramname"><span class="paramname"><em>handle</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Instruct the Service to locally ignore a remote publication. </p>
+<p>After this call, any data written related to that publication will be ignored</p>
+<p>The DataWriter to ignore is identified by the handle argument. This handle is the one that appears in the SampleInfo retrieved when reading the data-samples from the built-in DataReader to the "DCPSPublication" topic.The ignore_publication operation is not required to be reversible. The Service offers no means to reverse it.Possible error codes returned in addition to the standar</p>
+<p>This operation is not reversible</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domain participant </td></tr>
+<tr><td class="paramname">handle</td><td>publication handle</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga698d6a5ade128ddb5373070ce25286b8" name="ga698d6a5ade128ddb5373070ce25286b8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga698d6a5ade128ddb5373070ce25286b8">◆ </a></span>dds_DomainParticipant_ignore_subscription()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DomainParticipant_ignore_subscription </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a></td> <td class="paramname"><span class="paramname"><em>handle</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Instruct the Service to locally ignore a remote subscription. </p>
+<p>After this call, any data received related to that subscription will be ignored</p>
+<p>This operation is not reversible</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domain participant </td></tr>
+<tr><td class="paramname">handle</td><td>subscription handle</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga21affffb47873a788f7f2dd0f83c6fc0" name="ga21affffb47873a788f7f2dd0f83c6fc0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga21affffb47873a788f7f2dd0f83c6fc0">◆ </a></span>dds_DomainParticipant_ignore_topic()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DomainParticipant_ignore_topic </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a></td> <td class="paramname"><span class="paramname"><em>handle</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Instruct the Service to locally ignore a Topic. </p>
+<p>This means it will locally ignore any publication or subscription to the Topic</p>
+<p>This operation is not reversible</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domain participant </td></tr>
+<tr><td class="paramname">handle</td><td>topic handle</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="gace5356a3ea91958df3cc6207bed2b501" name="gace5356a3ea91958df3cc6207bed2b501"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gace5356a3ea91958df3cc6207bed2b501">◆ </a></span>dds_DomainParticipant_lookup_topicdescription()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a0b1680ce93bf62d82822da4b85c151b1">dds_TopicDescription</a> * dds_DomainParticipant_lookup_topicdescription </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const char *</td> <td class="paramname"><span class="paramname"><em>name</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Gives access to an existing locally-created TopicDescription, based on its name </p>
+<p>If the operation fails to locate a TopicDescription, a 'nil' value is returned</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domain participant </td></tr>
+<tr><td class="paramname">name</td><td>topic description name</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>topic description </dd></dl>
+</div>
+</div>
+<a id="ga88c54080700e228d173d864e68f6221e" name="ga88c54080700e228d173d864e68f6221e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga88c54080700e228d173d864e68f6221e">◆ </a></span>dds_DomainParticipant_lookup_topicdescription_w_index()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a0b1680ce93bf62d82822da4b85c151b1">dds_TopicDescription</a> * dds_DomainParticipant_lookup_topicdescription_w_index </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const char *</td> <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#aae0aef117b6329b544b1b4831349934e">dds_UnsignedLong</a></td> <td class="paramname"><span class="paramname"><em>index</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Gives access to an existing locally-created TopicDescription, based on its name and index. </p>
+<p>If the operation fails to locate a TopicDescription, a 'nil' value is returned</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domain participant </td></tr>
+<tr><td class="paramname">name</td><td>topic description name </td></tr>
+<tr><td class="paramname">index</td><td>topic description index</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>topic description </dd></dl>
+</div>
+</div>
+<a id="gac5b311737d5bb2d9d4f66e650ffc1359" name="gac5b311737d5bb2d9d4f66e650ffc1359"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gac5b311737d5bb2d9d4f66e650ffc1359">◆ </a></span>dds_DomainParticipant_set_default_publisher_qos()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DomainParticipant_set_default_publisher_qos </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="structdds___publisher_qos.html">dds_PublisherQos</a> *</td> <td class="paramname"><span class="paramname"><em>qos</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Sets a default value of the Publisher QoS policies </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domain participant </td></tr>
+<tr><td class="paramname">qos</td><td>publisher qos</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga5124f7e84d3eea40a572e0bf347f4761" name="ga5124f7e84d3eea40a572e0bf347f4761"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga5124f7e84d3eea40a572e0bf347f4761">◆ </a></span>dds_DomainParticipant_set_default_subscriber_qos()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DomainParticipant_set_default_subscriber_qos </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="structdds___subscriber_qos.html">dds_SubscriberQos</a> *</td> <td class="paramname"><span class="paramname"><em>qos</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Sets a default value of the Subscriber QoS policies </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domain participant </td></tr>
+<tr><td class="paramname">qos</td><td>subscriber qos</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="gaeb5fe642ddf5f748b3d761988d33c0e9" name="gaeb5fe642ddf5f748b3d761988d33c0e9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaeb5fe642ddf5f748b3d761988d33c0e9">◆ </a></span>dds_DomainParticipant_set_default_topic_qos()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DomainParticipant_set_default_topic_qos </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="structdds___topic_qos.html">dds_TopicQos</a> *</td> <td class="paramname"><span class="paramname"><em>qos</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Sets a default value of the Topic QoS policies </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domain participant </td></tr>
+<tr><td class="paramname">qos</td><td>topic qos</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga132a002e0734708540f290d5e0812bd8" name="ga132a002e0734708540f290d5e0812bd8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga132a002e0734708540f290d5e0812bd8">◆ </a></span>dds_DomainParticipant_set_listener()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DomainParticipant_set_listener </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="dcps_8h.html#a693babaa5daf6ed62ff9347795e5ea25">dds_DomainParticipantListener</a> *</td> <td class="paramname"><span class="paramname"><em>l</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a396c68c0452099c1dfb0c78c7ce7cf4f">dds_StatusMask</a></td> <td class="paramname"><span class="paramname"><em>mask</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Installs a Listener on the DomainParticipant. </p>
+<p>The listener will only be invoked on the changes of communication status indicated by the specified mask</p>
+<p>Only one listener can be attached. If a listener was already set, the operation set_listener will replace it with the new one. Consequently if the value 'nil' is passed for the listener parameter to the set_listener operation, any existing listener will be removed</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domain participant </td></tr>
+<tr><td class="paramname">l</td><td>domain participant listener </td></tr>
+<tr><td class="paramname">mask</td><td>domain participant listener mask</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="gabffbc9a64fd3e4c3ab7cd53810d75f69" name="gabffbc9a64fd3e4c3ab7cd53810d75f69"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gabffbc9a64fd3e4c3ab7cd53810d75f69">◆ </a></span>dds_DomainParticipant_set_qos()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DomainParticipant_set_qos </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="structdds___domain_participant_qos.html">dds_DomainParticipantQos</a> *</td> <td class="paramname"><span class="paramname"><em>qos</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Sets the QoS policies of the DomainParticipant </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domain participant </td></tr>
+<tr><td class="paramname">qos</td><td>domain participant qos</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga3644bbf627b8fb627049ea74732eb7e2" name="ga3644bbf627b8fb627049ea74732eb7e2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga3644bbf627b8fb627049ea74732eb7e2">◆ </a></span>dds_DomainParticipantFactory_create_participant()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> * dds_DomainParticipantFactory_create_participant </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a1e1bca3a54fdec79250ca161021d8b65">dds_DomainParticipantFactory</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#ad56b0470068eaab7c07eeef54607c006">dds_DomainId_t</a></td> <td class="paramname"><span class="paramname"><em>domain_id</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="structdds___domain_participant_qos.html">dds_DomainParticipantQos</a> *</td> <td class="paramname"><span class="paramname"><em>qos</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="dcps_8h.html#a693babaa5daf6ed62ff9347795e5ea25">dds_DomainParticipantListener</a> *</td> <td class="paramname"><span class="paramname"><em>a_listener</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a396c68c0452099c1dfb0c78c7ce7cf4f">dds_StatusMask</a></td> <td class="paramname"><span class="paramname"><em>mask</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>DDS domain에 DomainParticipant를 생성합니다. </p>
+<p>팩터리의 현재 기본값을 사용하려면 dds_PARTICIPANT_QOS_DEFAULT의 주소를 전달합니다. QoS에 NULL을 지정하지 않습니다. 하위 Entity를 삭제한 뒤 이 팩터리에서 Participant를 삭제합니다.</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramdir">[in]</td><td class="paramname">self</td><td><a class="el" href="#ga31983f682e1972fd6c0dd4a7fe385d62" title="Returns the DomainParticipantFactory singleton">dds_DomainParticipantFactory_get_instance()</a>가 반환한 DomainParticipantFactory입니다. </td></tr>
+<tr><td class="paramdir">[in]</td><td class="paramname">domain_id</td><td>참가할 domain ID입니다. 0부터 232까지 지정합니다. </td></tr>
+<tr><td class="paramdir">[in]</td><td class="paramname">qos</td><td>적용할 QoS 또는 dds_PARTICIPANT_QOS_DEFAULT의 주소입니다. </td></tr>
+<tr><td class="paramdir">[in]</td><td class="paramname">a_listener</td><td>등록할 Listener입니다. 등록하지 않으려면 NULL을 전달합니다. </td></tr>
+<tr><td class="paramdir">[in]</td><td class="paramname">mask</td><td>Listener가 처리할 상태입니다.</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>생성한 Participant를 반환합니다. 생성하지 못하면 NULL을 반환합니다. </dd></dl>
+</div>
+</div>
+<a id="gaab3af94f9b22bdcbbab0b48c56e7e693" name="gaab3af94f9b22bdcbbab0b48c56e7e693"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaab3af94f9b22bdcbbab0b48c56e7e693">◆ </a></span>dds_DomainParticipantFactory_delete_participant()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DomainParticipantFactory_delete_participant </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a1e1bca3a54fdec79250ca161021d8b65">dds_DomainParticipantFactory</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>a_participant</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Deletes an existing DomainParticipant </p>
+<p>This operation can only be invoked if all domain entities belonging to the participant have already been deleted. Otherwise the error PRECONDITION_NOT_MET is returned</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domainparticipantfactory </td></tr>
+<tr><td class="paramname">a_participant</td><td>domainparticipant</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="gaf4871b98631d0eb7a8f35dd98e9c0c17" name="gaf4871b98631d0eb7a8f35dd98e9c0c17"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf4871b98631d0eb7a8f35dd98e9c0c17">◆ </a></span>dds_DomainParticipantFactory_get_default_participant_qos()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DomainParticipantFactory_get_default_participant_qos </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a1e1bca3a54fdec79250ca161021d8b65">dds_DomainParticipantFactory</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="structdds___domain_participant_qos.html">dds_DomainParticipantQos</a> *</td> <td class="paramname"><span class="paramname"><em>qos</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the default value of the DomainParticipant QoS </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domainparticipantfactory </td></tr>
+<tr><td class="paramname">qos</td><td>domainparticipant qos</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga31983f682e1972fd6c0dd4a7fe385d62" name="ga31983f682e1972fd6c0dd4a7fe385d62"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga31983f682e1972fd6c0dd4a7fe385d62">◆ </a></span>dds_DomainParticipantFactory_get_instance()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a1e1bca3a54fdec79250ca161021d8b65">dds_DomainParticipantFactory</a> * dds_DomainParticipantFactory_get_instance </td>
+<td>(</td>
+<td class="paramtype">void</td> <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Returns the DomainParticipantFactory singleton </p>
+<p>The operation is idempotent, that is, it can be called multiple times without side-effects and it will return the same DomainParticipantFactory instance</p>
+<dl class="section return"><dt>반환값</dt><dd>DomainParticipantFactory singleton </dd></dl>
+</div>
+</div>
+<a id="ga212fe3b7ad62ef643ea844ed8cfc0732" name="ga212fe3b7ad62ef643ea844ed8cfc0732"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga212fe3b7ad62ef643ea844ed8cfc0732">◆ </a></span>dds_DomainParticipantFactory_get_qos()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DomainParticipantFactory_get_qos </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a1e1bca3a54fdec79250ca161021d8b65">dds_DomainParticipantFactory</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="structdds___domain_participant_factory_qos.html">dds_DomainParticipantFactoryQos</a> *</td> <td class="paramname"><span class="paramname"><em>qos</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the value of the DomainParticipantFactory QoS policies </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domainparticipantfactory </td></tr>
+<tr><td class="paramname">qos</td><td>domainparticipantfactory qos</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="gaae0fab3af6a4d3e88d59e6f7cd3164de" name="gaae0fab3af6a4d3e88d59e6f7cd3164de"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaae0fab3af6a4d3e88d59e6f7cd3164de">◆ </a></span>dds_DomainParticipantFactory_lookup_participant()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> * dds_DomainParticipantFactory_lookup_participant </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a1e1bca3a54fdec79250ca161021d8b65">dds_DomainParticipantFactory</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#ad56b0470068eaab7c07eeef54607c006">dds_DomainId_t</a></td> <td class="paramname"><span class="paramname"><em>domain_id</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves a previously created DomainParticipant belonging to specified domain_id </p>
+<p>If no such DomainParticipant exists, the operation will return a 'nil' value. If multiple DomainParticipant entities belonging to that domain_id exist, then the operation will return one of them</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domainparticipantfactory </td></tr>
+<tr><td class="paramname">domain_id</td><td>domain id</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>domainparticipant </dd></dl>
+</div>
+</div>
+<a id="ga51a4eb7dcb0ab07b89d8647aa20e6d90" name="ga51a4eb7dcb0ab07b89d8647aa20e6d90"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga51a4eb7dcb0ab07b89d8647aa20e6d90">◆ </a></span>dds_DomainParticipantFactory_set_default_participant_qos()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DomainParticipantFactory_set_default_participant_qos </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a1e1bca3a54fdec79250ca161021d8b65">dds_DomainParticipantFactory</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="structdds___domain_participant_qos.html">dds_DomainParticipantQos</a> *</td> <td class="paramname"><span class="paramname"><em>qos</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Sets a default value of the DomainParticipant QoS policies which will be used for newly created DomainParticipant entities in the case where the QoS policies are defaulted in the create_participant operation </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domainparticipantfactory </td></tr>
+<tr><td class="paramname">qos</td><td>domainparticipant qos</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga830c3beb7c21c0111c918b11d4c4c763" name="ga830c3beb7c21c0111c918b11d4c4c763"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga830c3beb7c21c0111c918b11d4c4c763">◆ </a></span>dds_DomainParticipantFactory_set_qos()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DomainParticipantFactory_set_qos </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a1e1bca3a54fdec79250ca161021d8b65">dds_DomainParticipantFactory</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="structdds___domain_participant_factory_qos.html">dds_DomainParticipantFactoryQos</a> *</td> <td class="paramname"><span class="paramname"><em>qos</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Sets the value of the DomainParticipantFactory QoS policies </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>domainparticipantfactory </td></tr>
+<tr><td class="paramname">qos</td><td>domainparticipantfactory qos</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga78251eb2c0a554413e2cbe7f433b733e" name="ga78251eb2c0a554413e2cbe7f433b733e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga78251eb2c0a554413e2cbe7f433b733e">◆ </a></span>dds_DomainParticipantFactory_shutdown()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname">void dds_DomainParticipantFactory_shutdown </td>
+<td>(</td>
+<td class="paramtype">void</td> <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Explicitly releases all of data, entities, and system resources that used by service </p>
+<p>Since This operation is not reversible, It must be called very end of application lifecycle </p>
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div class="page-nav-panel" id="page-nav">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div class="navpath" id="nav-path"><!-- id is needed for treeview function! -->
+<ul>
+<li class="footer">다음에 의해 생성됨 :  <a href="https://www.doxygen.org/index.html"><img alt="doxygen" class="footer" height="31" src="doxygen.svg" width="104"/></a> 1.18.0 </li>
+</ul>
+</div>
+</body>
+</html>

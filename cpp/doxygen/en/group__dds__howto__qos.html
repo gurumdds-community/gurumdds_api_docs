@@ -32,7 +32,7 @@
    <div id="projectname">GurumDDS C++ API Reference<span id="projectnumber"> 1.3.2</span>
    </div>
   </td>
- <td class="doc-language-cell"><div class="doc-header-controls"><button aria-pressed="false" class="doc-theme" type="button">Dark mode</button><label class="doc-language"><select aria-label="Documentation language" data-current="0"><option lang="en" selected="selected" value="../en/group__dds__howto__qos.html">English</option><option lang="en" value="../ko/group__dds__howto__qos.html">Korean</option></select></label></div></td></tr>
+ <td class="doc-language-cell"><div class="doc-header-controls"><button aria-pressed="false" class="doc-theme" type="button">Dark mode</button><label class="doc-language"><select aria-label="Documentation language" data-current="0"><option lang="en" selected="selected" value="../en/group__dds__howto__qos.html">English</option><option lang="ko" value="../ko/group__dds__howto__qos.html">한국어</option></select></label></div></td></tr>
  </tbody>
 </table>
 </div>
@@ -350,9 +350,7 @@ Exclusive ownership is selected for each key</div></div>
 <h1 class="doxsection"><a class="anchor" id="dds_tutorial_src_delivery"></a>
 QoS delivery behavior</h1>
 <p>Checks incompatible reliability, receives retained data with transient-local durability, and waits for DDS acknowledgments.</p>
-<p>Build the program with the command below. A successful run prints <span class="tt">QoS delivery examples passed</span>.</p>
-<div class="fragment"><div class="line">cmake --build . --target example_cpp_howto_delivery</div>
-</div><!-- fragment --><details class="dds-reference-details"><summary>Complete source</summary><div class="fragment dds-cpp-code"><div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;cstring&gt;</span></span></div>
+<details class="dds-reference-details"><summary>Complete source</summary><div class="fragment dds-cpp-code"><div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;cstring&gt;</span></span></div>
 <div class="line"> </div>
 <div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">"demo.hpp"</span></span></div>
 <div class="line"> </div>
@@ -521,9 +519,7 @@ QoS delivery behavior</h1>
 </div></details><!-- fragment --><h1 class="doxsection"><a class="anchor" id="dds_tutorial_src_delivery_limits"></a>
 Delivery limits, Publisher acknowledgments, and ownership</h1>
 <p>Tests per-key retention, Publisher acknowledgment waits, and exclusive ownership across two keys.</p>
-<p>Build the program with the command below. A successful run prints <span class="tt">Delivery limits and ownership examples passed</span>.</p>
-<div class="fragment"><div class="line">cmake --build . --target example_cpp_howto_delivery_limits</div>
-</div><!-- fragment --><details class="dds-reference-details"><summary>Complete source</summary><div class="fragment dds-cpp-code"><div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;array&gt;</span></span></div>
+<details class="dds-reference-details"><summary>Complete source</summary><div class="fragment dds-cpp-code"><div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;array&gt;</span></span></div>
 <div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;cstring&gt;</span></span></div>
 <div class="line"> </div>
 <div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">"demo.hpp"</span></span></div>

@@ -1,0 +1,25 @@
+var structdds___publication_builtin_topic_data =
+[
+    [ "data_representation", "structdds___publication_builtin_topic_data.html#ab9a650983cf56ed7050df04fd5d43000", null ],
+    [ "data_tags", "structdds___publication_builtin_topic_data.html#a2cb798c01d085ac1da45e4e45715e2d9", null ],
+    [ "deadline", "structdds___publication_builtin_topic_data.html#a47d145310ea78c547bddb59bb48c5474", null ],
+    [ "destination_order", "structdds___publication_builtin_topic_data.html#ae8ab29ee8c3c38ed486452f903146d36", null ],
+    [ "durability", "structdds___publication_builtin_topic_data.html#a3cd8622d287e2b5c214f8c96ffe1f3cd", null ],
+    [ "durability_service", "structdds___publication_builtin_topic_data.html#a82427aa97bb506ca9263c960ad8e7cf3", null ],
+    [ "group_data", "structdds___publication_builtin_topic_data.html#a6f6fcccc745fb4c5887b4d2d4b30e771", null ],
+    [ "key", "structdds___publication_builtin_topic_data.html#af8e1c3b0c1c4548a950b33579e0e7322", null ],
+    [ "latency_budget", "structdds___publication_builtin_topic_data.html#aabfdcdcfdd2f85029a48f04beea472ee", null ],
+    [ "lifespan", "structdds___publication_builtin_topic_data.html#a9ad19552a7b3f43be74cd2c532c939d3", null ],
+    [ "liveliness", "structdds___publication_builtin_topic_data.html#a7469b7401973e86b1029db525099c0ad", null ],
+    [ "ownership", "structdds___publication_builtin_topic_data.html#aca15dc4e7f353a27e2109aa1d4b5acf1", null ],
+    [ "ownership_strength", "structdds___publication_builtin_topic_data.html#a3aac73f8a7ffbabec94925194a98a033", null ],
+    [ "participant_key", "structdds___publication_builtin_topic_data.html#a41000a9ea8ae082c6bca4f26feb43102", null ],
+    [ "partition", "structdds___publication_builtin_topic_data.html#a1c415272448d739a331a397f49c15f5c", null ],
+    [ "presentation", "structdds___publication_builtin_topic_data.html#a60e12539c30f0d0814394edf53168bd0", null ],
+    [ "reliability", "structdds___publication_builtin_topic_data.html#ac18146aa4e867a0271045122618df382", null ],
+    [ "topic_data", "structdds___publication_builtin_topic_data.html#a1da568303e0e0d3be63fb68865a30474", null ],
+    [ "topic_name", "structdds___publication_builtin_topic_data.html#a88a4fe41818b15cd04095a21fd140127", null ],
+    [ "type_information", "structdds___publication_builtin_topic_data.html#a7c6ecedf6bb9f42d6a101d96e7f15f22", null ],
+    [ "type_name", "structdds___publication_builtin_topic_data.html#a44e7bc0be4fe19e1d878472fb6af0e0f", null ],
+    [ "user_data", "structdds___publication_builtin_topic_data.html#ad13e6eae2998c5a5343c8016dcabef2f", null ]
+];

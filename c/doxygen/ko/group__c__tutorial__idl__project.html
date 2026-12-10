@@ -1,0 +1,232 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html lang="ko" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta content="text/xhtml;charset=utf-8" http-equiv="Content-Type"/>
+<meta content="IE=11" http-equiv="X-UA-Compatible"/>
+<meta content="Doxygen 1.18.0" name="generator"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>GurumDDS C API Reference: IDL에서 C 코드 생성 및 적용</title>
+<link href="gurum-networks-logo.png" rel="icon" type="image/x-icon"/>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script src="codefolding.js" type="text/javascript"></script>
+<script src="clipboard.js" type="text/javascript"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script src="navtreedata.js" type="text/javascript"></script>
+<script src="navtree.js" type="text/javascript"></script>
+<script src="cookie.js" type="text/javascript"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script src="search/searchdata.js" type="text/javascript"></script>
+<script src="search/search.js" type="text/javascript"></script>
+<script src="theme.js" type="text/javascript"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css"/>
+<link href="reference.css" rel="stylesheet" type="text/css"/>
+<link href="../en/group__c__tutorial__idl__project.html" hreflang="en" rel="alternate"/><link href="../ko/group__c__tutorial__idl__project.html" hreflang="ko" rel="alternate"/><script defer="defer" src="ReferenceUi.js"></script><script defer="defer" src="language.js"></script></head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellpadding="0" cellspacing="0">
+<tbody>
+<tr id="projectrow">
+
+<td id="projectalign">
+<div id="projectname">GurumDDS C API Reference<span id="projectnumber"> 3.2.36</span>
+</div>
+</td>
+<td class="doc-language-cell"><div class="doc-header-controls"><button aria-label="다크 모드" aria-pressed="false" class="doc-theme" type="button"></button><label class="doc-language"><select aria-label="문서 언어" data-current="1"><option lang="en" value="../en/group__c__tutorial__idl__project.html">English</option><option lang="ko" selected="selected" value="../ko/group__c__tutorial__idl__project.html">한국어</option></select></label></div></td></tr>
+</tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 다음에 의해 생성됨 :  Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script id="doxygen-config" type="application/json">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script src="menudata.js" type="text/javascript"></script>
+<script src="menu.js" type="text/javascript"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+<ul class="sm sm-dox" id="main-menu">
+<li id="searchBoxPos2">
+<div class="MSearchBoxInactive" id="MSearchBox">
+<span class="left">
+<span class="search-icon" id="MSearchSelect"><span class="search-icon-dropdown"></span></span>
+<input accesskey="S" id="MSearchField" placeholder="검색" type="text" value=""/>
+</span><span class="right">
+<a href="javascript:searchBox.CloseResultsWindow()" id="MSearchClose"><div class="close-icon" id="MSearchCloseImg"></div></a>
+</span>
+</div>
+</li>
+</ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div class="ui-resizable side-nav-resizable" id="side-nav">
+<div id="nav-tree">
+<div id="nav-tree-contents">
+<div class="sync" id="nav-sync"></div>
+</div>
+</div>
+<div class="ui-resizable-handle" id="splitbar">
+</div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('group__c__tutorial__idl__project.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">로딩중...</div>
+<div class="SRStatus" id="Searching">검색중...</div>
+<div class="SRStatus" id="NoMatches">일치하는것 없음</div>
+</div>
+</div>
+</div>
+</div>
+<div class="header">
+<div class="headertitle"><div class="title">IDL에서 C 코드 생성 및 적용 <div class="ingroups"><a class="el" href="group__c__tutorials.html">Programming Tutorials</a></div></div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><p>한 디렉터리에 <span class="tt">HelloWorld.idl</span>, <span class="tt">main.c</span>, <span class="tt">CMakeLists.txt</span>를 만듭니다. </p>
+<p>이 튜토리얼은 Topic을 만들고 이름과 등록 타입을 출력합니다. 별도의 프로세스는 필요 없습니다. Linux에서는 C 헤더, 라이브러리, GurumIDL이 포함된 GurumDDS SDK를 사용합니다.</p>
+<h1 class="doxsection"><a class="anchor" id="c_idl_define"></a>
+타입 정의</h1>
+<p><span class="tt">HelloWorld.idl</span>에 아래 내용을 작성합니다. 모듈과 구조체가 <span class="tt">Hello::Msg</span> 타입을 정의합니다. Topic 이름은 애플리케이션에서 따로 정합니다.</p>
+<div class="fragment"><div class="line">module Hello {</div>
+<div class="line"> <span class="keyword">struct </span>Msg {</div>
+<div class="line"> <span class="keywordtype">long</span> userId;</div>
+<div class="line"> <span class="keywordtype">string</span> message;</div>
+<div class="line">    };</div>
+<div class="line">};</div>
+</div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="c_idl_program"></a>
+생성한 타입 적용</h1>
+<p><span class="tt">main.c</span>에 아래 내용을 작성합니다. GurumIDL은 <span class="tt">HelloWorld.h</span>, <span class="tt">HelloWorldTypeSupport.h</span>, <span class="tt">HelloWorldTypeSupport.c</span>를 생성합니다. TypeSupport 헤더를 포함하고 타입을 Participant에 등록한 뒤, 등록한 이름을 <span class="tt"><a class="el" href="group__c__topic.html#ga738ab2c14e02df7a69d1e967919cc7f8" title="등록한 타입으로 Topic을 만듭니다.">dds_DomainParticipant_create_topic()</a></span>에 전달합니다. Topic을 삭제하기 전에 이름을 읽습니다. 등록 타입 이름은 TypeSupport가 반환하는 값이며, 코드에서 쓰는 C 타입 이름과 같을 필요는 없습니다.</p>
+<div class="fragment dds-cpp-code"><div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;stdio.h&gt;</span></span></div>
+<div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;gurumdds/dds.h&gt;</span></span></div>
+<div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;gurumdds/typesupport.h&gt;</span></span></div>
+<div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">"HelloWorldTypeSupport.h"</span></span></div>
+<div class="line"> </div>
+<div class="line"><span class="keywordtype"><span data-cpp-color="keyword">int</span></span> <span data-cpp-color="function">main</span><span data-cpp-color="punctuation">(</span><span class="keywordtype"><span data-cpp-color="keyword">void</span></span><span data-cpp-color="punctuation">)</span></div>
+<div class="line"><span data-cpp-color="punctuation">{</span></div>
+<div class="line"> <span class="keywordtype"><span data-cpp-color="keyword">int</span></span> <span data-cpp-color="local">exit_code</span> <span data-cpp-color="punctuation">=</span> <span data-cpp-color="number">1</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"> <a class="code hl_typedef" href="dcps_8h.html#a1e1bca3a54fdec79250ca161021d8b65"><span data-cpp-color="type">dds_DomainParticipantFactory</span></a> <span data-cpp-color="punctuation">*</span><span data-cpp-color="local">factory</span> <span data-cpp-color="punctuation">=</span> <a class="code hl_function" href="group__c__domain.html#ga31983f682e1972fd6c0dd4a7fe385d62"><span data-cpp-color="function">dds_DomainParticipantFactory_get_instance</span></a><span data-cpp-color="punctuation">();</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">if</span></span> <span data-cpp-color="punctuation">(</span><span data-cpp-color="local">factory</span> <span data-cpp-color="punctuation">==</span> <span data-cpp-color="macro">NULL</span><span data-cpp-color="punctuation">)</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <span data-cpp-color="local">exit_code</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"> </div>
+<div class="line"> <a class="code hl_typedef" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71"><span data-cpp-color="type">dds_DomainParticipant</span></a> <span data-cpp-color="punctuation">*</span><span data-cpp-color="local">participant</span> <span data-cpp-color="punctuation">=</span> <a class="code hl_function" href="group__c__domain.html#ga3644bbf627b8fb627049ea74732eb7e2"><span data-cpp-color="function">dds_DomainParticipantFactory_create_participant</span></a><span data-cpp-color="punctuation">(</span></div>
+<div class="line">        <span data-cpp-color="local">factory</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="number">0</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="punctuation">&amp;</span><a class="code hl_variable" href="dcps_8h.html#a00b983f26c01a2f450476b5d40e9877c"><span data-cpp-color="global">dds_PARTICIPANT_QOS_DEFAULT</span></a><span data-cpp-color="punctuation">,</span> <span data-cpp-color="macro">NULL</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="number">0</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">if</span></span> <span data-cpp-color="punctuation">(</span><span data-cpp-color="local">participant</span> <span data-cpp-color="punctuation">!=</span> <span data-cpp-color="macro">NULL</span><span data-cpp-color="punctuation">)</span></div>
+<div class="line">    <span data-cpp-color="punctuation">{</span></div>
+<div class="line"> <a class="code hl_typedef" href="typesupport_8h.html#a1ed86e6124fd444a57fdd91c33651eef"><span data-cpp-color="type">dds_TypeSupport</span></a> <span data-cpp-color="punctuation">*</span><span data-cpp-color="local">types</span> <span data-cpp-color="punctuation">=</span> <span data-cpp-color="function">Hello_MsgTypeSupport_get_instance</span><span data-cpp-color="punctuation">();</span></div>
+<div class="line"> <span class="keyword"><span data-cpp-color="keyword">const</span></span> <span class="keywordtype"><span data-cpp-color="keyword">char</span></span> <span data-cpp-color="punctuation">*</span><span data-cpp-color="local">registered_name</span> <span data-cpp-color="punctuation">=</span> <span data-cpp-color="local">types</span> <span data-cpp-color="punctuation">!=</span> <span data-cpp-color="macro">NULL</span> <span data-cpp-color="punctuation">?</span> <a class="code hl_function" href="group__c__types.html#gae33e14ec27d78b9dd0e03e103492d90a"><span data-cpp-color="function">dds_TypeSupport_get_type_name</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">types</span><span data-cpp-color="punctuation">)</span> <span data-cpp-color="punctuation">:</span> <span data-cpp-color="macro">NULL</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">if</span></span> <span data-cpp-color="punctuation">(</span><span data-cpp-color="local">registered_name</span> <span data-cpp-color="punctuation">!=</span> <span data-cpp-color="macro">NULL</span> <span data-cpp-color="punctuation">&amp;&amp;</span></div>
+<div class="line"> <a class="code hl_function" href="group__c__types.html#gaa54814a7e2a11c028e31080d21ecc40d"><span data-cpp-color="function">dds_TypeSupport_register_type</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">types</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="local">participant</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="local">registered_name</span><span data-cpp-color="punctuation">)</span> <span data-cpp-color="punctuation">==</span> <a class="code hl_define" href="dcps_8h.html#af1b57418d05eb3a4ec985ea00295c523"><span data-cpp-color="macro">dds_RETCODE_OK</span></a><span data-cpp-color="punctuation">)</span></div>
+<div class="line">        <span data-cpp-color="punctuation">{</span></div>
+<div class="line"> <a class="code hl_typedef" href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2"><span data-cpp-color="type">dds_Topic</span></a> <span data-cpp-color="punctuation">*</span><span data-cpp-color="local">topic</span> <span data-cpp-color="punctuation">=</span> <a class="code hl_function" href="group__c__topic.html#ga738ab2c14e02df7a69d1e967919cc7f8"><span data-cpp-color="function">dds_DomainParticipant_create_topic</span></a><span data-cpp-color="punctuation">(</span></div>
+<div class="line">                <span data-cpp-color="local">participant</span><span data-cpp-color="punctuation">,</span> <span class="stringliteral"><span data-cpp-color="string">"HelloWorld"</span></span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="local">registered_name</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="punctuation">&amp;</span><a class="code hl_variable" href="dcps_8h.html#a31ef4235959d4cf6fc2c7c85a3740dc3"><span data-cpp-color="global">dds_TOPIC_QOS_DEFAULT</span></a><span data-cpp-color="punctuation">,</span> <span data-cpp-color="macro">NULL</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="number">0</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">if</span></span> <span data-cpp-color="punctuation">(</span><span data-cpp-color="local">topic</span> <span data-cpp-color="punctuation">!=</span> <span data-cpp-color="macro">NULL</span><span data-cpp-color="punctuation">)</span></div>
+<div class="line">            <span data-cpp-color="punctuation">{</span></div>
+<div class="line">                <span data-cpp-color="function">printf</span><span data-cpp-color="punctuation">(</span><span class="stringliteral"><span data-cpp-color="string">"%s: %s</span><span data-cpp-color="escape">\n</span><span data-cpp-color="string">"</span></span><span data-cpp-color="punctuation">,</span> <a class="code hl_function" href="group__c__topic.html#gaa23baf2c3907371d4778bf782b18f800"><span data-cpp-color="function">dds_Topic_get_name</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">topic</span><span data-cpp-color="punctuation">),</span> <a class="code hl_function" href="group__c__topic.html#ga47df2e11e298d64b40e210b4861fe8b3"><span data-cpp-color="function">dds_Topic_get_type_name</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">topic</span><span data-cpp-color="punctuation">));</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">if</span></span> <span data-cpp-color="punctuation">(</span><a class="code hl_function" href="group__c__domain.html#ga1cc22a7d49d597295c93e1764fdbce97"><span data-cpp-color="function">dds_DomainParticipant_delete_topic</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">participant</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="local">topic</span><span data-cpp-color="punctuation">)</span> <span data-cpp-color="punctuation">==</span> <a class="code hl_define" href="dcps_8h.html#af1b57418d05eb3a4ec985ea00295c523"><span data-cpp-color="macro">dds_RETCODE_OK</span></a><span data-cpp-color="punctuation">)</span></div>
+<div class="line">                    <span data-cpp-color="local">exit_code</span> <span data-cpp-color="punctuation">=</span> <span data-cpp-color="number">0</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line">            <span data-cpp-color="punctuation">}</span></div>
+<div class="line">        <span data-cpp-color="punctuation">}</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">if</span></span> <span data-cpp-color="punctuation">(</span><a class="code hl_function" href="group__c__domain.html#gaab3af94f9b22bdcbbab0b48c56e7e693"><span data-cpp-color="function">dds_DomainParticipantFactory_delete_participant</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">factory</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="local">participant</span><span data-cpp-color="punctuation">)</span> <span data-cpp-color="punctuation">!=</span> <a class="code hl_define" href="dcps_8h.html#af1b57418d05eb3a4ec985ea00295c523"><span data-cpp-color="macro">dds_RETCODE_OK</span></a><span data-cpp-color="punctuation">)</span></div>
+<div class="line">            <span data-cpp-color="local">exit_code</span> <span data-cpp-color="punctuation">=</span> <span data-cpp-color="number">1</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line">    <span data-cpp-color="punctuation">}</span></div>
+<div class="line"> <a class="code hl_function" href="group__c__domain.html#ga78251eb2c0a554413e2cbe7f433b733e"><span data-cpp-color="function">dds_DomainParticipantFactory_shutdown</span></a><span data-cpp-color="punctuation">();</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <span data-cpp-color="local">exit_code</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"><span data-cpp-color="punctuation">}</span></div>
+<div class="ttc" id="adcps_8h_html_a00b983f26c01a2f450476b5d40e9877c"><div class="ttname"><a href="dcps_8h.html#a00b983f26c01a2f450476b5d40e9877c">dds_PARTICIPANT_QOS_DEFAULT</a></div><div class="ttdeci">dds_DomainParticipantQos dds_PARTICIPANT_QOS_DEFAULT</div></div>
+<div class="ttc" id="adcps_8h_html_a1e1bca3a54fdec79250ca161021d8b65"><div class="ttname"><a href="dcps_8h.html#a1e1bca3a54fdec79250ca161021d8b65">dds_DomainParticipantFactory</a></div><div class="ttdeci">struct _dds_DomainParticipantFactory dds_DomainParticipantFactory</div><div class="ttdoc">DomainParticipantFactory allow the creation and destruction of DomainParticipant objects.</div><div class="ttdef"><b>정의</b> dcps.h:1913</div></div>
+<div class="ttc" id="adcps_8h_html_a202022e275e53ac7b1b40824fb55ed71"><div class="ttname"><a href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a></div><div class="ttdeci">struct _dds_DomainParticipant dds_DomainParticipant</div><div class="ttdoc">DomainParticipant represents the participation of the application on a communication plane</div><div class="ttdef"><b>정의</b> dcps.h:1390</div></div>
+<div class="ttc" id="adcps_8h_html_a31ef4235959d4cf6fc2c7c85a3740dc3"><div class="ttname"><a href="dcps_8h.html#a31ef4235959d4cf6fc2c7c85a3740dc3">dds_TOPIC_QOS_DEFAULT</a></div><div class="ttdeci">dds_TopicQos dds_TOPIC_QOS_DEFAULT</div></div>
+<div class="ttc" id="adcps_8h_html_a3ef1e3cabf3729502daef1706c3deeb2"><div class="ttname"><a href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2">dds_Topic</a></div><div class="ttdeci">struct _dds_Topic dds_Topic</div><div class="ttdoc">Topic is the most basic description of the data to be published and subscribed</div><div class="ttdef"><b>정의</b> dcps.h:302</div></div>
+<div class="ttc" id="adcps_8h_html_af1b57418d05eb3a4ec985ea00295c523"><div class="ttname"><a href="dcps_8h.html#af1b57418d05eb3a4ec985ea00295c523">dds_RETCODE_OK</a></div><div class="ttdeci">#define dds_RETCODE_OK</div><div class="ttdef"><b>정의</b> dcps.h:157</div></div>
+<div class="ttc" id="agroup__c__domain_html_ga1cc22a7d49d597295c93e1764fdbce97"><div class="ttname"><a href="group__c__domain.html#ga1cc22a7d49d597295c93e1764fdbce97">dds_DomainParticipant_delete_topic</a></div><div class="ttdeci">dds_ReturnCode_t dds_DomainParticipant_delete_topic(dds_DomainParticipant *self, dds_Topic *a_topic)</div><div class="ttdoc">Deletes a Topic</div></div>
+<div class="ttc" id="agroup__c__domain_html_ga31983f682e1972fd6c0dd4a7fe385d62"><div class="ttname"><a href="group__c__domain.html#ga31983f682e1972fd6c0dd4a7fe385d62">dds_DomainParticipantFactory_get_instance</a></div><div class="ttdeci">dds_DomainParticipantFactory * dds_DomainParticipantFactory_get_instance(void)</div><div class="ttdoc">Returns the DomainParticipantFactory singleton</div></div>
+<div class="ttc" id="agroup__c__domain_html_ga3644bbf627b8fb627049ea74732eb7e2"><div class="ttname"><a href="group__c__domain.html#ga3644bbf627b8fb627049ea74732eb7e2">dds_DomainParticipantFactory_create_participant</a></div><div class="ttdeci">dds_DomainParticipant * dds_DomainParticipantFactory_create_participant(dds_DomainParticipantFactory *self, dds_DomainId_t domain_id, const dds_DomainParticipantQos *qos, const dds_DomainParticipantListener *a_listener, dds_StatusMask mask)</div><div class="ttdoc">DDS domain에 DomainParticipant를 생성합니다.</div></div>
+<div class="ttc" id="agroup__c__domain_html_ga78251eb2c0a554413e2cbe7f433b733e"><div class="ttname"><a href="group__c__domain.html#ga78251eb2c0a554413e2cbe7f433b733e">dds_DomainParticipantFactory_shutdown</a></div><div class="ttdeci">void dds_DomainParticipantFactory_shutdown(void)</div><div class="ttdoc">Explicitly releases all of data, entities, and system resources that used by service</div></div>
+<div class="ttc" id="agroup__c__domain_html_gaab3af94f9b22bdcbbab0b48c56e7e693"><div class="ttname"><a href="group__c__domain.html#gaab3af94f9b22bdcbbab0b48c56e7e693">dds_DomainParticipantFactory_delete_participant</a></div><div class="ttdeci">dds_ReturnCode_t dds_DomainParticipantFactory_delete_participant(dds_DomainParticipantFactory *self, dds_DomainParticipant *a_participant)</div><div class="ttdoc">Deletes an existing DomainParticipant</div></div>
+<div class="ttc" id="agroup__c__topic_html_ga47df2e11e298d64b40e210b4861fe8b3"><div class="ttname"><a href="group__c__topic.html#ga47df2e11e298d64b40e210b4861fe8b3">dds_Topic_get_type_name</a></div><div class="ttdeci">const char * dds_Topic_get_type_name(dds_Topic *self)</div></div>
+<div class="ttc" id="agroup__c__topic_html_ga738ab2c14e02df7a69d1e967919cc7f8"><div class="ttname"><a href="group__c__topic.html#ga738ab2c14e02df7a69d1e967919cc7f8">dds_DomainParticipant_create_topic</a></div><div class="ttdeci">dds_Topic * dds_DomainParticipant_create_topic(dds_DomainParticipant *self, const char *topic_name, const char *type_name, const dds_TopicQos *qos, const dds_TopicListener *a_listener, dds_StatusMask mask)</div><div class="ttdoc">등록한 타입으로 Topic을 만듭니다.</div></div>
+<div class="ttc" id="agroup__c__topic_html_gaa23baf2c3907371d4778bf782b18f800"><div class="ttname"><a href="group__c__topic.html#gaa23baf2c3907371d4778bf782b18f800">dds_Topic_get_name</a></div><div class="ttdeci">const char * dds_Topic_get_name(dds_Topic *self)</div></div>
+<div class="ttc" id="agroup__c__types_html_gaa54814a7e2a11c028e31080d21ecc40d"><div class="ttname"><a href="group__c__types.html#gaa54814a7e2a11c028e31080d21ecc40d">dds_TypeSupport_register_type</a></div><div class="ttdeci">dds_ReturnCode_t dds_TypeSupport_register_type(dds_TypeSupport *self, dds_DomainParticipant *participant, const char *type_name)</div><div class="ttdoc">DomainParticipant에 타입을 등록합니다.</div></div>
+<div class="ttc" id="agroup__c__types_html_gae33e14ec27d78b9dd0e03e103492d90a"><div class="ttname"><a href="group__c__types.html#gae33e14ec27d78b9dd0e03e103492d90a">dds_TypeSupport_get_type_name</a></div><div class="ttdeci">const char * dds_TypeSupport_get_type_name(dds_TypeSupport *self)</div><div class="ttdoc">TypeSupport에 지정된 기본 타입 이름을 반환합니다.</div></div>
+<div class="ttc" id="atypesupport_8h_html_a1ed86e6124fd444a57fdd91c33651eef"><div class="ttname"><a href="typesupport_8h.html#a1ed86e6124fd444a57fdd91c33651eef">dds_TypeSupport</a></div><div class="ttdeci">struct _dds_TypeSupport dds_TypeSupport</div><div class="ttdoc">TypeSupport interface is an abstract interface that has to be specialized for each concrete type that...</div><div class="ttdef"><b>정의</b> typesupport.h:19</div></div>
+</div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="c_idl_build"></a>
+생성, 빌드, 실행</h1>
+<p><span class="tt">CMakeLists.txt</span>에 아래 내용을 작성합니다. CMake는 IDL이 바뀌면 C 파일을 다시 생성하고 TypeSupport를 컴파일한 뒤 SDK에 링크합니다. <span class="tt">GURUMDDS_ROOT</span>에는 소스 저장소가 아닌 설치된 SDK 디렉터리를 전달합니다. SDK의 디렉터리 구성이 다르면 <span class="tt">GURUMIDL</span>, <span class="tt">GURUMDDS_INCLUDE_DIR</span>, <span class="tt">GURUMDDS_LIBRARY</span>를 직접 지정합니다.</p>
+<div class="fragment"><div class="line">cmake_minimum_required(VERSION 3.18)</div>
+<div class="line">project(dds_idl_topic LANGUAGES C)</div>
+<div class="line">set(GURUMDDS_ROOT "" CACHE PATH "GurumDDS SDK directory")</div>
+<div class="line">find_program(GURUMIDL gurumidl HINTS "${GURUMDDS_ROOT}/tool" "${GURUMDDS_ROOT}/bin" REQUIRED)</div>
+<div class="line">find_path(GURUMDDS_INCLUDE_DIR gurumdds/dds.h HINTS "${GURUMDDS_ROOT}/include" REQUIRED)</div>
+<div class="line">find_library(GURUMDDS_LIBRARY gurumdds HINTS "${GURUMDDS_ROOT}/lib" REQUIRED)</div>
+<div class="line"> </div>
+<div class="line">set(generated "${CMAKE_CURRENT_BINARY_DIR}/generated")</div>
+<div class="line">set(idl "${CMAKE_CURRENT_SOURCE_DIR}/HelloWorld.idl")</div>
+<div class="line">add_custom_command(</div>
+<div class="line">    OUTPUT "${generated}/HelloWorld.h" "${generated}/HelloWorldTypeSupport.h"</div>
+<div class="line">           "${generated}/HelloWorldTypeSupport.c"</div>
+<div class="line">    COMMAND ${CMAKE_COMMAND} -E make_directory "${generated}"</div>
+<div class="line">    COMMAND "${GURUMIDL}" c "${idl}" "${generated}" --replace</div>
+<div class="line">    DEPENDS "${idl}"</div>
+<div class="line">    VERBATIM</div>
+<div class="line">)</div>
+<div class="line">add_executable(idl_topic main.c "${generated}/HelloWorldTypeSupport.c")</div>
+<div class="line">target_include_directories(idl_topic PRIVATE "${generated}" "${GURUMDDS_INCLUDE_DIR}")</div>
+<div class="line">target_link_libraries(idl_topic PRIVATE "${GURUMDDS_LIBRARY}")</div>
+</div><!-- fragment --><div class="fragment"><div class="line">cmake -S . -B build -DGURUMDDS_ROOT=/path/to/gurumdds-sdk</div>
+<div class="line">cmake --build build</div>
+<div class="line">./build/idl_topic</div>
+</div><!-- fragment --><p>성공하면 <span class="tt">HelloWorld:</span> 뒤에 등록 타입 이름이 표시됩니다. 실행하기 전에 SDK 라이선스를 준비합니다. 별도 프로세스와 sample을 주고받으려면 <a class="el" href="c_example_hello.html#c_first_exchange" title="Linux에서 첫 송수신">Linux에서 첫 송수신</a>을 실행하거나 <a class="el" href="group__c__tutorial__endpoints.html#c_create_endpoints" title="Writer와 Reader 생성">Writer와 Reader 생성</a>에서 직접 두 프로그램을 만듭니다.</p>
+<h1 class="doxsection"><a class="anchor" id="c_idl_add_key"></a>
+IDL에 key 추가</h1>
+<p>첫 IDL에서 <span class="tt">userId</span>는 payload일 뿐입니다. 값을 바꿔도 별도의 instance가 선택되지는 않습니다. Keyed 타입을 만들려면 <span class="tt">long userId;</span> 바로 위에 <span class="tt">@key</span>를 추가하고 <span class="tt">message</span>는 key로 지정하지 않습니다. 실제 정의는 <a class="el" href="c_example_keyed.html#c_example_keyed_idl" title="HelloWorld.idl">HelloWorld.idl</a>을 참고하세요. TypeSupport를 다시 생성하고 두 프로그램을 같은 keyed IDL로 빌드합니다. <span class="tt">HelloWorld</span>에서는 keyed endpoint와 key가 없는 endpoint를 섞지 말고 keyed 예제 두 프로그램만 실행합니다.</p>
+<p><span class="tt">userId</span>가 같은 두 sample은 같은 instance를 갱신하고 history도 공유합니다. 다른 <span class="tt">userId</span>는 별도의 instance입니다. <a class="el" href="c_example_keyed.html" title="Keyed Hello World">Keyed Hello World</a>에서 key <span class="tt">1</span>의 값은 <span class="tt">hello</span>에서 <span class="tt">world</span>로 바뀌고, key <span class="tt">2</span>와 <span class="tt">3</span>은 각각 별도의 상태와 Reader handle을 갖습니다. <a class="el" href="group__c__tutorial__write.html#c_keyed_write" title="같은 key의 sample 갱신">같은 key의 sample 갱신</a>과 <a class="el" href="group__c__tutorial__reader__selection.html#c_reader_select" title="한 key의 읽지 않은 sample 선택">한 key의 sample 선택</a>을 참고하세요. </p>
+</div></div><!-- contents -->
+</div><!-- doc-content -->
+<div class="page-nav-panel" id="page-nav">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div class="navpath" id="nav-path"><!-- id is needed for treeview function! -->
+<ul>
+<li class="footer">다음에 의해 생성됨 :  <a href="https://www.doxygen.org/index.html"><img alt="doxygen" class="footer" height="31" src="doxygen.svg" width="104"/></a> 1.18.0 </li>
+</ul>
+</div>
+</body>
+</html>

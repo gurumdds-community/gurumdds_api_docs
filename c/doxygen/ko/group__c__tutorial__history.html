@@ -1,0 +1,167 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html lang="ko" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta content="text/xhtml;charset=utf-8" http-equiv="Content-Type"/>
+<meta content="IE=11" http-equiv="X-UA-Compatible"/>
+<meta content="Doxygen 1.18.0" name="generator"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>GurumDDS C API Reference: History와 리소스 한도</title>
+<link href="gurum-networks-logo.png" rel="icon" type="image/x-icon"/>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script src="codefolding.js" type="text/javascript"></script>
+<script src="clipboard.js" type="text/javascript"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script src="navtreedata.js" type="text/javascript"></script>
+<script src="navtree.js" type="text/javascript"></script>
+<script src="cookie.js" type="text/javascript"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script src="search/searchdata.js" type="text/javascript"></script>
+<script src="search/search.js" type="text/javascript"></script>
+<script src="theme.js" type="text/javascript"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css"/>
+<link href="reference.css" rel="stylesheet" type="text/css"/>
+<link href="../en/group__c__tutorial__history.html" hreflang="en" rel="alternate"/><link href="../ko/group__c__tutorial__history.html" hreflang="ko" rel="alternate"/><script defer="defer" src="ReferenceUi.js"></script><script defer="defer" src="language.js"></script></head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellpadding="0" cellspacing="0">
+<tbody>
+<tr id="projectrow">
+
+<td id="projectalign">
+<div id="projectname">GurumDDS C API Reference<span id="projectnumber"> 3.2.36</span>
+</div>
+</td>
+<td class="doc-language-cell"><div class="doc-header-controls"><button aria-label="다크 모드" aria-pressed="false" class="doc-theme" type="button"></button><label class="doc-language"><select aria-label="문서 언어" data-current="1"><option lang="en" value="../en/group__c__tutorial__history.html">English</option><option lang="ko" selected="selected" value="../ko/group__c__tutorial__history.html">한국어</option></select></label></div></td></tr>
+</tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 다음에 의해 생성됨 :  Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script id="doxygen-config" type="application/json">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script src="menudata.js" type="text/javascript"></script>
+<script src="menu.js" type="text/javascript"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+<ul class="sm sm-dox" id="main-menu">
+<li id="searchBoxPos2">
+<div class="MSearchBoxInactive" id="MSearchBox">
+<span class="left">
+<span class="search-icon" id="MSearchSelect"><span class="search-icon-dropdown"></span></span>
+<input accesskey="S" id="MSearchField" placeholder="검색" type="text" value=""/>
+</span><span class="right">
+<a href="javascript:searchBox.CloseResultsWindow()" id="MSearchClose"><div class="close-icon" id="MSearchCloseImg"></div></a>
+</span>
+</div>
+</li>
+</ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div class="ui-resizable side-nav-resizable" id="side-nav">
+<div id="nav-tree">
+<div id="nav-tree-contents">
+<div class="sync" id="nav-sync"></div>
+</div>
+</div>
+<div class="ui-resizable-handle" id="splitbar">
+</div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('group__c__tutorial__history.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">로딩중...</div>
+<div class="SRStatus" id="Searching">검색중...</div>
+<div class="SRStatus" id="NoMatches">일치하는것 없음</div>
+</div>
+</div>
+</div>
+</div>
+<div class="header">
+<div class="headertitle"><div class="title">History와 리소스 한도 <div class="ingroups"><a class="el" href="group__c__tutorials.html">Programming Tutorials</a></div></div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><p><span class="tt">KEEP_LAST</span>에서 <span class="tt">history.depth</span>는 instance 하나에 남기는 sample 수입니다. </p>
+<p>깊이를 2로 정하고 instance당 sample 수, instance 개수, 전체 sample 수를 각각 제한합니다. 같은 key의 sample 세 개가 읽기 전에 도착하고 다른 이유로 유실되지 않았다면 Reader의 history에는 해당 key의 최신 두 개가 남습니다. Instance당 한도는 깊이보다 작으면 안 됩니다.</p>
+<div class="fragment dds-cpp-code"><div class="line"><a class="code hl_struct" href="structdds___data_reader_qos.html"><span data-cpp-color="type">dds_DataReaderQos</span></a> <span data-cpp-color="local">qos</span> <span data-cpp-color="punctuation">=</span> <span data-cpp-color="punctuation">{</span><span data-cpp-color="number">0</span><span data-cpp-color="punctuation">};</span></div>
+<div class="line"><span class="keywordflow"><span data-cpp-color="control">if</span></span> <span data-cpp-color="punctuation">(</span><a class="code hl_function" href="group__c__subscription.html#ga3ef43d7470e27c3ece2e11d93ba1b190"><span data-cpp-color="function">dds_Subscriber_get_default_datareader_qos</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="parameter">subscriber</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="punctuation">&amp;</span><span data-cpp-color="local">qos</span><span data-cpp-color="punctuation">)</span> <span data-cpp-color="punctuation">!=</span> <a class="code hl_define" href="dcps_8h.html#af1b57418d05eb3a4ec985ea00295c523"><span data-cpp-color="macro">dds_RETCODE_OK</span></a><span data-cpp-color="punctuation">)</span></div>
+<div class="line"><span data-cpp-color="punctuation">{</span></div>
+<div class="line"> <a class="code hl_function" href="group__c__qos.html#gaab5c64a14cbac498706c9709bdaa1dfe"><span data-cpp-color="function">dds_DataReaderQos_finalize</span></a><span data-cpp-color="punctuation">(&amp;</span><span data-cpp-color="local">qos</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <span data-cpp-color="number">1</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"><span data-cpp-color="punctuation">}</span></div>
+<div class="line"><span data-cpp-color="local">qos</span><span data-cpp-color="punctuation">.</span><a class="code hl_variable" href="structdds___data_reader_qos.html#a4825382e6e05310e7eee29069f175fd9"><span data-cpp-color="field">history</span></a><span data-cpp-color="punctuation">.</span><a class="code hl_variable" href="structdds___history_qos_policy.html#a5ca48b76afa45faf4fab4c3cc5bfa4fb"><span data-cpp-color="field">kind</span></a> <span data-cpp-color="punctuation">=</span> <a class="code hl_enumvalue" href="dcps_8h.html#abce71b1608851e16cf4f36cf9e2aa946a7be17e2b9571ae4630ff336e670691ca"><span data-cpp-color="enumerator">dds_KEEP_LAST_HISTORY_QOS</span></a><span data-cpp-color="punctuation">;</span></div>
+<div class="line"><span data-cpp-color="local">qos</span><span data-cpp-color="punctuation">.</span><a class="code hl_variable" href="structdds___data_reader_qos.html#a4825382e6e05310e7eee29069f175fd9"><span data-cpp-color="field">history</span></a><span data-cpp-color="punctuation">.</span><a class="code hl_variable" href="structdds___history_qos_policy.html#aedce3bb90b4fef63cc2c9607fb36c9f7"><span data-cpp-color="field">depth</span></a> <span data-cpp-color="punctuation">=</span> <span data-cpp-color="number">2</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"><span data-cpp-color="local">qos</span><span data-cpp-color="punctuation">.</span><a class="code hl_variable" href="structdds___data_reader_qos.html#a87a406a0cbe62e66618fee4afe907f81"><span data-cpp-color="field">resource_limits</span></a><span data-cpp-color="punctuation">.</span><a class="code hl_variable" href="structdds___resource_limits_qos_policy.html#a5c3a2dc0759532c1c52cd3ead6211e78"><span data-cpp-color="field">max_instances</span></a> <span data-cpp-color="punctuation">=</span> <span data-cpp-color="number">4</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"><span data-cpp-color="local">qos</span><span data-cpp-color="punctuation">.</span><a class="code hl_variable" href="structdds___data_reader_qos.html#a87a406a0cbe62e66618fee4afe907f81"><span data-cpp-color="field">resource_limits</span></a><span data-cpp-color="punctuation">.</span><a class="code hl_variable" href="structdds___resource_limits_qos_policy.html#a5cbec9643aa28d6b25e5c5dbeaee89f0"><span data-cpp-color="field">max_samples_per_instance</span></a> <span data-cpp-color="punctuation">=</span> <span data-cpp-color="number">2</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"><span data-cpp-color="local">qos</span><span data-cpp-color="punctuation">.</span><a class="code hl_variable" href="structdds___data_reader_qos.html#a87a406a0cbe62e66618fee4afe907f81"><span data-cpp-color="field">resource_limits</span></a><span data-cpp-color="punctuation">.</span><a class="code hl_variable" href="structdds___resource_limits_qos_policy.html#a519368a660635ce68caa960e1688e640"><span data-cpp-color="field">max_samples</span></a> <span data-cpp-color="punctuation">=</span> <span data-cpp-color="number">8</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"> </div>
+<div class="line"><a class="code hl_typedef" href="dcps_8h.html#a2461629f0e081c38b7a2931bf76b6750"><span data-cpp-color="type">dds_DataReader</span></a> <span data-cpp-color="punctuation">*</span><span data-cpp-color="local">limited_reader</span> <span data-cpp-color="punctuation">=</span> <a class="code hl_function" href="group__c__subscription.html#gac7aa351f8603114ec04adf3dc05da2a6"><span data-cpp-color="function">dds_Subscriber_create_datareader</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="parameter">subscriber</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="parameter">topic</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="punctuation">&amp;</span><span data-cpp-color="local">qos</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="macro">NULL</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="number">0</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"><a class="code hl_function" href="group__c__qos.html#gaab5c64a14cbac498706c9709bdaa1dfe"><span data-cpp-color="function">dds_DataReaderQos_finalize</span></a><span data-cpp-color="punctuation">(&amp;</span><span data-cpp-color="local">qos</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"><span class="keywordflow"><span data-cpp-color="control">if</span></span> <span data-cpp-color="punctuation">(</span><span data-cpp-color="local">limited_reader</span> <span data-cpp-color="punctuation">==</span> <span data-cpp-color="macro">NULL</span><span data-cpp-color="punctuation">)</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <span data-cpp-color="number">1</span><span data-cpp-color="punctuation">;</span></div>
+<div class="ttc" id="adcps_8h_html_a2461629f0e081c38b7a2931bf76b6750"><div class="ttname"><a href="dcps_8h.html#a2461629f0e081c38b7a2931bf76b6750">dds_DataReader</a></div><div class="ttdeci">struct _dds_DataReader dds_DataReader</div><div class="ttdoc">A DataReader allows the application to make a subscription</div><div class="ttdef"><b>정의</b> dcps.h:320</div></div>
+<div class="ttc" id="adcps_8h_html_abce71b1608851e16cf4f36cf9e2aa946a7be17e2b9571ae4630ff336e670691ca"><div class="ttname"><a href="dcps_8h.html#abce71b1608851e16cf4f36cf9e2aa946a7be17e2b9571ae4630ff336e670691ca">dds_KEEP_LAST_HISTORY_QOS</a></div><div class="ttdeci">@ dds_KEEP_LAST_HISTORY_QOS</div><div class="ttdef"><b>정의</b> dcps.h:974</div></div>
+<div class="ttc" id="adcps_8h_html_af1b57418d05eb3a4ec985ea00295c523"><div class="ttname"><a href="dcps_8h.html#af1b57418d05eb3a4ec985ea00295c523">dds_RETCODE_OK</a></div><div class="ttdeci">#define dds_RETCODE_OK</div><div class="ttdef"><b>정의</b> dcps.h:157</div></div>
+<div class="ttc" id="agroup__c__qos_html_gaab5c64a14cbac498706c9709bdaa1dfe"><div class="ttname"><a href="group__c__qos.html#gaab5c64a14cbac498706c9709bdaa1dfe">dds_DataReaderQos_finalize</a></div><div class="ttdeci">dds_ReturnCode_t dds_DataReaderQos_finalize(dds_DataReaderQos *qos)</div><div class="ttdoc">Finalizes the QoS policies of the DataReader.</div></div>
+<div class="ttc" id="agroup__c__subscription_html_ga3ef43d7470e27c3ece2e11d93ba1b190"><div class="ttname"><a href="group__c__subscription.html#ga3ef43d7470e27c3ece2e11d93ba1b190">dds_Subscriber_get_default_datareader_qos</a></div><div class="ttdeci">dds_ReturnCode_t dds_Subscriber_get_default_datareader_qos(dds_Subscriber *self, dds_DataReaderQos *qos)</div><div class="ttdoc">DataReader의 기본 QoS를 복사합니다.</div></div>
+<div class="ttc" id="agroup__c__subscription_html_gac7aa351f8603114ec04adf3dc05da2a6"><div class="ttname"><a href="group__c__subscription.html#gac7aa351f8603114ec04adf3dc05da2a6">dds_Subscriber_create_datareader</a></div><div class="ttdeci">dds_DataReader * dds_Subscriber_create_datareader(dds_Subscriber *self, const dds_TopicDescription *a_topic, const dds_DataReaderQos *qos, const dds_DataReaderListener *a_listener, dds_StatusMask mask)</div><div class="ttdoc">Subscriber에 Topic을 구독하는 DataReader를 만듭니다.</div></div>
+<div class="ttc" id="astructdds___data_reader_qos_html"><div class="ttname"><a href="structdds___data_reader_qos.html">dds_DataReaderQos</a></div><div class="ttdef"><b>정의</b> dcps.h:1093</div></div>
+<div class="ttc" id="astructdds___data_reader_qos_html_a4825382e6e05310e7eee29069f175fd9"><div class="ttname"><a href="structdds___data_reader_qos.html#a4825382e6e05310e7eee29069f175fd9">dds_DataReaderQos::history</a></div><div class="ttdeci">dds_HistoryQosPolicy history</div><div class="ttdef"><b>정의</b> dcps.h:1100</div></div>
+<div class="ttc" id="astructdds___data_reader_qos_html_a87a406a0cbe62e66618fee4afe907f81"><div class="ttname"><a href="structdds___data_reader_qos.html#a87a406a0cbe62e66618fee4afe907f81">dds_DataReaderQos::resource_limits</a></div><div class="ttdeci">dds_ResourceLimitsQosPolicy resource_limits</div><div class="ttdef"><b>정의</b> dcps.h:1101</div></div>
+<div class="ttc" id="astructdds___history_qos_policy_html_a5ca48b76afa45faf4fab4c3cc5bfa4fb"><div class="ttname"><a href="structdds___history_qos_policy.html#a5ca48b76afa45faf4fab4c3cc5bfa4fb">dds_HistoryQosPolicy::kind</a></div><div class="ttdeci">dds_HistoryQosPolicyKind kind</div><div class="ttdef"><b>정의</b> dcps.h:979</div></div>
+<div class="ttc" id="astructdds___history_qos_policy_html_aedce3bb90b4fef63cc2c9607fb36c9f7"><div class="ttname"><a href="structdds___history_qos_policy.html#aedce3bb90b4fef63cc2c9607fb36c9f7">dds_HistoryQosPolicy::depth</a></div><div class="ttdeci">int32_t depth</div><div class="ttdef"><b>정의</b> dcps.h:980</div></div>
+<div class="ttc" id="astructdds___resource_limits_qos_policy_html_a519368a660635ce68caa960e1688e640"><div class="ttname"><a href="structdds___resource_limits_qos_policy.html#a519368a660635ce68caa960e1688e640">dds_ResourceLimitsQosPolicy::max_samples</a></div><div class="ttdeci">int32_t max_samples</div><div class="ttdef"><b>정의</b> dcps.h:984</div></div>
+<div class="ttc" id="astructdds___resource_limits_qos_policy_html_a5c3a2dc0759532c1c52cd3ead6211e78"><div class="ttname"><a href="structdds___resource_limits_qos_policy.html#a5c3a2dc0759532c1c52cd3ead6211e78">dds_ResourceLimitsQosPolicy::max_instances</a></div><div class="ttdeci">int32_t max_instances</div><div class="ttdef"><b>정의</b> dcps.h:985</div></div>
+<div class="ttc" id="astructdds___resource_limits_qos_policy_html_a5cbec9643aa28d6b25e5c5dbeaee89f0"><div class="ttname"><a href="structdds___resource_limits_qos_policy.html#a5cbec9643aa28d6b25e5c5dbeaee89f0">dds_ResourceLimitsQosPolicy::max_samples_per_instance</a></div><div class="ttdeci">int32_t max_samples_per_instance</div><div class="ttdef"><b>정의</b> dcps.h:986</div></div>
+</div><!-- fragment --><p>Sample이 거부되면 <a class="el" href="group__c__subscription.html#gaab39306b2a6a775c59d90f5a418c26b5" title="Retrieves the SAMPLE_REJECTED_STATUS communication status">dds_DataReader_get_sample_rejected_status()</a>로 <span class="tt">last_reason</span>을 확인합니다. History 깊이를 늘리기 전에 적용한 한도를 확인합니다. </p>
+</div></div><!-- contents -->
+</div><!-- doc-content -->
+<div class="page-nav-panel" id="page-nav">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div class="navpath" id="nav-path"><!-- id is needed for treeview function! -->
+<ul>
+<li class="footer">다음에 의해 생성됨 :  <a href="https://www.doxygen.org/index.html"><img alt="doxygen" class="footer" height="31" src="doxygen.svg" width="104"/></a> 1.18.0 </li>
+</ul>
+</div>
+</body>
+</html>

@@ -32,7 +32,7 @@
    <div id="projectname">GurumDDS C++ API Reference<span id="projectnumber"> 1.3.2</span>
    </div>
   </td>
- <td class="doc-language-cell"><div class="doc-header-controls"><button aria-pressed="false" class="doc-theme" type="button">다크 모드</button><label class="doc-language"><select aria-label="문서 언어" data-current="1"><option lang="en" value="../en/group__dds__tutorial__reader.html">English</option><option lang="en" selected="selected" value="../ko/group__dds__tutorial__reader.html">Korean</option></select></label></div></td></tr>
+ <td class="doc-language-cell"><div class="doc-header-controls"><button aria-pressed="false" class="doc-theme" type="button">다크 모드</button><label class="doc-language"><select aria-label="문서 언어" data-current="1"><option lang="en" value="../en/group__dds__tutorial__reader.html">English</option><option lang="ko" selected="selected" value="../ko/group__dds__tutorial__reader.html">한국어</option></select></label></div></td></tr>
  </tbody>
 </table>
 </div>
@@ -121,6 +121,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('group__dds__tu
 DataReader 생성</h1>
 <div class="fragment dds-cpp-code"><div class="line"><a class="code hl_class" href="classdds_1_1sub_1_1_data_reader.html"><span data-cpp-color="namespace">dds</span><span data-cpp-color="punctuation">::</span><span data-cpp-color="namespace">sub</span><span data-cpp-color="punctuation">::</span><span data-cpp-color="class-template">DataReader</span><span data-cpp-color="punctuation">&lt;</span><span data-cpp-color="namespace">Hello</span><span data-cpp-color="punctuation">::</span><span data-cpp-color="type">Msg</span><span data-cpp-color="punctuation">&gt;</span></a> <span data-cpp-color="local">reader</span><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">subscriber</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="parameter">topic</span><span data-cpp-color="punctuation">);</span></div>
 </div><!-- fragment --><p>Payload를 쓰기 전에 <span class="tt">SampleInfo</span>를 확인하세요. Instance 상태 변경은 유효한 데이터 없이 도착할 수 있습니다. 반환된 loan의 sample을 사용하는 동안 loan을 유지하세요.</p>
+<p>Reader 직접 호출, Listener, 유한 시간 대기 중 무엇을 쓸지 정하려면 <a class="el" href="group__dds__subscription.html#receiving_wait" title="Sample 수신 방식 선택">Sample 수신 방식 선택</a> 을 참고하세요.</p>
 <p>완성 송수신 프로그램은 reliable DataWriter와 DataReader를 매칭한 뒤 sample 한 개를 보냅니다. 아래 코드는 쓰기 직후부터 시작합니다. 읽지 않은 sample과 읽은 sample을 각각 선택해 같은 레코드를 먼저 확인한 뒤 가져옵니다.</p>
 <h1 class="doxsection"><a class="anchor" id="dds_howto_read_take"></a>
 sample을 읽은 다음 제거하기</h1>
@@ -326,9 +327,7 @@ instance 세대별 rank 확인</h1>
 <h1 class="doxsection"><a class="anchor" id="dds_tutorial_src_reliable_receive"></a>
 reliable 전송과 수신</h1>
 <p>endpoint의 Reliability를 설정하고 discovery가 끝날 때까지 기다립니다. sample 하나를 보낸 뒤 읽고 제거합니다.</p>
-<p>아래 명령으로 프로그램을 빌드하세요. 실행에 성공하면 <span class="tt">Received: Hello from the how-to</span>를 출력합니다.</p>
-<div class="fragment"><div class="line">cmake --build . --target example_cpp_programming_howto</div>
-</div><!-- fragment --><details class="dds-reference-details"><summary>완성 코드</summary><div class="fragment dds-cpp-code"><div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;chrono&gt;</span></span></div>
+<details class="dds-reference-details"><summary>완성 코드</summary><div class="fragment dds-cpp-code"><div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;chrono&gt;</span></span></div>
 <div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;ciso646&gt;</span></span></div>
 <div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;cstdlib&gt;</span></span></div>
 <div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;exception&gt;</span></span></div>
@@ -456,8 +455,8 @@ reliable 전송과 수신</h1>
 <div class="ttc" id="aclassdds_1_1sub_1_1_data_reader_1_1_selector_html_a8e3726a2c14c91ae076e04cbfdc70d4e"><div class="ttname"><a href="classdds_1_1sub_1_1_data_reader_1_1_selector.html#a8e3726a2c14c91ae076e04cbfdc70d4e">dds::sub::DataReader::Selector::take</a></div><div class="ttdeci">dds::sub::LoanedSamples&lt; T, ::dds::sub::detail::SampleInfo &gt; take()</div><div class="ttdoc">선택 조건과 일치하는 sample을 가져옵니다.</div><div class="ttdef"><b>정의</b> TDataReader.hpp:167</div></div>
 <div class="ttc" id="aclassdds_1_1sub_1_1_data_reader_1_1_selector_html_af60e340287752e5facc7ba3e6a733bb1"><div class="ttname"><a href="classdds_1_1sub_1_1_data_reader_1_1_selector.html#af60e340287752e5facc7ba3e6a733bb1">dds::sub::DataReader::Selector::state</a></div><div class="ttdeci">Selector &amp; state(const dds::sub::status::DataState &amp;s)</div><div class="ttdoc">선택에 적용할 sample, 뷰, instance 마스크를 설정합니다.</div><div class="ttdef"><b>정의</b> TDataReader.hpp:120</div></div>
 <div class="ttc" id="aclassdds_1_1sub_1_1_data_reader_html"><div class="ttname"><a href="classdds_1_1sub_1_1_data_reader.html">dds::sub::DataReader&lt;T&gt;</a></div><div class="ttdoc">Topic에서 지정된 타입의 sample을 수신합니다.</div><div class="ttdef"><b>정의</b> TDataReader.hpp:76</div></div>
-<div class="ttc" id="aclassdds_1_1sub_1_1_data_reader_html_a08c009efb49a3ad883d17b9ede60ed6c"><div class="ttname"><a href="classdds_1_1sub_1_1_data_reader.html#a08c009efb49a3ad883d17b9ede60ed6c">dds::sub::DataReader::subscription_matched_status</a></div><div class="ttdeci">const dds::core::status::SubscriptionMatchedStatus subscription_matched_status() const</div><div class="ttdoc">현재 및 누적된 Publication 매칭에 대한 DataReader 상태를 가져옵니다.</div><div class="ttdef"><b>정의</b> TDataReader.hpp:985</div></div>
-<div class="ttc" id="aclassdds_1_1sub_1_1_data_reader_html_a4c9879cf567d4d627f02cd90247794ac"><div class="ttname"><a href="classdds_1_1sub_1_1_data_reader.html#a4c9879cf567d4d627f02cd90247794ac">dds::sub::DataReader::select</a></div><div class="ttdeci">Selector select()</div><div class="ttdoc">이 DataReader에서 새 선택을 시작합니다</div><div class="ttdef"><b>정의</b> TDataReader.hpp:744</div></div>
+<div class="ttc" id="aclassdds_1_1sub_1_1_data_reader_html_a08c009efb49a3ad883d17b9ede60ed6c"><div class="ttname"><a href="classdds_1_1sub_1_1_data_reader.html#a08c009efb49a3ad883d17b9ede60ed6c">dds::sub::DataReader::subscription_matched_status</a></div><div class="ttdeci">const dds::core::status::SubscriptionMatchedStatus subscription_matched_status() const</div><div class="ttdoc">현재 및 누적된 Publication 매칭에 대한 DataReader 상태를 가져옵니다.</div><div class="ttdef"><b>정의</b> TDataReader.hpp:988</div></div>
+<div class="ttc" id="aclassdds_1_1sub_1_1_data_reader_html_a4c9879cf567d4d627f02cd90247794ac"><div class="ttname"><a href="classdds_1_1sub_1_1_data_reader.html#a4c9879cf567d4d627f02cd90247794ac">dds::sub::DataReader::select</a></div><div class="ttdeci">Selector select()</div><div class="ttdoc">이 DataReader에서 새 선택을 시작합니다</div><div class="ttdef"><b>정의</b> TDataReader.hpp:747</div></div>
 <div class="ttc" id="aclassdds_1_1sub_1_1status_1_1_data_state_html"><div class="ttname"><a href="classdds_1_1sub_1_1status_1_1_data_state.html">dds::sub::status::DataState</a></div><div class="ttdoc">sample, 뷰 및 instance state 마스크 결합</div><div class="ttdef"><b>정의</b> DataState.hpp:235</div></div>
 <div class="ttc" id="aclassdds_1_1sub_1_1status_1_1_sample_state_html_ad84dc3347fda6f76a38278e953f1e52e"><div class="ttname"><a href="classdds_1_1sub_1_1status_1_1_sample_state.html#ad84dc3347fda6f76a38278e953f1e52e">dds::sub::status::SampleState::not_read</a></div><div class="ttdeci">static const SampleState not_read()</div><div class="ttdoc">DataReader가 아직 읽지 않은 sample을 위한 필터를 만듭니다</div><div class="ttdef"><b>정의</b> DataState.hpp:81</div></div>
 <div class="ttc" id="aclassdds_1_1sub_1_1status_1_1_sample_state_html_af336814879880b9e5bfb02e0a30219fc"><div class="ttname"><a href="classdds_1_1sub_1_1status_1_1_sample_state.html#af336814879880b9e5bfb02e0a30219fc">dds::sub::status::SampleState::read</a></div><div class="ttdeci">static const SampleState read()</div><div class="ttdoc">DataReader가 이미 읽은 sample에 대한 필터를 만듭니다</div><div class="ttdef"><b>정의</b> DataState.hpp:73</div></div>
@@ -469,10 +468,8 @@ reliable 전송과 수신</h1>
 <div class="ttc" id="agroup__dds__subscription_html_ga9a6d78b2a23f864211da5bd2edf28750"><div class="ttname"><a href="group__dds__subscription.html#ga9a6d78b2a23f864211da5bd2edf28750">dds::sub::Subscriber</a></div><div class="ttdeci">dds::sub::detail::Subscriber Subscriber</div><div class="ttdoc">DataReader를 소유하고 기본값을 설정하는 데 사용되는 Subscriber handle</div><div class="ttdef"><b>정의</b> Subscriber.hpp:31</div></div>
 </div></details><!-- fragment --><h1 class="doxsection"><a class="anchor" id="dds_tutorial_src_idl"></a>
 생성한 타입과 필드 소유권</h1>
-<p>생성된 타입으로 샘플을 주고받고 loan을 반환한 뒤에도 필드 복사본을 사용합니다.</p>
-<p>아래 명령으로 프로그램을 빌드하세요. 실행에 성공하면 <span class="tt">Generated IDL and field ownership examples passed</span>를 출력합니다.</p>
-<div class="fragment"><div class="line">cmake --build . --target example_cpp_howto_idl</div>
-</div><!-- fragment --><details class="dds-reference-details"><summary>완성 코드</summary><div class="fragment dds-cpp-code"><div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;array&gt;</span></span></div>
+<p>생성한 타입의 sample을 주고받고 loan을 반환한 뒤에도 필드 복사본을 유지합니다. 빌드 타깃이 아닌 참고용 소스입니다. IDL에서 독립 프로그램을 빌드하려면 <a class="el" href="group__dds__tutorial__idl__example.html" title="IDL에서 C++ 코드 생성 및 적용">IDL에서 C++ 코드 생성 및 적용</a> 을 참고하세요.</p>
+<details class="dds-reference-details"><summary>완성 코드</summary><div class="fragment dds-cpp-code"><div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;array&gt;</span></span></div>
 <div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;memory&gt;</span></span></div>
 <div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;string&gt;</span></span></div>
 <div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;vector&gt;</span></span></div>

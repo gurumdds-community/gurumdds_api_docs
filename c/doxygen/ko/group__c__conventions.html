@@ -1,0 +1,163 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html lang="ko" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta content="text/xhtml;charset=utf-8" http-equiv="Content-Type"/>
+<meta content="IE=11" http-equiv="X-UA-Compatible"/>
+<meta content="Doxygen 1.18.0" name="generator"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>GurumDDS C API Reference: 사용 규칙</title>
+<link href="gurum-networks-logo.png" rel="icon" type="image/x-icon"/>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script src="codefolding.js" type="text/javascript"></script>
+<script src="clipboard.js" type="text/javascript"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script src="navtreedata.js" type="text/javascript"></script>
+<script src="navtree.js" type="text/javascript"></script>
+<script src="cookie.js" type="text/javascript"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script src="search/searchdata.js" type="text/javascript"></script>
+<script src="search/search.js" type="text/javascript"></script>
+<script src="theme.js" type="text/javascript"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css"/>
+<link href="reference.css" rel="stylesheet" type="text/css"/>
+<link href="../en/group__c__conventions.html" hreflang="en" rel="alternate"/><link href="../ko/group__c__conventions.html" hreflang="ko" rel="alternate"/><script defer="defer" src="ReferenceUi.js"></script><script defer="defer" src="language.js"></script></head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellpadding="0" cellspacing="0">
+<tbody>
+<tr id="projectrow">
+
+<td id="projectalign">
+<div id="projectname">GurumDDS C API Reference<span id="projectnumber"> 3.2.36</span>
+</div>
+</td>
+<td class="doc-language-cell"><div class="doc-header-controls"><button aria-label="다크 모드" aria-pressed="false" class="doc-theme" type="button"></button><label class="doc-language"><select aria-label="문서 언어" data-current="1"><option lang="en" value="../en/group__c__conventions.html">English</option><option lang="ko" selected="selected" value="../ko/group__c__conventions.html">한국어</option></select></label></div></td></tr>
+</tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 다음에 의해 생성됨 :  Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script id="doxygen-config" type="application/json">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script src="menudata.js" type="text/javascript"></script>
+<script src="menu.js" type="text/javascript"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+<ul class="sm sm-dox" id="main-menu">
+<li id="searchBoxPos2">
+<div class="MSearchBoxInactive" id="MSearchBox">
+<span class="left">
+<span class="search-icon" id="MSearchSelect"><span class="search-icon-dropdown"></span></span>
+<input accesskey="S" id="MSearchField" placeholder="검색" type="text" value=""/>
+</span><span class="right">
+<a href="javascript:searchBox.CloseResultsWindow()" id="MSearchClose"><div class="close-icon" id="MSearchCloseImg"></div></a>
+</span>
+</div>
+</li>
+</ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div class="ui-resizable side-nav-resizable" id="side-nav">
+<div id="nav-tree">
+<div id="nav-tree-contents">
+<div class="sync" id="nav-sync"></div>
+</div>
+</div>
+<div class="ui-resizable-handle" id="splitbar">
+</div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('group__c__conventions.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">로딩중...</div>
+<div class="SRStatus" id="Searching">검색중...</div>
+<div class="SRStatus" id="NoMatches">일치하는것 없음</div>
+</div>
+</div>
+</div>
+</div>
+<div class="header">
+<div class="headertitle"><div class="title">사용 규칙 </div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><h1 class="doxsection"><a class="anchor" id="c_conventions_headers"></a>
+공개 헤더</h1>
+<p>Entity, QoS, Condition, 반환 코드는 <span class="tt">&lt;gurumdds/dds.h&gt;</span>를 포함합니다. TypeSupport 함수는 <span class="tt">&lt;gurumdds/typesupport.h&gt;</span>, GurumDDS 확장은 <span class="tt">&lt;gurumdds/dcpsx.h&gt;</span>, XML 설정은 <span class="tt">&lt;gurumdds/xml.h&gt;</span>를 포함합니다. TypeSupport나 확장을 쓸 때는 기본 헤더를 먼저 포함합니다.</p>
+<h1 class="doxsection"><a class="anchor" id="c_conventions_ownership"></a>
+소유권과 수명</h1>
+<p>Entity 포인터는 내부 구조를 공개하지 않습니다. <span class="tt">malloc</span>이나 <span class="tt">free</span>로 Entity를 직접 생성하거나 해제하지 않습니다. 생성에 사용한 상위 Entity에서 삭제합니다. Instance handle은 이 값을 반환한 Writer나 Reader에서만 재사용합니다.</p>
+<div class="dds-table-scroll"><table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">대상  </th><th class="markdownTableHeadNone">정리 방법  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">생성 함수가 반환한 Entity  </td><td class="markdownTableBodyNone">생성에 사용한 상위 Entity의 삭제 함수를 호출합니다.  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">DataReader에서 얻은 StatusCondition  </td><td class="markdownTableBodyNone">직접 삭제하지 않습니다. Reader를 삭제하기 전에 WaitSet에서 분리합니다.  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt">read</span> 또는 <span class="tt">take</span>로 받은 sample 포인터  </td><td class="markdownTableBodyNone">같은 Reader에 loan을 반환합니다. Sample 포인터를 개별 해제하지 않습니다.  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">애플리케이션이 만든 수신 시퀀스 객체  </td><td class="markdownTableBodyNone">Loan을 반환한 뒤 시퀀스 객체를 삭제합니다.  </td></tr>
+</table></div>
+<h1 class="doxsection"><a class="anchor" id="c_conventions_results"></a>
+반환값</h1>
+<p>생성에 실패하면 NULL을 반환합니다. <span class="tt"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a></span>를 반환하는 함수에서 <span class="tt"><a class="el" href="dcps_8h.html#a77f84a46ce964a83cb8c1fc401e9840c">dds_RETCODE_NO_DATA</a></span>는 조건에 맞는 sample이 없다는 뜻이며 오류와 구분합니다. 대기 함수의 <span class="tt"><a class="el" href="dcps_8h.html#a50d37b6ed1fc3f7af11f49e6a44196ae">dds_RETCODE_TIMEOUT</a></span>도 별도로 처리합니다. 읽기나 가져오기에 성공해도 payload 없이 메타데이터만 올 수 있으므로 <span class="tt">valid_data</span>를 먼저 확인합니다.</p>
+<p>일부 상태 조회 함수는 결과를 복사한 뒤 변화량을 초기화합니다. 로그와 처리 코드에서 같은 값이 필요하면 한 번 조회한 결과를 공유합니다. <a class="el" href="group__c__tutorial__matching.html#c_diagnose_matching" title="수신 장애 진단">수신 장애 진단</a>과 <a class="el" href="group__c__tutorial__cleanup.html#c_cleanup_entities" title="Entity 정리">Entity 정리</a>에서 실제 호출 순서를 확인할 수 있습니다.</p>
+<h1 class="doxsection"><a class="anchor" id="c_conventions_qos"></a>
+QoS와 상태 mask</h1>
+<p>문서에 지정된 기본 QoS 상수를 쓰거나 QoS 객체를 직접 전달합니다. 조회 함수에서 임시 QoS를 받으려면 구조체를 0으로 초기화합니다. 사용 후에는 해당 타입의 <span class="tt">*_finalize()</span>를 호출합니다. 기본 QoS 상수는 해제하지 않습니다. <a class="el" href="group__c__tutorial__qos.html#c_reader_reliability" title="Reader에 reliable 전달 설정">Reader의 reliable 전달 설정</a>에서 호출 순서를 확인할 수 있습니다.</p>
+<p>Status mask는 <span class="tt"><a class="el" href="dcps_8h.html#ab1fe2d5e811a40e137cf3f0291d38c30">dds_DATA_AVAILABLE_STATUS</a></span>처럼 감시할 통신 이벤트를 고릅니다. Sample, view, instance state mask는 <span class="tt">read</span>와 <span class="tt">take</span>가 어느 sample을 반환할지 고릅니다. Status mask를 sample state mask 대신 쓰지 않습니다.</p>
+<h1 class="doxsection"><a class="anchor" id="c_conventions_threads"></a>
+대기와 종료</h1>
+<p>같은 WaitSet에서 <a class="el" href="group__c__conditions.html#gab6e7d3ed8cd486093e42198e3bbb8224" title="연결된 Condition이 활성화될 때까지 기다립니다.">dds_WaitSet_wait()</a>로 동시에 대기할 수 있는 스레드는 하나입니다. GuardCondition으로 수신 스레드를 깨웁니다. 수신 스레드에서 남은 loan을 반환하고 종료하면, 호출 측에서 join한 뒤 Condition을 분리하고 관련 객체를 삭제합니다. <a class="el" href="group__c__tutorial__receive.html#c_wait_shutdown" title="수신 루프 종료">수신 루프 종료</a>에서 순서를 확인할 수 있습니다. </p>
+</div></div><!-- contents -->
+</div><!-- doc-content -->
+<div class="page-nav-panel" id="page-nav">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div class="navpath" id="nav-path"><!-- id is needed for treeview function! -->
+<ul>
+<li class="footer">다음에 의해 생성됨 :  <a href="https://www.doxygen.org/index.html"><img alt="doxygen" class="footer" height="31" src="doxygen.svg" width="104"/></a> 1.18.0 </li>
+</ul>
+</div>
+</body>
+</html>

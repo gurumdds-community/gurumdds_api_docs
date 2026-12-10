@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['c_20바인딩_20빌드_20및_20송수신_20확인_0',['Linux에서 C++ 바인딩 빌드 및 송수신 확인',['../group__dds__domain.html#getting_started_build',1,'']]],
+  ['c_20바인딩_20빌드하기_0',['Linux에서 C++ 바인딩 빌드하기',['../group__dds__domain.html#getting_started_build',1,'']]],
   ['c_20반환_20코드와_20c_20예외_1',['C 반환 코드와 C++ 예외',['../group__dds__core.html#api_usage_return_codes',1,'']]],
   ['c_20에_20적용_2',['생성된 타입을 C++에 적용',['../group__dds__tutorial__idl__example.html#dds_tutorial_idl_example_apply',1,'']]],
   ['c_20예외_3',['C 반환 코드와 C++ 예외',['../group__dds__core.html#api_usage_return_codes',1,'']]],

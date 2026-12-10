@@ -32,7 +32,7 @@
    <div id="projectname">GurumDDS C++ API Reference<span id="projectnumber"> 1.3.2</span>
    </div>
   </td>
- <td class="doc-language-cell"><div class="doc-header-controls"><button aria-pressed="false" class="doc-theme" type="button">Dark mode</button><label class="doc-language"><select aria-label="Documentation language" data-current="0"><option lang="en" selected="selected" value="../en/dds_example_legacy_filtered.html">English</option><option lang="en" value="../ko/dds_example_legacy_filtered.html">Korean</option></select></label></div></td></tr>
+ <td class="doc-language-cell"><div class="doc-header-controls"><button aria-pressed="false" class="doc-theme" type="button">Dark mode</button><label class="doc-language"><select aria-label="Documentation language" data-current="0"><option lang="en" selected="selected" value="../en/dds_example_legacy_filtered.html">English</option><option lang="ko" value="../ko/dds_example_legacy_filtered.html">한국어</option></select></label></div></td></tr>
  </tbody>
 </table>
 </div>
@@ -115,7 +115,16 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('dds_example_le
   <div class="headertitle"><div class="title" id="dds_example_legacy_filtered">Content-filtered Subscriber </div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><p>Creates a reader on a content-filtered topic with the expression <span class="tt">userId&gt;5</span></p>
+<div class="textblock"><p>Creates a reader on a content-filtered topic with the expression <span class="tt">userId&gt;5</span>.</p>
+<h1 class="doxsection"><a class="anchor" id="dds_example_legacy_filtered_run"></a>
+Run the example</h1>
+<p>Follow <a class="el" href="dds_examples_legacy.html" title="Legacy">Legacy</a> for setup. Build both targets and run the Subscriber before the Publisher, in separate terminals.</p>
+<div class="fragment"><div class="line">cmake --build build/examples --target example_cpp_helloworld_contentfiltered_subscriber example_cpp_helloworld_contentfiltered_publisher</div>
+<div class="line">./build/examples/bin/example_cpp_helloworld_contentfiltered_subscriber</div>
+<div class="line">./build/examples/bin/example_cpp_helloworld_contentfiltered_publisher</div>
+</div><!-- fragment --><p>After its first match, the Publisher sends IDs 0 through 9. Expect <span class="tt">Received:</span> blocks with <span class="tt">message: Hello!</span> only for IDs 6 through 9. The Subscriber exits when it receives a valid sample with ID 9.</p>
+<h1 class="doxsection"><a class="anchor" id="dds_example_legacy_filtered_source"></a>
+Source files</h1>
 <div class="fragment dds-cpp-code"><div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;chrono&gt;</span></span></div>
 <div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;thread&gt;</span></span></div>
 <div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;gurumdds/dds.hpp&gt;</span></span></div>

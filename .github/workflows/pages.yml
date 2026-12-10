@@ -34,9 +34,19 @@ jobs:
             - name: Prepare static files
               run: |
                   site="$RUNNER_TEMP/site"
-                  mkdir -p "$site/cpp/doxygen"
+                  mkdir -p "$site"
                   cp index.html .nojekyll "$site/"
-                  rsync -a --exclude='*.[Pp][Dd][Ff]' cpp/doxygen/ "$site/cpp/doxygen/"
+                  for reference in cpp c; do
+                      source="$reference/doxygen"
+                      for language in en ko; do
+                          if [ ! -f "$source/$language/index.html" ]; then
+                              printf 'Missing reference homepage: %s\n' "$source/$language/index.html" >&2
+                              exit 1
+                          fi
+                      done
+                      mkdir -p "$site/$source"
+                      rsync -a --exclude='*.[Pp][Dd][Ff]' "$source/" "$site/$source/"
+                  done
 
             - name: Generate C++ documentation metadata
               run: python3 .github/scripts/generate_cpp_metadata.py "$RUNNER_TEMP/site/cpp/doxygen"

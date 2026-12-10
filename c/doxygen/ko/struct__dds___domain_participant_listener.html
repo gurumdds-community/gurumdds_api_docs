@@ -1,0 +1,313 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html lang="ko" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta content="text/xhtml;charset=utf-8" http-equiv="Content-Type"/>
+<meta content="IE=11" http-equiv="X-UA-Compatible"/>
+<meta content="Doxygen 1.18.0" name="generator"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>GurumDDS C API Reference: _dds_DomainParticipantListener 구조체</title>
+<link href="gurum-networks-logo.png" rel="icon" type="image/x-icon"/>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script src="codefolding.js" type="text/javascript"></script>
+<script src="clipboard.js" type="text/javascript"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script src="navtreedata.js" type="text/javascript"></script>
+<script src="navtree.js" type="text/javascript"></script>
+<script src="cookie.js" type="text/javascript"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script src="search/searchdata.js" type="text/javascript"></script>
+<script src="search/search.js" type="text/javascript"></script>
+<script src="theme.js" type="text/javascript"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css"/>
+<link href="reference.css" rel="stylesheet" type="text/css"/>
+<link href="../en/struct__dds___domain_participant_listener.html" hreflang="en" rel="alternate"/><link href="../ko/struct__dds___domain_participant_listener.html" hreflang="ko" rel="alternate"/><script defer="defer" src="ReferenceUi.js"></script><script defer="defer" src="language.js"></script></head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellpadding="0" cellspacing="0">
+<tbody>
+<tr id="projectrow">
+
+<td id="projectalign">
+<div id="projectname">GurumDDS C API Reference<span id="projectnumber"> 3.2.36</span>
+</div>
+</td>
+<td class="doc-language-cell"><div class="doc-header-controls"><button aria-label="다크 모드" aria-pressed="false" class="doc-theme" type="button"></button><label class="doc-language"><select aria-label="문서 언어" data-current="1"><option lang="en" value="../en/struct__dds___domain_participant_listener.html">English</option><option lang="ko" selected="selected" value="../ko/struct__dds___domain_participant_listener.html">한국어</option></select></label></div></td></tr>
+</tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 다음에 의해 생성됨 :  Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script id="doxygen-config" type="application/json">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script src="menudata.js" type="text/javascript"></script>
+<script src="menu.js" type="text/javascript"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+<ul class="sm sm-dox" id="main-menu">
+<li id="searchBoxPos2">
+<div class="MSearchBoxInactive" id="MSearchBox">
+<span class="left">
+<span class="search-icon" id="MSearchSelect"><span class="search-icon-dropdown"></span></span>
+<input accesskey="S" id="MSearchField" placeholder="검색" type="text" value=""/>
+</span><span class="right">
+<a href="javascript:searchBox.CloseResultsWindow()" id="MSearchClose"><div class="close-icon" id="MSearchCloseImg"></div></a>
+</span>
+</div>
+</li>
+</ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div class="ui-resizable side-nav-resizable" id="side-nav">
+<div id="nav-tree">
+<div id="nav-tree-contents">
+<div class="sync" id="nav-sync"></div>
+</div>
+</div>
+<div class="ui-resizable-handle" id="splitbar">
+</div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('struct__dds___domain_participant_listener.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">로딩중...</div>
+<div class="SRStatus" id="Searching">검색중...</div>
+<div class="SRStatus" id="NoMatches">일치하는것 없음</div>
+</div>
+</div>
+</div>
+</div>
+<div class="header">
+<div class="headertitle"><div class="title">_dds_DomainParticipantListener 구조체</div></div>
+</div><!--header-->
+<div class="contents">
+<p><code>#include &lt;<a class="el" href="dcps_8h_source.html">dcps.h</a>&gt;</code></p>
+<div class="dds-table-scroll"><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader" id="header-pub-attribs"><a id="pub-attribs" name="pub-attribs"></a>
+데이터 필드</h2></td></tr>
+<tr class="memitem:afc23183bc46bf9539120b10e549347e1" id="r_afc23183bc46bf9539120b10e549347e1"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a0b4cd70c9107a68ab4f31070447de832">dds_TopicListener_on_inconsistent_topic</a> </td><td class="memItemRight"><a class="el" href="#afc23183bc46bf9539120b10e549347e1">on_inconsistent_topic</a></td></tr>
+<tr class="memitem:a623c647fba2c84f3a18b68586fbd568b" id="r_a623c647fba2c84f3a18b68586fbd568b"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a09d18ea2fd4bda0a10e507e61c4553ec">dds_DataWriterListener_on_offered_deadline_missed</a> </td><td class="memItemRight"><a class="el" href="#a623c647fba2c84f3a18b68586fbd568b">on_offered_deadline_missed</a></td></tr>
+<tr class="memitem:ad8a8b4cf924d71c662074bffc9f121cc" id="r_ad8a8b4cf924d71c662074bffc9f121cc"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a25d5036468abb0f439774f33cc22def5">dds_DataWriterListener_on_offered_incompatible_qos</a> </td><td class="memItemRight"><a class="el" href="#ad8a8b4cf924d71c662074bffc9f121cc">on_offered_incompatible_qos</a></td></tr>
+<tr class="memitem:a6cf4cfa9ba735bb462b4234c76b676b9" id="r_a6cf4cfa9ba735bb462b4234c76b676b9"><td class="memItemLeft"><a class="el" href="dcps_8h.html#aaa85a9e6f5575d8016a4d6ad77e7abf9">dds_DataWriterListener_on_liveliness_lost</a> </td><td class="memItemRight"><a class="el" href="#a6cf4cfa9ba735bb462b4234c76b676b9">on_liveliness_lost</a></td></tr>
+<tr class="memitem:ab87ce49fc13366e019838b706c316948" id="r_ab87ce49fc13366e019838b706c316948"><td class="memItemLeft"><a class="el" href="dcps_8h.html#acc9aa9972905540eee8926124d3335bc">dds_DataWriterListener_on_publication_matched</a> </td><td class="memItemRight"><a class="el" href="#ab87ce49fc13366e019838b706c316948">on_publication_matched</a></td></tr>
+<tr class="memitem:ac717de6bec98337e0f7a6bcbc4e1233c" id="r_ac717de6bec98337e0f7a6bcbc4e1233c"><td class="memItemLeft"><a class="el" href="dcps_8h.html#ae7e44892bcf9b912dcf98b8da23654db">dds_DataReaderListener_on_requested_deadline_missed</a> </td><td class="memItemRight"><a class="el" href="#ac717de6bec98337e0f7a6bcbc4e1233c">on_requested_deadline_missed</a></td></tr>
+<tr class="memitem:a36de55335c2b684212de0c32f3fd0750" id="r_a36de55335c2b684212de0c32f3fd0750"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a9aaad18c1e21eb094e2ba8f2e1db4ab6">dds_DataReaderListener_on_requested_incompatible_qos</a> </td><td class="memItemRight"><a class="el" href="#a36de55335c2b684212de0c32f3fd0750">on_requested_incompatible_qos</a></td></tr>
+<tr class="memitem:adf84912ea9ae6b4b84578e5ed8fa69bd" id="r_adf84912ea9ae6b4b84578e5ed8fa69bd"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a7ba79c65ce49c9224415875cbc13181d">dds_DataReaderListener_on_sample_rejected</a> </td><td class="memItemRight"><a class="el" href="#adf84912ea9ae6b4b84578e5ed8fa69bd">on_sample_rejected</a></td></tr>
+<tr class="memitem:abd258a2bbab1fc8f0ed6d5deb9e5177f" id="r_abd258a2bbab1fc8f0ed6d5deb9e5177f"><td class="memItemLeft"><a class="el" href="dcps_8h.html#aea609552bf2c33ef9630da51285ace9d">dds_DataReaderListener_on_liveliness_changed</a> </td><td class="memItemRight"><a class="el" href="#abd258a2bbab1fc8f0ed6d5deb9e5177f">on_liveliness_changed</a></td></tr>
+<tr class="memitem:a98f5d4fedb6c329afacd2b4887b5ce3e" id="r_a98f5d4fedb6c329afacd2b4887b5ce3e"><td class="memItemLeft"><a class="el" href="dcps_8h.html#ace83419c38915542418e5371ab525ece">dds_DataReaderListener_on_data_available</a> </td><td class="memItemRight"><a class="el" href="#a98f5d4fedb6c329afacd2b4887b5ce3e">on_data_available</a></td></tr>
+<tr class="memitem:a27ca152b83fbf58c525cc4143e0ef103" id="r_a27ca152b83fbf58c525cc4143e0ef103"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a1a46fe1a986a8640b0780750f9c5068c">dds_DataReaderListener_on_subscription_matched</a> </td><td class="memItemRight"><a class="el" href="#a27ca152b83fbf58c525cc4143e0ef103">on_subscription_matched</a></td></tr>
+<tr class="memitem:a9cecdb6766f4215e59b60363735edf63" id="r_a9cecdb6766f4215e59b60363735edf63"><td class="memItemLeft"><a class="el" href="dcps_8h.html#ab2be1d3072cdc411eab2493df5363350">dds_DataReaderListener_on_sample_lost</a> </td><td class="memItemRight"><a class="el" href="#a9cecdb6766f4215e59b60363735edf63">on_sample_lost</a></td></tr>
+<tr class="memitem:aa906e04b91c0b389db802dd76c52f7e9" id="r_aa906e04b91c0b389db802dd76c52f7e9"><td class="memItemLeft"><a class="el" href="dcps_8h.html#aa69311b1da6f6b1f3508564e803fd48d">dds_SubscriberListener_on_data_on_readers</a> </td><td class="memItemRight"><a class="el" href="#aa906e04b91c0b389db802dd76c52f7e9">on_data_on_readers</a></td></tr>
+</table></div>
+<a id="doc-variable-members" name="doc-variable-members"></a><h2 class="groupheader" id="header-doc-variable-members">필드</h2>
+<a id="a98f5d4fedb6c329afacd2b4887b5ce3e" name="a98f5d4fedb6c329afacd2b4887b5ce3e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a98f5d4fedb6c329afacd2b4887b5ce3e">◆ </a></span>on_data_available</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#ace83419c38915542418e5371ab525ece">dds_DataReaderListener_on_data_available</a> _dds_DomainParticipantListener::on_data_available</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="aa906e04b91c0b389db802dd76c52f7e9" name="aa906e04b91c0b389db802dd76c52f7e9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa906e04b91c0b389db802dd76c52f7e9">◆ </a></span>on_data_on_readers</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#aa69311b1da6f6b1f3508564e803fd48d">dds_SubscriberListener_on_data_on_readers</a> _dds_DomainParticipantListener::on_data_on_readers</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="afc23183bc46bf9539120b10e549347e1" name="afc23183bc46bf9539120b10e549347e1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afc23183bc46bf9539120b10e549347e1">◆ </a></span>on_inconsistent_topic</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a0b4cd70c9107a68ab4f31070447de832">dds_TopicListener_on_inconsistent_topic</a> _dds_DomainParticipantListener::on_inconsistent_topic</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="abd258a2bbab1fc8f0ed6d5deb9e5177f" name="abd258a2bbab1fc8f0ed6d5deb9e5177f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abd258a2bbab1fc8f0ed6d5deb9e5177f">◆ </a></span>on_liveliness_changed</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#aea609552bf2c33ef9630da51285ace9d">dds_DataReaderListener_on_liveliness_changed</a> _dds_DomainParticipantListener::on_liveliness_changed</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="a6cf4cfa9ba735bb462b4234c76b676b9" name="a6cf4cfa9ba735bb462b4234c76b676b9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6cf4cfa9ba735bb462b4234c76b676b9">◆ </a></span>on_liveliness_lost</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#aaa85a9e6f5575d8016a4d6ad77e7abf9">dds_DataWriterListener_on_liveliness_lost</a> _dds_DomainParticipantListener::on_liveliness_lost</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="a623c647fba2c84f3a18b68586fbd568b" name="a623c647fba2c84f3a18b68586fbd568b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a623c647fba2c84f3a18b68586fbd568b">◆ </a></span>on_offered_deadline_missed</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a09d18ea2fd4bda0a10e507e61c4553ec">dds_DataWriterListener_on_offered_deadline_missed</a> _dds_DomainParticipantListener::on_offered_deadline_missed</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="ad8a8b4cf924d71c662074bffc9f121cc" name="ad8a8b4cf924d71c662074bffc9f121cc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad8a8b4cf924d71c662074bffc9f121cc">◆ </a></span>on_offered_incompatible_qos</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a25d5036468abb0f439774f33cc22def5">dds_DataWriterListener_on_offered_incompatible_qos</a> _dds_DomainParticipantListener::on_offered_incompatible_qos</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="ab87ce49fc13366e019838b706c316948" name="ab87ce49fc13366e019838b706c316948"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab87ce49fc13366e019838b706c316948">◆ </a></span>on_publication_matched</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#acc9aa9972905540eee8926124d3335bc">dds_DataWriterListener_on_publication_matched</a> _dds_DomainParticipantListener::on_publication_matched</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="ac717de6bec98337e0f7a6bcbc4e1233c" name="ac717de6bec98337e0f7a6bcbc4e1233c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac717de6bec98337e0f7a6bcbc4e1233c">◆ </a></span>on_requested_deadline_missed</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#ae7e44892bcf9b912dcf98b8da23654db">dds_DataReaderListener_on_requested_deadline_missed</a> _dds_DomainParticipantListener::on_requested_deadline_missed</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="a36de55335c2b684212de0c32f3fd0750" name="a36de55335c2b684212de0c32f3fd0750"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a36de55335c2b684212de0c32f3fd0750">◆ </a></span>on_requested_incompatible_qos</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a9aaad18c1e21eb094e2ba8f2e1db4ab6">dds_DataReaderListener_on_requested_incompatible_qos</a> _dds_DomainParticipantListener::on_requested_incompatible_qos</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="a9cecdb6766f4215e59b60363735edf63" name="a9cecdb6766f4215e59b60363735edf63"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9cecdb6766f4215e59b60363735edf63">◆ </a></span>on_sample_lost</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#ab2be1d3072cdc411eab2493df5363350">dds_DataReaderListener_on_sample_lost</a> _dds_DomainParticipantListener::on_sample_lost</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="adf84912ea9ae6b4b84578e5ed8fa69bd" name="adf84912ea9ae6b4b84578e5ed8fa69bd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adf84912ea9ae6b4b84578e5ed8fa69bd">◆ </a></span>on_sample_rejected</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a7ba79c65ce49c9224415875cbc13181d">dds_DataReaderListener_on_sample_rejected</a> _dds_DomainParticipantListener::on_sample_rejected</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="a27ca152b83fbf58c525cc4143e0ef103" name="a27ca152b83fbf58c525cc4143e0ef103"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a27ca152b83fbf58c525cc4143e0ef103">◆ </a></span>on_subscription_matched</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a1a46fe1a986a8640b0780750f9c5068c">dds_DataReaderListener_on_subscription_matched</a> _dds_DomainParticipantListener::on_subscription_matched</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<hr/>이 구조체에 대한 문서화 페이지는 다음의 파일로부터 생성되었습니다.:<ul>
+<li><a class="el" href="dcps_8h_source.html">dcps.h</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div class="page-nav-panel" id="page-nav">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div class="navpath" id="nav-path"><!-- id is needed for treeview function! -->
+<ul>
+<li class="navelem"><a href="struct__dds___domain_participant_listener.html">_dds_DomainParticipantListener</a></li>
+<li class="footer">다음에 의해 생성됨 :  <a href="https://www.doxygen.org/index.html"><img alt="doxygen" class="footer" height="31" src="doxygen.svg" width="104"/></a> 1.18.0 </li>
+</ul>
+</div>
+</body>
+</html>

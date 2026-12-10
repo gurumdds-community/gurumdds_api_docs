@@ -1,0 +1,168 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html lang="ko" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta content="text/xhtml;charset=utf-8" http-equiv="Content-Type"/>
+<meta content="IE=11" http-equiv="X-UA-Compatible"/>
+<meta content="Doxygen 1.18.0" name="generator"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>GurumDDS C API Reference: Keyed sample 쓰기와 acknowledgment 대기</title>
+<link href="gurum-networks-logo.png" rel="icon" type="image/x-icon"/>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script src="codefolding.js" type="text/javascript"></script>
+<script src="clipboard.js" type="text/javascript"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script src="navtreedata.js" type="text/javascript"></script>
+<script src="navtree.js" type="text/javascript"></script>
+<script src="cookie.js" type="text/javascript"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script src="search/searchdata.js" type="text/javascript"></script>
+<script src="search/search.js" type="text/javascript"></script>
+<script src="theme.js" type="text/javascript"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css"/>
+<link href="reference.css" rel="stylesheet" type="text/css"/>
+<link href="../en/group__c__tutorial__write.html" hreflang="en" rel="alternate"/><link href="../ko/group__c__tutorial__write.html" hreflang="ko" rel="alternate"/><script defer="defer" src="ReferenceUi.js"></script><script defer="defer" src="language.js"></script></head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellpadding="0" cellspacing="0">
+<tbody>
+<tr id="projectrow">
+
+<td id="projectalign">
+<div id="projectname">GurumDDS C API Reference<span id="projectnumber"> 3.2.36</span>
+</div>
+</td>
+<td class="doc-language-cell"><div class="doc-header-controls"><button aria-label="다크 모드" aria-pressed="false" class="doc-theme" type="button"></button><label class="doc-language"><select aria-label="문서 언어" data-current="1"><option lang="en" value="../en/group__c__tutorial__write.html">English</option><option lang="ko" selected="selected" value="../ko/group__c__tutorial__write.html">한국어</option></select></label></div></td></tr>
+</tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 다음에 의해 생성됨 :  Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script id="doxygen-config" type="application/json">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script src="menudata.js" type="text/javascript"></script>
+<script src="menu.js" type="text/javascript"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+<ul class="sm sm-dox" id="main-menu">
+<li id="searchBoxPos2">
+<div class="MSearchBoxInactive" id="MSearchBox">
+<span class="left">
+<span class="search-icon" id="MSearchSelect"><span class="search-icon-dropdown"></span></span>
+<input accesskey="S" id="MSearchField" placeholder="검색" type="text" value=""/>
+</span><span class="right">
+<a href="javascript:searchBox.CloseResultsWindow()" id="MSearchClose"><div class="close-icon" id="MSearchCloseImg"></div></a>
+</span>
+</div>
+</li>
+</ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div class="ui-resizable side-nav-resizable" id="side-nav">
+<div id="nav-tree">
+<div id="nav-tree-contents">
+<div class="sync" id="nav-sync"></div>
+</div>
+</div>
+<div class="ui-resizable-handle" id="splitbar">
+</div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('group__c__tutorial__write.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">로딩중...</div>
+<div class="SRStatus" id="Searching">검색중...</div>
+<div class="SRStatus" id="NoMatches">일치하는것 없음</div>
+</div>
+</div>
+</div>
+</div>
+<div class="header">
+<div class="headertitle"><div class="title">Keyed sample 쓰기와 acknowledgment 대기 <div class="ingroups"><a class="el" href="group__c__tutorials.html">Programming Tutorials</a></div></div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><h1 class="doxsection"><a class="anchor" id="c_keyed_write"></a>
+같은 key의 sample 갱신</h1>
+<p><a class="el" href="group__c__tutorial__idl__project.html#c_idl_add_key" title="IDL에 key 추가">IDL에 key 추가</a>에서 keyed Topic 타입을 생성하거나 <a class="el" href="c_example_keyed.html" title="Keyed Hello World">Keyed Hello World</a> 예제를 실행합니다. <span class="tt">sample</span>은 이 타입의 값입니다. Instance를 등록하기 전에 key 필드를 채웁니다. 같은 Writer에서 같은 key를 갱신할 때는 등록한 handle을 재사용합니다. 매번 sample의 key를 사용하려면 <span class="tt"><a class="el" href="dcps_8h.html#a601bb077c4054082bf7bb2314b5c413d">dds_HANDLE_NIL</a></span>을 전달합니다. Key가 바뀌면 기존 handle을 재사용하지 않습니다. 수신 측에서 key 하나만 선택하려면 <a class="el" href="group__c__tutorial__reader__selection.html#c_reader_select" title="한 key의 읽지 않은 sample 선택">한 key의 sample 선택</a>을 참고하세요.</p>
+<div class="fragment dds-cpp-code"><div class="line"><a class="code hl_typedef" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa"><span data-cpp-color="type">dds_InstanceHandle_t</span></a> <span data-cpp-color="local">handle</span> <span data-cpp-color="punctuation">=</span> <a class="code hl_function" href="group__c__publication.html#ga94c7db6cd69c1f851ba3c0d21ce906a0"><span data-cpp-color="function">dds_DataWriter_register_instance</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="parameter">writer</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="parameter">sample</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"><span class="keywordflow"><span data-cpp-color="control">if</span></span> <span data-cpp-color="punctuation">(</span><span data-cpp-color="local">handle</span> <span data-cpp-color="punctuation">==</span> <a class="code hl_define" href="dcps_8h.html#a601bb077c4054082bf7bb2314b5c413d"><span data-cpp-color="macro">dds_HANDLE_NIL</span></a><span data-cpp-color="punctuation">)</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <span data-cpp-color="number">1</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"> </div>
+<div class="line"><a class="code hl_typedef" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1"><span data-cpp-color="type">dds_ReturnCode_t</span></a> <span data-cpp-color="local">result</span> <span data-cpp-color="punctuation">=</span> <a class="code hl_function" href="group__c__publication.html#ga1e8dd7177f1b79e9fb884d8522133070"><span data-cpp-color="function">dds_DataWriter_write</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="parameter">writer</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="parameter">sample</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="local">handle</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"><span class="keywordflow"><span data-cpp-color="control">if</span></span> <span data-cpp-color="punctuation">(</span><span data-cpp-color="local">result</span> <span data-cpp-color="punctuation">!=</span> <a class="code hl_define" href="dcps_8h.html#af1b57418d05eb3a4ec985ea00295c523"><span data-cpp-color="macro">dds_RETCODE_OK</span></a><span data-cpp-color="punctuation">)</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <span data-cpp-color="number">1</span><span data-cpp-color="punctuation">;</span></div>
+<div class="ttc" id="adcps_8h_html_a589b9229920a0bdd87513c918eb459aa"><div class="ttname"><a href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a></div><div class="ttdeci">uintptr_t dds_InstanceHandle_t</div><div class="ttdef"><b>정의</b> dcps.h:81</div></div>
+<div class="ttc" id="adcps_8h_html_a601bb077c4054082bf7bb2314b5c413d"><div class="ttname"><a href="dcps_8h.html#a601bb077c4054082bf7bb2314b5c413d">dds_HANDLE_NIL</a></div><div class="ttdeci">#define dds_HANDLE_NIL</div><div class="ttdef"><b>정의</b> dcps.h:130</div></div>
+<div class="ttc" id="adcps_8h_html_a8676975ab115c06d348823d543db5ae1"><div class="ttname"><a href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a></div><div class="ttdeci">int32_t dds_ReturnCode_t</div><div class="ttdef"><b>정의</b> dcps.h:87</div></div>
+<div class="ttc" id="adcps_8h_html_af1b57418d05eb3a4ec985ea00295c523"><div class="ttname"><a href="dcps_8h.html#af1b57418d05eb3a4ec985ea00295c523">dds_RETCODE_OK</a></div><div class="ttdeci">#define dds_RETCODE_OK</div><div class="ttdef"><b>정의</b> dcps.h:157</div></div>
+<div class="ttc" id="agroup__c__publication_html_ga1e8dd7177f1b79e9fb884d8522133070"><div class="ttname"><a href="group__c__publication.html#ga1e8dd7177f1b79e9fb884d8522133070">dds_DataWriter_write</a></div><div class="ttdeci">dds_ReturnCode_t dds_DataWriter_write(dds_DataWriter *self, const void *instance_data, dds_InstanceHandle_t handle)</div><div class="ttdoc">현재 시각을 source timestamp로 사용해 sample을 씁니다.</div></div>
+<div class="ttc" id="agroup__c__publication_html_ga94c7db6cd69c1f851ba3c0d21ce906a0"><div class="ttname"><a href="group__c__publication.html#ga94c7db6cd69c1f851ba3c0d21ce906a0">dds_DataWriter_register_instance</a></div><div class="ttdeci">dds_InstanceHandle_t dds_DataWriter_register_instance(dds_DataWriter *self, const void *instance_data)</div><div class="ttdoc">Sample의 key로 instance를 등록합니다.</div></div>
+</div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="c_wait_for_ack"></a>
+쓰기 후 DDS acknowledgment 대기</h1>
+<p>Reliable <span class="tt">writer</span>에 연결된 Topic 타입의 <span class="tt">sample</span>을 사용합니다. 쓰기에 성공한 뒤 DDS acknowledgment를 최대 1초 동안 기다립니다. 제한 시간 초과는 잘못된 호출과 구분해서 처리합니다. 대기에 성공해도 Reader가 매칭됐거나 애플리케이션이 sample을 처리했다는 뜻은 아닙니다. 상대에게 보내야 한다면 매칭 여부는 별도로 확인합니다.</p>
+<div class="fragment dds-cpp-code"><div class="line"><a class="code hl_typedef" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1"><span data-cpp-color="type">dds_ReturnCode_t</span></a> <span data-cpp-color="local">write_result</span> <span data-cpp-color="punctuation">=</span> <a class="code hl_function" href="group__c__publication.html#ga1e8dd7177f1b79e9fb884d8522133070"><span data-cpp-color="function">dds_DataWriter_write</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="parameter">writer</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="parameter">sample</span><span data-cpp-color="punctuation">,</span> <a class="code hl_define" href="dcps_8h.html#a601bb077c4054082bf7bb2314b5c413d"><span data-cpp-color="macro">dds_HANDLE_NIL</span></a><span data-cpp-color="punctuation">);</span></div>
+<div class="line"><span class="keywordflow"><span data-cpp-color="control">if</span></span> <span data-cpp-color="punctuation">(</span><span data-cpp-color="local">write_result</span> <span data-cpp-color="punctuation">!=</span> <a class="code hl_define" href="dcps_8h.html#af1b57418d05eb3a4ec985ea00295c523"><span data-cpp-color="macro">dds_RETCODE_OK</span></a><span data-cpp-color="punctuation">)</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <span data-cpp-color="number">1</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"> </div>
+<div class="line"><span class="keyword"><span data-cpp-color="keyword">const</span></span> <a class="code hl_struct" href="structdds___duration__t.html"><span data-cpp-color="type">dds_Duration_t</span></a> <span data-cpp-color="local">ack_timeout</span> <span data-cpp-color="punctuation">=</span> <span data-cpp-color="punctuation">{</span> <span data-cpp-color="number">1</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="number">0</span> <span data-cpp-color="punctuation">};</span></div>
+<div class="line"><a class="code hl_typedef" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1"><span data-cpp-color="type">dds_ReturnCode_t</span></a> <span data-cpp-color="local">ack_result</span> <span data-cpp-color="punctuation">=</span> <a class="code hl_function" href="group__c__publication.html#gaf3dc8be93a6284aea046cd28b3e66c9d"><span data-cpp-color="function">dds_DataWriter_wait_for_acknowledgments</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="parameter">writer</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="punctuation">&amp;</span><span data-cpp-color="local">ack_timeout</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"><span class="keywordflow"><span data-cpp-color="control">if</span></span> <span data-cpp-color="punctuation">(</span><span data-cpp-color="local">ack_result</span> <span data-cpp-color="punctuation">==</span> <a class="code hl_define" href="dcps_8h.html#a50d37b6ed1fc3f7af11f49e6a44196ae"><span data-cpp-color="macro">dds_RETCODE_TIMEOUT</span></a><span data-cpp-color="punctuation">)</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <span data-cpp-color="number">2</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"> </div>
+<div class="line"><span class="keywordflow"><span data-cpp-color="control">if</span></span> <span data-cpp-color="punctuation">(</span><span data-cpp-color="local">ack_result</span> <span data-cpp-color="punctuation">!=</span> <a class="code hl_define" href="dcps_8h.html#af1b57418d05eb3a4ec985ea00295c523"><span data-cpp-color="macro">dds_RETCODE_OK</span></a><span data-cpp-color="punctuation">)</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <span data-cpp-color="number">1</span><span data-cpp-color="punctuation">;</span></div>
+<div class="ttc" id="adcps_8h_html_a50d37b6ed1fc3f7af11f49e6a44196ae"><div class="ttname"><a href="dcps_8h.html#a50d37b6ed1fc3f7af11f49e6a44196ae">dds_RETCODE_TIMEOUT</a></div><div class="ttdeci">#define dds_RETCODE_TIMEOUT</div><div class="ttdef"><b>정의</b> dcps.h:167</div></div>
+<div class="ttc" id="agroup__c__publication_html_gaf3dc8be93a6284aea046cd28b3e66c9d"><div class="ttname"><a href="group__c__publication.html#gaf3dc8be93a6284aea046cd28b3e66c9d">dds_DataWriter_wait_for_acknowledgments</a></div><div class="ttdeci">dds_ReturnCode_t dds_DataWriter_wait_for_acknowledgments(dds_DataWriter *self, const dds_Duration_t *max_wait)</div><div class="ttdoc">현재까지 쓴 sample을 reliable Reader가 확인할 때까지 기다립니다.</div></div>
+<div class="ttc" id="astructdds___duration__t_html"><div class="ttname"><a href="structdds___duration__t.html">dds_Duration_t</a></div><div class="ttdef"><b>정의</b> dcps.h:91</div></div>
+</div><!-- fragment --><p>활성화된 Publisher 하나에 속한 Writer 여러 개를 기다리려면 Publisher와 <span class="tt">&amp;ack_timeout</span>을 <a class="el" href="group__c__publication.html#ga6ffe4948092034ad469abbf39755411f" title="Publisher가 소유한 Writer의 DDS acknowledgment를 기다립니다.">dds_Publisher_wait_for_acknowledgments()</a>에 전달합니다. 제한 시간은 Writer마다 새로 시작하지 않고 전체가 공유합니다. 비활성 Writer는 건너뜁니다. Best-effort Writer는 대기하지 않고, reliable Writer는 reliable Reader의 acknowledgment만 기다립니다. 다른 Publisher의 Writer는 대기 범위에 포함되지 않습니다. 스트림 하나만 기다리려면 Writer 함수를 사용합니다. </p>
+</div></div><!-- contents -->
+</div><!-- doc-content -->
+<div class="page-nav-panel" id="page-nav">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div class="navpath" id="nav-path"><!-- id is needed for treeview function! -->
+<ul>
+<li class="footer">다음에 의해 생성됨 :  <a href="https://www.doxygen.org/index.html"><img alt="doxygen" class="footer" height="31" src="doxygen.svg" width="104"/></a> 1.18.0 </li>
+</ul>
+</div>
+</body>
+</html>

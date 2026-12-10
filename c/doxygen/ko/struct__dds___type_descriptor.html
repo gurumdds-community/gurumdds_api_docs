@@ -1,0 +1,248 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html lang="ko" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta content="text/xhtml;charset=utf-8" http-equiv="Content-Type"/>
+<meta content="IE=11" http-equiv="X-UA-Compatible"/>
+<meta content="Doxygen 1.18.0" name="generator"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>GurumDDS C API Reference: _dds_TypeDescriptor 구조체</title>
+<link href="gurum-networks-logo.png" rel="icon" type="image/x-icon"/>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script src="codefolding.js" type="text/javascript"></script>
+<script src="clipboard.js" type="text/javascript"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script src="navtreedata.js" type="text/javascript"></script>
+<script src="navtree.js" type="text/javascript"></script>
+<script src="cookie.js" type="text/javascript"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script src="search/searchdata.js" type="text/javascript"></script>
+<script src="search/search.js" type="text/javascript"></script>
+<script src="theme.js" type="text/javascript"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css"/>
+<link href="reference.css" rel="stylesheet" type="text/css"/>
+<link href="../en/struct__dds___type_descriptor.html" hreflang="en" rel="alternate"/><link href="../ko/struct__dds___type_descriptor.html" hreflang="ko" rel="alternate"/><script defer="defer" src="ReferenceUi.js"></script><script defer="defer" src="language.js"></script></head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellpadding="0" cellspacing="0">
+<tbody>
+<tr id="projectrow">
+
+<td id="projectalign">
+<div id="projectname">GurumDDS C API Reference<span id="projectnumber"> 3.2.36</span>
+</div>
+</td>
+<td class="doc-language-cell"><div class="doc-header-controls"><button aria-label="다크 모드" aria-pressed="false" class="doc-theme" type="button"></button><label class="doc-language"><select aria-label="문서 언어" data-current="1"><option lang="en" value="../en/struct__dds___type_descriptor.html">English</option><option lang="ko" selected="selected" value="../ko/struct__dds___type_descriptor.html">한국어</option></select></label></div></td></tr>
+</tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 다음에 의해 생성됨 :  Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script id="doxygen-config" type="application/json">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script src="menudata.js" type="text/javascript"></script>
+<script src="menu.js" type="text/javascript"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+<ul class="sm sm-dox" id="main-menu">
+<li id="searchBoxPos2">
+<div class="MSearchBoxInactive" id="MSearchBox">
+<span class="left">
+<span class="search-icon" id="MSearchSelect"><span class="search-icon-dropdown"></span></span>
+<input accesskey="S" id="MSearchField" placeholder="검색" type="text" value=""/>
+</span><span class="right">
+<a href="javascript:searchBox.CloseResultsWindow()" id="MSearchClose"><div class="close-icon" id="MSearchCloseImg"></div></a>
+</span>
+</div>
+</li>
+</ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div class="ui-resizable side-nav-resizable" id="side-nav">
+<div id="nav-tree">
+<div id="nav-tree-contents">
+<div class="sync" id="nav-sync"></div>
+</div>
+</div>
+<div class="ui-resizable-handle" id="splitbar">
+</div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('struct__dds___type_descriptor.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">로딩중...</div>
+<div class="SRStatus" id="Searching">검색중...</div>
+<div class="SRStatus" id="NoMatches">일치하는것 없음</div>
+</div>
+</div>
+</div>
+</div>
+<div class="header">
+<div class="headertitle"><div class="title">_dds_TypeDescriptor 구조체</div></div>
+</div><!--header-->
+<div class="contents">
+<p><code>#include &lt;<a class="el" href="dcps_8h_source.html">dcps.h</a>&gt;</code></p>
+<div class="dds-table-scroll"><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader" id="header-pub-attribs"><a id="pub-attribs" name="pub-attribs"></a>
+데이터 필드</h2></td></tr>
+<tr class="memitem:aca42b8997d69bc578f49e5fb758cf6d4" id="r_aca42b8997d69bc578f49e5fb758cf6d4"><td class="memItemLeft"><a class="el" href="dcps_8h.html#abcbf4a02f2f4c5eca28ec9481e215711">dds_TypeKind</a> </td><td class="memItemRight"><a class="el" href="#aca42b8997d69bc578f49e5fb758cf6d4">kind</a></td></tr>
+<tr class="memitem:a87d587c8724394302c124bddc234bf73" id="r_a87d587c8724394302c124bddc234bf73"><td class="memItemLeft">char </td><td class="memItemRight"><a class="el" href="#a87d587c8724394302c124bddc234bf73">name</a> [256]</td></tr>
+<tr class="memitem:a268c50a1868342d518250b057e21fd83" id="r_a268c50a1868342d518250b057e21fd83"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a39144d8c689f6021d54192715b4ae892">dds_DynamicType</a> * </td><td class="memItemRight"><a class="el" href="#a268c50a1868342d518250b057e21fd83">base_type</a></td></tr>
+<tr class="memitem:a4bb078d9559fb6cd1b4713c40c51304b" id="r_a4bb078d9559fb6cd1b4713c40c51304b"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a39144d8c689f6021d54192715b4ae892">dds_DynamicType</a> * </td><td class="memItemRight"><a class="el" href="#a4bb078d9559fb6cd1b4713c40c51304b">discriminator_type</a></td></tr>
+<tr class="memitem:a02428514356b6b2d32a9cd38047861d0" id="r_a02428514356b6b2d32a9cd38047861d0"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a24f36e6f4790468c0b9484b7cbabbfb0">dds_UnsignedLongSeq</a> * </td><td class="memItemRight"><a class="el" href="#a02428514356b6b2d32a9cd38047861d0">bound</a></td></tr>
+<tr class="memitem:adce5975434320d5424f90b4eb2475937" id="r_adce5975434320d5424f90b4eb2475937"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a39144d8c689f6021d54192715b4ae892">dds_DynamicType</a> * </td><td class="memItemRight"><a class="el" href="#adce5975434320d5424f90b4eb2475937">element_type</a></td></tr>
+<tr class="memitem:a5c36a4a7fe0b2e295a70b9a9898dd1b5" id="r_a5c36a4a7fe0b2e295a70b9a9898dd1b5"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a2004d033762d12af0b63fdb187cbeb79">dds_ExtensibilityKind</a> </td><td class="memItemRight"><a class="el" href="#a5c36a4a7fe0b2e295a70b9a9898dd1b5">extensibility_kind</a></td></tr>
+<tr class="memitem:a19ce00b083695895ff6b06f8fc729b06" id="r_a19ce00b083695895ff6b06f8fc729b06"><td class="memItemLeft">bool </td><td class="memItemRight"><a class="el" href="#a19ce00b083695895ff6b06f8fc729b06">is_nested</a></td></tr>
+</table></div>
+<a id="doc-variable-members" name="doc-variable-members"></a><h2 class="groupheader" id="header-doc-variable-members">필드</h2>
+<a id="a268c50a1868342d518250b057e21fd83" name="a268c50a1868342d518250b057e21fd83"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a268c50a1868342d518250b057e21fd83">◆ </a></span>base_type</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a39144d8c689f6021d54192715b4ae892">dds_DynamicType</a>* _dds_TypeDescriptor::base_type</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="a02428514356b6b2d32a9cd38047861d0" name="a02428514356b6b2d32a9cd38047861d0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a02428514356b6b2d32a9cd38047861d0">◆ </a></span>bound</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a24f36e6f4790468c0b9484b7cbabbfb0">dds_UnsignedLongSeq</a>* _dds_TypeDescriptor::bound</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="a4bb078d9559fb6cd1b4713c40c51304b" name="a4bb078d9559fb6cd1b4713c40c51304b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4bb078d9559fb6cd1b4713c40c51304b">◆ </a></span>discriminator_type</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a39144d8c689f6021d54192715b4ae892">dds_DynamicType</a>* _dds_TypeDescriptor::discriminator_type</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="adce5975434320d5424f90b4eb2475937" name="adce5975434320d5424f90b4eb2475937"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adce5975434320d5424f90b4eb2475937">◆ </a></span>element_type</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a39144d8c689f6021d54192715b4ae892">dds_DynamicType</a>* _dds_TypeDescriptor::element_type</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="a5c36a4a7fe0b2e295a70b9a9898dd1b5" name="a5c36a4a7fe0b2e295a70b9a9898dd1b5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5c36a4a7fe0b2e295a70b9a9898dd1b5">◆ </a></span>extensibility_kind</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a2004d033762d12af0b63fdb187cbeb79">dds_ExtensibilityKind</a> _dds_TypeDescriptor::extensibility_kind</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="a19ce00b083695895ff6b06f8fc729b06" name="a19ce00b083695895ff6b06f8fc729b06"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a19ce00b083695895ff6b06f8fc729b06">◆ </a></span>is_nested</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname">bool _dds_TypeDescriptor::is_nested</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="aca42b8997d69bc578f49e5fb758cf6d4" name="aca42b8997d69bc578f49e5fb758cf6d4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aca42b8997d69bc578f49e5fb758cf6d4">◆ </a></span>kind</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#abcbf4a02f2f4c5eca28ec9481e215711">dds_TypeKind</a> _dds_TypeDescriptor::kind</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<a id="a87d587c8724394302c124bddc234bf73" name="a87d587c8724394302c124bddc234bf73"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a87d587c8724394302c124bddc234bf73">◆ </a></span>name</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname">char _dds_TypeDescriptor::name[256]</td>
+</tr>
+</table>
+</div><div class="memdoc">
+</div>
+</div>
+<hr/>이 구조체에 대한 문서화 페이지는 다음의 파일로부터 생성되었습니다.:<ul>
+<li><a class="el" href="dcps_8h_source.html">dcps.h</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div class="page-nav-panel" id="page-nav">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div class="navpath" id="nav-path"><!-- id is needed for treeview function! -->
+<ul>
+<li class="navelem"><a href="struct__dds___type_descriptor.html">_dds_TypeDescriptor</a></li>
+<li class="footer">다음에 의해 생성됨 :  <a href="https://www.doxygen.org/index.html"><img alt="doxygen" class="footer" height="31" src="doxygen.svg" width="104"/></a> 1.18.0 </li>
+</ul>
+</div>
+</body>
+</html>

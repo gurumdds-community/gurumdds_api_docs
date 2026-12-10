@@ -32,7 +32,7 @@
    <div id="projectname">GurumDDS C++ API Reference<span id="projectnumber"> 1.3.2</span>
    </div>
   </td>
- <td class="doc-language-cell"><div class="doc-header-controls"><button aria-pressed="false" class="doc-theme" type="button">다크 모드</button><label class="doc-language"><select aria-label="문서 언어" data-current="1"><option lang="en" value="../en/group__dds__howto__qos.html">English</option><option lang="en" selected="selected" value="../ko/group__dds__howto__qos.html">Korean</option></select></label></div></td></tr>
+ <td class="doc-language-cell"><div class="doc-header-controls"><button aria-pressed="false" class="doc-theme" type="button">다크 모드</button><label class="doc-language"><select aria-label="문서 언어" data-current="1"><option lang="en" value="../en/group__dds__howto__qos.html">English</option><option lang="ko" selected="selected" value="../ko/group__dds__howto__qos.html">한국어</option></select></label></div></td></tr>
  </tbody>
 </table>
 </div>
@@ -350,9 +350,7 @@ key별 Exclusive Ownership 선택</div></div>
 <h1 class="doxsection"><a class="anchor" id="dds_tutorial_src_delivery"></a>
 QoS에 따른 전달 동작</h1>
 <p>Reliability 정책 불일치를 확인하고 transient-local Durability로 보관된 데이터를 받습니다. DDS 확인 응답도 기다립니다.</p>
-<p>아래 명령으로 프로그램을 빌드하세요. 실행에 성공하면 <span class="tt">QoS delivery examples passed</span>를 출력합니다.</p>
-<div class="fragment"><div class="line">cmake --build . --target example_cpp_howto_delivery</div>
-</div><!-- fragment --><details class="dds-reference-details"><summary>완성 코드</summary><div class="fragment dds-cpp-code"><div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;cstring&gt;</span></span></div>
+<details class="dds-reference-details"><summary>완성 코드</summary><div class="fragment dds-cpp-code"><div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;cstring&gt;</span></span></div>
 <div class="line"> </div>
 <div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">"demo.hpp"</span></span></div>
 <div class="line"> </div>
@@ -521,9 +519,7 @@ QoS에 따른 전달 동작</h1>
 </div></details><!-- fragment --><h1 class="doxsection"><a class="anchor" id="dds_tutorial_src_delivery_limits"></a>
 보관 한도, Publisher acknowledgment, Ownership</h1>
 <p>key별 보관 범위, Publisher의 acknowledgment 대기, 두 key의 Exclusive Ownership을 확인합니다.</p>
-<p>아래 명령으로 프로그램을 빌드하세요. 실행에 성공하면 <span class="tt">Delivery limits and ownership examples passed</span>를 출력합니다.</p>
-<div class="fragment"><div class="line">cmake --build . --target example_cpp_howto_delivery_limits</div>
-</div><!-- fragment --><details class="dds-reference-details"><summary>완성 코드</summary><div class="fragment dds-cpp-code"><div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;array&gt;</span></span></div>
+<details class="dds-reference-details"><summary>완성 코드</summary><div class="fragment dds-cpp-code"><div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;array&gt;</span></span></div>
 <div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">&lt;cstring&gt;</span></span></div>
 <div class="line"> </div>
 <div class="line"><span class="preprocessor"><span data-cpp-color="directive">#include</span> <span data-cpp-color="header">"demo.hpp"</span></span></div>

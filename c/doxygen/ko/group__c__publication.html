@@ -1,0 +1,1673 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html lang="ko" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta content="text/xhtml;charset=utf-8" http-equiv="Content-Type"/>
+<meta content="IE=11" http-equiv="X-UA-Compatible"/>
+<meta content="Doxygen 1.18.0" name="generator"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>GurumDDS C API Reference: Publication</title>
+<link href="gurum-networks-logo.png" rel="icon" type="image/x-icon"/>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script src="codefolding.js" type="text/javascript"></script>
+<script src="clipboard.js" type="text/javascript"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script src="navtreedata.js" type="text/javascript"></script>
+<script src="navtree.js" type="text/javascript"></script>
+<script src="cookie.js" type="text/javascript"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script src="search/searchdata.js" type="text/javascript"></script>
+<script src="search/search.js" type="text/javascript"></script>
+<script src="theme.js" type="text/javascript"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css"/>
+<link href="reference.css" rel="stylesheet" type="text/css"/>
+<link href="../en/group__c__publication.html" hreflang="en" rel="alternate"/><link href="../ko/group__c__publication.html" hreflang="ko" rel="alternate"/><script defer="defer" src="ReferenceUi.js"></script><script defer="defer" src="language.js"></script></head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellpadding="0" cellspacing="0">
+<tbody>
+<tr id="projectrow">
+
+<td id="projectalign">
+<div id="projectname">GurumDDS C API Reference<span id="projectnumber"> 3.2.36</span>
+</div>
+</td>
+<td class="doc-language-cell"><div class="doc-header-controls"><button aria-label="다크 모드" aria-pressed="false" class="doc-theme" type="button"></button><label class="doc-language"><select aria-label="문서 언어" data-current="1"><option lang="en" value="../en/group__c__publication.html">English</option><option lang="ko" selected="selected" value="../ko/group__c__publication.html">한국어</option></select></label></div></td></tr>
+</tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 다음에 의해 생성됨 :  Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script id="doxygen-config" type="application/json">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script src="menudata.js" type="text/javascript"></script>
+<script src="menu.js" type="text/javascript"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+<ul class="sm sm-dox" id="main-menu">
+<li id="searchBoxPos2">
+<div class="MSearchBoxInactive" id="MSearchBox">
+<span class="left">
+<span class="search-icon" id="MSearchSelect"><span class="search-icon-dropdown"></span></span>
+<input accesskey="S" id="MSearchField" placeholder="검색" type="text" value=""/>
+</span><span class="right">
+<a href="javascript:searchBox.CloseResultsWindow()" id="MSearchClose"><div class="close-icon" id="MSearchCloseImg"></div></a>
+</span>
+</div>
+</li>
+</ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div class="ui-resizable side-nav-resizable" id="side-nav">
+<div id="nav-tree">
+<div id="nav-tree-contents">
+<div class="sync" id="nav-sync"></div>
+</div>
+</div>
+<div class="ui-resizable-handle" id="splitbar">
+</div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('group__c__publication.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">로딩중...</div>
+<div class="SRStatus" id="Searching">검색중...</div>
+<div class="SRStatus" id="NoMatches">일치하는것 없음</div>
+</div>
+</div>
+</div>
+</div>
+<div class="header">
+<div class="headertitle"><div class="title">Publication <div class="ingroups"><a class="el" href="group__c__api.html">API 모듈</a></div></div></div>
+</div><!--header-->
+<div class="contents">
+<a id="details" name="details"></a><h2 class="groupheader" id="header-details">상세 설명</h2>
+<div class="textblock"><p><a class="el" href="group__c__domain.html#ga546725460cc57bb77f7b977b2cb9dc80" title="Creates a Publisher with the desired QoS policies and attaches to it the specified PublisherListener.">dds_DomainParticipant_create_publisher()</a>로 Publisher를 만들고 <a class="el" href="#ga958e268a7f8a23565b240d8ddd7b02bc" title="Creates a DataWriter">dds_Publisher_create_datawriter()</a>로 DataWriter를 만듭니다. </p>
+<p>DDS acknowledgment는 애플리케이션의 처리 완료와 다릅니다. 두 객체의 대기 범위는 <a class="el" href="group__c__tutorial__write.html#c_wait_for_ack" title="쓰기 후 DDS acknowledgment 대기">DDS acknowledgment 대기</a>를 참고하세요.</p>
+<p>생성한 Writer는 자체 QoS를 사용합니다. Writer 하나에만 다른 설정을 적용하려면 공통 기본값을 바꾸지 말고 생성 함수에 QoS를 직접 전달합니다. 현재 시각을 source timestamp로 쓰려면 <a class="el" href="#ga1e8dd7177f1b79e9fb884d8522133070" title="현재 시각을 source timestamp로 사용해 sample을 씁니다.">dds_DataWriter_write()</a>를, 시각을 직접 지정하려면 <a class="el" href="#ga63e2bcbae0b12fdd87fd0a22ed634871" title="Performs the same function as write except that it also provides the value for the source_timestamp t...">dds_DataWriter_write_w_timestamp()</a>를 호출합니다. Key가 있는 Topic에서는 dds_HANDLE_NIL로 sample의 key를 사용하거나 같은 Writer에서 얻은 instance handle을 재사용합니다. 쓰기에 성공해도 Reader가 매칭됐다는 뜻은 아닙니다. </p>
+</div><div class="dds-table-scroll"><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader" id="header-func-members"><a id="func-members" name="func-members"></a>
+함수</h2></td></tr>
+<tr class="memitem:ga91171daddb1466575056eede8f299cff" id="r_ga91171daddb1466575056eede8f299cff"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga91171daddb1466575056eede8f299cff">dds_Publisher_set_listener</a> (<a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *self, const <a class="el" href="dcps_8h.html#ab9c406cb44384b9e97312f157f59b20c">dds_PublisherListener</a> *l, <a class="el" href="dcps_8h.html#a396c68c0452099c1dfb0c78c7ce7cf4f">dds_StatusMask</a> mask)</td></tr>
+<tr class="memdesc:ga91171daddb1466575056eede8f299cff"><td class="mdescLeft"> </td><td class="mdescRight">Installs a Listener on the Publisher.  <br/></td></tr>
+<tr class="memitem:ga749a28187f2f1d0991d75dca3bb01502" id="r_ga749a28187f2f1d0991d75dca3bb01502"><td class="memItemLeft"><a class="el" href="dcps_8h.html#ab9c406cb44384b9e97312f157f59b20c">dds_PublisherListener</a> </td><td class="memItemRight"><a class="el" href="#ga749a28187f2f1d0991d75dca3bb01502">dds_Publisher_get_listener</a> (<a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *self)</td></tr>
+<tr class="memdesc:ga749a28187f2f1d0991d75dca3bb01502"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the PublisherListener from Publisher  <br/></td></tr>
+<tr class="memitem:ga6dc44ea227bbbac3b1632d58ca43ab6a" id="r_ga6dc44ea227bbbac3b1632d58ca43ab6a"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga6dc44ea227bbbac3b1632d58ca43ab6a">dds_Publisher_set_qos</a> (<a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *self, const <a class="el" href="structdds___publisher_qos.html">dds_PublisherQos</a> *qos)</td></tr>
+<tr class="memdesc:ga6dc44ea227bbbac3b1632d58ca43ab6a"><td class="mdescLeft"> </td><td class="mdescRight">Sets the value of the Publisher QoS policies  <br/></td></tr>
+<tr class="memitem:gae5fab6ca1933808e5e21b8df41ce38d4" id="r_gae5fab6ca1933808e5e21b8df41ce38d4"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#gae5fab6ca1933808e5e21b8df41ce38d4">dds_Publisher_get_qos</a> (<a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *self, <a class="el" href="structdds___publisher_qos.html">dds_PublisherQos</a> *qos)</td></tr>
+<tr class="memdesc:gae5fab6ca1933808e5e21b8df41ce38d4"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the value of the Publisher QoS policies  <br/></td></tr>
+<tr class="memitem:ga6697fa6c3b816bc4a122b679a5ab3738" id="r_ga6697fa6c3b816bc4a122b679a5ab3738"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga6697fa6c3b816bc4a122b679a5ab3738">dds_Publisher_enable</a> (<a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *self)</td></tr>
+<tr class="memdesc:ga6697fa6c3b816bc4a122b679a5ab3738"><td class="mdescLeft"> </td><td class="mdescRight">Enables the Publisher  <br/></td></tr>
+<tr class="memitem:ga1b3ca034c0ebb0737bec5a9fb6519af6" id="r_ga1b3ca034c0ebb0737bec5a9fb6519af6"><td class="memItemLeft"><a class="el" href="dcps_8h.html#afa104ae24e5e37258ff865fd4d718c7d">dds_StatusCondition</a> * </td><td class="memItemRight"><a class="el" href="#ga1b3ca034c0ebb0737bec5a9fb6519af6">dds_Publisher_get_statuscondition</a> (<a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *self)</td></tr>
+<tr class="memdesc:ga1b3ca034c0ebb0737bec5a9fb6519af6"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the StatusCondition associated with the Publisher  <br/></td></tr>
+<tr class="memitem:gafadbb504360703526b57049249b7a512" id="r_gafadbb504360703526b57049249b7a512"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a396c68c0452099c1dfb0c78c7ce7cf4f">dds_StatusMask</a> </td><td class="memItemRight"><a class="el" href="#gafadbb504360703526b57049249b7a512">dds_Publisher_get_status_changes</a> (<a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *self)</td></tr>
+<tr class="memdesc:gafadbb504360703526b57049249b7a512"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the list of communication statuses in the Entity that are 'triggered'  <br/></td></tr>
+<tr class="memitem:ga036a5af95a99b54d0225ce8ef81080cb" id="r_ga036a5af95a99b54d0225ce8ef81080cb"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a> </td><td class="memItemRight"><a class="el" href="#ga036a5af95a99b54d0225ce8ef81080cb">dds_Publisher_get_instance_handle</a> (<a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *self)</td></tr>
+<tr class="memdesc:ga036a5af95a99b54d0225ce8ef81080cb"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the InstanceHandle_t that represents the Publisher  <br/></td></tr>
+<tr class="memitem:ga958e268a7f8a23565b240d8ddd7b02bc" id="r_ga958e268a7f8a23565b240d8ddd7b02bc"><td class="memItemLeft"><a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> * </td><td class="memItemRight"><a class="el" href="#ga958e268a7f8a23565b240d8ddd7b02bc">dds_Publisher_create_datawriter</a> (<a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *self, const <a class="el" href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2">dds_Topic</a> *a_topic, const <a class="el" href="structdds___data_writer_qos.html">dds_DataWriterQos</a> *qos, const <a class="el" href="dcps_8h.html#a0e641ac1787752b715ba4845d053ce1d">dds_DataWriterListener</a> *a_listener, <a class="el" href="dcps_8h.html#a396c68c0452099c1dfb0c78c7ce7cf4f">dds_StatusMask</a> mask)</td></tr>
+<tr class="memdesc:ga958e268a7f8a23565b240d8ddd7b02bc"><td class="mdescLeft"> </td><td class="mdescRight">Creates a DataWriter  <br/></td></tr>
+<tr class="memitem:ga006193111793c9ef221164a4a1546307" id="r_ga006193111793c9ef221164a4a1546307"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga006193111793c9ef221164a4a1546307">dds_Publisher_delete_datawriter</a> (<a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *self, <a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *a_datawriter)</td></tr>
+<tr class="memdesc:ga006193111793c9ef221164a4a1546307"><td class="mdescLeft"> </td><td class="mdescRight">Deletes a DataWriter that belongs to the Publisher  <br/></td></tr>
+<tr class="memitem:gac72d827cb7087bf592a3acc75b35187b" id="r_gac72d827cb7087bf592a3acc75b35187b"><td class="memItemLeft"><a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> * </td><td class="memItemRight"><a class="el" href="#gac72d827cb7087bf592a3acc75b35187b">dds_Publisher_lookup_datawriter</a> (<a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *self, const char *topic_name)</td></tr>
+<tr class="memdesc:gac72d827cb7087bf592a3acc75b35187b"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves a previously created DataWriter belonging to the Publisher that is attached to a Topic with a matching topic_name  <br/></td></tr>
+<tr class="memitem:ga757e10aa08fbdd74b430353a04983bfc" id="r_ga757e10aa08fbdd74b430353a04983bfc"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga757e10aa08fbdd74b430353a04983bfc">dds_Publisher_suspend_publications</a> (<a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *self)</td></tr>
+<tr class="memdesc:ga757e10aa08fbdd74b430353a04983bfc"><td class="mdescLeft"> </td><td class="mdescRight">Indicates a hint to the Service that the application is about to make multiple modifications using DataWriter objects belonging to the Publisher  <br/></td></tr>
+<tr class="memitem:ga068ba0a11addfce2ed7817c1199a83b0" id="r_ga068ba0a11addfce2ed7817c1199a83b0"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga068ba0a11addfce2ed7817c1199a83b0">dds_Publisher_resume_publications</a> (<a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *self)</td></tr>
+<tr class="memdesc:ga068ba0a11addfce2ed7817c1199a83b0"><td class="mdescLeft"> </td><td class="mdescRight">Indicates a hint to the Service that the application has completed the multiple changes initiated by the previous suspend_publications  <br/></td></tr>
+<tr class="memitem:ga99dd107728ecc028ce03fc9a30fee683" id="r_ga99dd107728ecc028ce03fc9a30fee683"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga99dd107728ecc028ce03fc9a30fee683">dds_Publisher_begin_coherent_changes</a> (<a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *self)</td></tr>
+<tr class="memdesc:ga99dd107728ecc028ce03fc9a30fee683"><td class="mdescLeft"> </td><td class="mdescRight">This operation is not supported  <br/></td></tr>
+<tr class="memitem:gaa557d9cb23d9b4ebd1b7b76375a3dc1f" id="r_gaa557d9cb23d9b4ebd1b7b76375a3dc1f"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#gaa557d9cb23d9b4ebd1b7b76375a3dc1f">dds_Publisher_end_coherent_changes</a> (<a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *self)</td></tr>
+<tr class="memdesc:gaa557d9cb23d9b4ebd1b7b76375a3dc1f"><td class="mdescLeft"> </td><td class="mdescRight">This operation is not supported  <br/></td></tr>
+<tr class="memitem:ga6ffe4948092034ad469abbf39755411f" id="r_ga6ffe4948092034ad469abbf39755411f"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga6ffe4948092034ad469abbf39755411f">dds_Publisher_wait_for_acknowledgments</a> (<a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *self, const <a class="el" href="structdds___duration__t.html">dds_Duration_t</a> *max_wait)</td></tr>
+<tr class="memdesc:ga6ffe4948092034ad469abbf39755411f"><td class="mdescLeft"> </td><td class="mdescRight">Publisher가 소유한 Writer의 DDS acknowledgment를 기다립니다.  <br/></td></tr>
+<tr class="memitem:ga11353ac3d55d94a8cc4237203b6dad8d" id="r_ga11353ac3d55d94a8cc4237203b6dad8d"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> * </td><td class="memItemRight"><a class="el" href="#ga11353ac3d55d94a8cc4237203b6dad8d">dds_Publisher_get_participant</a> (<a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *self)</td></tr>
+<tr class="memdesc:ga11353ac3d55d94a8cc4237203b6dad8d"><td class="mdescLeft"> </td><td class="mdescRight">Returns the DomainParticipant to which the Publisher belongs  <br/></td></tr>
+<tr class="memitem:ga81926b95c3017d65e1c8e4fbb26b6b8b" id="r_ga81926b95c3017d65e1c8e4fbb26b6b8b"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga81926b95c3017d65e1c8e4fbb26b6b8b">dds_Publisher_delete_contained_entities</a> (<a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *self)</td></tr>
+<tr class="memdesc:ga81926b95c3017d65e1c8e4fbb26b6b8b"><td class="mdescLeft"> </td><td class="mdescRight">Deletes all the entities that were created by means of the 'create' operations on the Publisher  <br/></td></tr>
+<tr class="memitem:gac64e857b4f4fd2b01425b4a628ee45ef" id="r_gac64e857b4f4fd2b01425b4a628ee45ef"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#gac64e857b4f4fd2b01425b4a628ee45ef">dds_Publisher_set_default_datawriter_qos</a> (<a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *self, const <a class="el" href="structdds___data_writer_qos.html">dds_DataWriterQos</a> *qos)</td></tr>
+<tr class="memdesc:gac64e857b4f4fd2b01425b4a628ee45ef"><td class="mdescLeft"> </td><td class="mdescRight">Sets a default value of the DataWriter QoS policies which will be used for newly created DataWriter entities in the case where the QoS policies are defaulted in the create_datawriter operation  <br/></td></tr>
+<tr class="memitem:gac0a2ccd6ea3ae076146ea2c38c81ea7f" id="r_gac0a2ccd6ea3ae076146ea2c38c81ea7f"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#gac0a2ccd6ea3ae076146ea2c38c81ea7f">dds_Publisher_get_default_datawriter_qos</a> (<a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *self, <a class="el" href="structdds___data_writer_qos.html">dds_DataWriterQos</a> *qos)</td></tr>
+<tr class="memdesc:gac0a2ccd6ea3ae076146ea2c38c81ea7f"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the default value of the DataWriter QoS, that is, the QoS policies which will be used for newly created DataWriter entities in the case where the QoS policies are defaulted in the create_datawriter operation  <br/></td></tr>
+<tr class="memitem:ga429def3f753b696e547d78e87c283eea" id="r_ga429def3f753b696e547d78e87c283eea"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga429def3f753b696e547d78e87c283eea">dds_Publisher_copy_from_topic_qos</a> (<a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *self, <a class="el" href="structdds___data_writer_qos.html">dds_DataWriterQos</a> *a_datawriter_qos, const <a class="el" href="structdds___topic_qos.html">dds_TopicQos</a> *a_topic_qos)</td></tr>
+<tr class="memdesc:ga429def3f753b696e547d78e87c283eea"><td class="mdescLeft"> </td><td class="mdescRight">Copies the policies in the a_topic_qos to the corresponding policies in the a_datawriter_qos  <br/></td></tr>
+<tr class="memitem:gaa3d35bc477845650354a1fc4cf0a7dd1" id="r_gaa3d35bc477845650354a1fc4cf0a7dd1"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#gaa3d35bc477845650354a1fc4cf0a7dd1">dds_DataWriter_set_qos</a> (<a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *self, const <a class="el" href="structdds___data_writer_qos.html">dds_DataWriterQos</a> *qos)</td></tr>
+<tr class="memdesc:gaa3d35bc477845650354a1fc4cf0a7dd1"><td class="mdescLeft"> </td><td class="mdescRight">Sets the value of the DataWriter QoS policies  <br/></td></tr>
+<tr class="memitem:gaa2c24a7ddf4f88f79c92cdbebfd25260" id="r_gaa2c24a7ddf4f88f79c92cdbebfd25260"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#gaa2c24a7ddf4f88f79c92cdbebfd25260">dds_DataWriter_get_qos</a> (<a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *self, <a class="el" href="structdds___data_writer_qos.html">dds_DataWriterQos</a> *qos)</td></tr>
+<tr class="memdesc:gaa2c24a7ddf4f88f79c92cdbebfd25260"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the value of the DataWriter QoS policies  <br/></td></tr>
+<tr class="memitem:ga0e31370b724f9feca7b54c378ed9a33c" id="r_ga0e31370b724f9feca7b54c378ed9a33c"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga0e31370b724f9feca7b54c378ed9a33c">dds_DataWriter_set_listener</a> (<a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *self, const <a class="el" href="dcps_8h.html#a0e641ac1787752b715ba4845d053ce1d">dds_DataWriterListener</a> *a_listener, <a class="el" href="dcps_8h.html#a396c68c0452099c1dfb0c78c7ce7cf4f">dds_StatusMask</a> mask)</td></tr>
+<tr class="memdesc:ga0e31370b724f9feca7b54c378ed9a33c"><td class="mdescLeft"> </td><td class="mdescRight">DataWriter의 Listener를 등록하거나 교체 또는 제거합니다.  <br/></td></tr>
+<tr class="memitem:ga1bb022d9a1fb50b232999ec44a1c3850" id="r_ga1bb022d9a1fb50b232999ec44a1c3850"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a0e641ac1787752b715ba4845d053ce1d">dds_DataWriterListener</a> </td><td class="memItemRight"><a class="el" href="#ga1bb022d9a1fb50b232999ec44a1c3850">dds_DataWriter_get_listener</a> (<a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *self)</td></tr>
+<tr class="memdesc:ga1bb022d9a1fb50b232999ec44a1c3850"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the existing Listener attached to the DataWriter  <br/></td></tr>
+<tr class="memitem:gabd64d83a5bd5589c481daac91b69e7e1" id="r_gabd64d83a5bd5589c481daac91b69e7e1"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#gabd64d83a5bd5589c481daac91b69e7e1">dds_DataWriter_enable</a> (<a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *self)</td></tr>
+<tr class="memdesc:gabd64d83a5bd5589c481daac91b69e7e1"><td class="mdescLeft"> </td><td class="mdescRight">Enables the DataWriter  <br/></td></tr>
+<tr class="memitem:ga00ba2ff5e197ef2cc8a70a2445328440" id="r_ga00ba2ff5e197ef2cc8a70a2445328440"><td class="memItemLeft"><a class="el" href="dcps_8h.html#afa104ae24e5e37258ff865fd4d718c7d">dds_StatusCondition</a> * </td><td class="memItemRight"><a class="el" href="#ga00ba2ff5e197ef2cc8a70a2445328440">dds_DataWriter_get_statuscondition</a> (<a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *self)</td></tr>
+<tr class="memdesc:ga00ba2ff5e197ef2cc8a70a2445328440"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the StatusCondition associated with the DataWriter  <br/></td></tr>
+<tr class="memitem:ga2d6a78b67275e73fc09fa7fc0b9c47ed" id="r_ga2d6a78b67275e73fc09fa7fc0b9c47ed"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a396c68c0452099c1dfb0c78c7ce7cf4f">dds_StatusMask</a> </td><td class="memItemRight"><a class="el" href="#ga2d6a78b67275e73fc09fa7fc0b9c47ed">dds_DataWriter_get_status_changes</a> (<a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *self)</td></tr>
+<tr class="memdesc:ga2d6a78b67275e73fc09fa7fc0b9c47ed"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the list of communication statuses in the Entity that are 'triggered'  <br/></td></tr>
+<tr class="memitem:ga52830bbf2c98080eff87d256db177c94" id="r_ga52830bbf2c98080eff87d256db177c94"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a> </td><td class="memItemRight"><a class="el" href="#ga52830bbf2c98080eff87d256db177c94">dds_DataWriter_get_instance_handle</a> (<a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *self)</td></tr>
+<tr class="memdesc:ga52830bbf2c98080eff87d256db177c94"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the InstanceHandle_t that represents the DataWriter  <br/></td></tr>
+<tr class="memitem:ga94c7db6cd69c1f851ba3c0d21ce906a0" id="r_ga94c7db6cd69c1f851ba3c0d21ce906a0"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a> </td><td class="memItemRight"><a class="el" href="#ga94c7db6cd69c1f851ba3c0d21ce906a0">dds_DataWriter_register_instance</a> (<a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *self, const void *instance_data)</td></tr>
+<tr class="memdesc:ga94c7db6cd69c1f851ba3c0d21ce906a0"><td class="mdescLeft"> </td><td class="mdescRight">Sample의 key로 instance를 등록합니다.  <br/></td></tr>
+<tr class="memitem:ga9888d3bbfa0ac13199d9c9adebe45b5c" id="r_ga9888d3bbfa0ac13199d9c9adebe45b5c"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a> </td><td class="memItemRight"><a class="el" href="#ga9888d3bbfa0ac13199d9c9adebe45b5c">dds_DataWriter_register_instance_w_timestamp</a> (<a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *self, const void *instance_data, const <a class="el" href="structdds___time__t.html">dds_Time_t</a> *source_timestamp)</td></tr>
+<tr class="memdesc:ga9888d3bbfa0ac13199d9c9adebe45b5c"><td class="mdescLeft"> </td><td class="mdescRight">Performs the same function as register_instance and can be used instead of register_instance in the cases where the application desires to specify the value for the source_timestamp  <br/></td></tr>
+<tr class="memitem:ga5a1ddee7456616ef99eea04118d71a1d" id="r_ga5a1ddee7456616ef99eea04118d71a1d"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga5a1ddee7456616ef99eea04118d71a1d">dds_DataWriter_unregister_instance</a> (<a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *self, const void *instance_data, <a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a> handle)</td></tr>
+<tr class="memdesc:ga5a1ddee7456616ef99eea04118d71a1d"><td class="mdescLeft"> </td><td class="mdescRight">Reverses the action of register_instance  <br/></td></tr>
+<tr class="memitem:ga4098a2ccdc06c2ee2cfc6cf8e8df354d" id="r_ga4098a2ccdc06c2ee2cfc6cf8e8df354d"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga4098a2ccdc06c2ee2cfc6cf8e8df354d">dds_DataWriter_unregister_instance_w_timestamp</a> (<a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *self, const void *instance_data, <a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a> handle, const <a class="el" href="structdds___time__t.html">dds_Time_t</a> *source_timestamp)</td></tr>
+<tr class="memdesc:ga4098a2ccdc06c2ee2cfc6cf8e8df354d"><td class="mdescLeft"> </td><td class="mdescRight">Performs the same function as unregister_instance and can be used instead of unregister_instance in the cases where the application desires to specify the value for the source_timestamp  <br/></td></tr>
+<tr class="memitem:gaf9b64005050864ee1acbfb0db7726d2a" id="r_gaf9b64005050864ee1acbfb0db7726d2a"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#gaf9b64005050864ee1acbfb0db7726d2a">dds_DataWriter_get_key_value</a> (<a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *self, void *key_holder, <a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a> handle)</td></tr>
+<tr class="memdesc:gaf9b64005050864ee1acbfb0db7726d2a"><td class="mdescLeft"> </td><td class="mdescRight">Retrieve the instance key that corresponds to an instance_handle  <br/></td></tr>
+<tr class="memitem:ga1a4c5798cf3e683795df7f16d700bdfd" id="r_ga1a4c5798cf3e683795df7f16d700bdfd"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a> </td><td class="memItemRight"><a class="el" href="#ga1a4c5798cf3e683795df7f16d700bdfd">dds_DataWriter_lookup_instance</a> (<a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *self, const void *instance_data)</td></tr>
+<tr class="memdesc:ga1a4c5798cf3e683795df7f16d700bdfd"><td class="mdescLeft"> </td><td class="mdescRight">Takes as a parameter an instance and returns a handle that can be used in subsequent operations that accept an instance handle as an argument  <br/></td></tr>
+<tr class="memitem:ga1e8dd7177f1b79e9fb884d8522133070" id="r_ga1e8dd7177f1b79e9fb884d8522133070"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga1e8dd7177f1b79e9fb884d8522133070">dds_DataWriter_write</a> (<a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *self, const void *instance_data, <a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a> handle)</td></tr>
+<tr class="memdesc:ga1e8dd7177f1b79e9fb884d8522133070"><td class="mdescLeft"> </td><td class="mdescRight">현재 시각을 source timestamp로 사용해 sample을 씁니다.  <br/></td></tr>
+<tr class="memitem:ga63e2bcbae0b12fdd87fd0a22ed634871" id="r_ga63e2bcbae0b12fdd87fd0a22ed634871"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga63e2bcbae0b12fdd87fd0a22ed634871">dds_DataWriter_write_w_timestamp</a> (<a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *self, const void *instance_data, <a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a> handle, const <a class="el" href="structdds___time__t.html">dds_Time_t</a> *source_timestamp)</td></tr>
+<tr class="memdesc:ga63e2bcbae0b12fdd87fd0a22ed634871"><td class="mdescLeft"> </td><td class="mdescRight">Performs the same function as write except that it also provides the value for the source_timestamp that is made available to DataReader objects by means of the source_timestamp attribute inside the SampleInfo  <br/></td></tr>
+<tr class="memitem:ga0582166f04208c0555ce046d07224bf5" id="r_ga0582166f04208c0555ce046d07224bf5"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga0582166f04208c0555ce046d07224bf5">dds_DataWriter_dispose</a> (<a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *self, const void *instance_data, <a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a> instance_handle)</td></tr>
+<tr class="memdesc:ga0582166f04208c0555ce046d07224bf5"><td class="mdescLeft"> </td><td class="mdescRight">Requests the middleware to delete the data  <br/></td></tr>
+<tr class="memitem:ga71a48990ae5e923d922660a40d368a4f" id="r_ga71a48990ae5e923d922660a40d368a4f"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga71a48990ae5e923d922660a40d368a4f">dds_DataWriter_dispose_w_timestamp</a> (<a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *self, const void *instance_data, <a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a> instance_handle, const <a class="el" href="structdds___time__t.html">dds_Time_t</a> *source_timestamp)</td></tr>
+<tr class="memdesc:ga71a48990ae5e923d922660a40d368a4f"><td class="mdescLeft"> </td><td class="mdescRight">Performs the same functions as dispose except that the application provides the value for the source_timestampthat is made available to DataReader objects by means of the source_timestamp attribute inside the SampleInfo  <br/></td></tr>
+<tr class="memitem:gaf3dc8be93a6284aea046cd28b3e66c9d" id="r_gaf3dc8be93a6284aea046cd28b3e66c9d"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#gaf3dc8be93a6284aea046cd28b3e66c9d">dds_DataWriter_wait_for_acknowledgments</a> (<a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *self, const <a class="el" href="structdds___duration__t.html">dds_Duration_t</a> *max_wait)</td></tr>
+<tr class="memdesc:gaf3dc8be93a6284aea046cd28b3e66c9d"><td class="mdescLeft"> </td><td class="mdescRight">현재까지 쓴 sample을 reliable Reader가 확인할 때까지 기다립니다.  <br/></td></tr>
+<tr class="memitem:gac62f37f64a9dc0a53591abf1cbfa0354" id="r_gac62f37f64a9dc0a53591abf1cbfa0354"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#gac62f37f64a9dc0a53591abf1cbfa0354">dds_DataWriter_get_liveliness_lost_status</a> (<a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *self, <a class="el" href="structdds___liveliness_lost_status.html">dds_LivelinessLostStatus</a> *status)</td></tr>
+<tr class="memdesc:gac62f37f64a9dc0a53591abf1cbfa0354"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the LIVELINESS_LOST communication status  <br/></td></tr>
+<tr class="memitem:gabf2bc227691a83a36c1ed799c718e897" id="r_gabf2bc227691a83a36c1ed799c718e897"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#gabf2bc227691a83a36c1ed799c718e897">dds_DataWriter_get_offered_deadline_missed_status</a> (<a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *self, <a class="el" href="structdds___offered_deadline_missed_status.html">dds_OfferedDeadlineMissedStatus</a> *status)</td></tr>
+<tr class="memdesc:gabf2bc227691a83a36c1ed799c718e897"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the DEADLINE_MISSED communication status  <br/></td></tr>
+<tr class="memitem:gab70927c08c74ce1e8a9cce5853eb5011" id="r_gab70927c08c74ce1e8a9cce5853eb5011"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#gab70927c08c74ce1e8a9cce5853eb5011">dds_DataWriter_get_offered_incompatible_qos_status</a> (<a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *self, <a class="el" href="structdds___offered_incompatible_qos_status.html">dds_OfferedIncompatibleQosStatus</a> *status)</td></tr>
+<tr class="memdesc:gab70927c08c74ce1e8a9cce5853eb5011"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the OFFERED_INCOMPATIBLE_QOS_STATUS communication status  <br/></td></tr>
+<tr class="memitem:ga2459b5652e3d8f46cdb5da91b9e94842" id="r_ga2459b5652e3d8f46cdb5da91b9e94842"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga2459b5652e3d8f46cdb5da91b9e94842">dds_DataWriter_get_publication_matched_status</a> (<a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *self, <a class="el" href="structdds___publication_matched_status.html">dds_PublicationMatchedStatus</a> *status)</td></tr>
+<tr class="memdesc:ga2459b5652e3d8f46cdb5da91b9e94842"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the PUBLICATION_MATCHED_STATUS communication status  <br/></td></tr>
+<tr class="memitem:ga33dd2890605a1f5ab471506d0c077db9" id="r_ga33dd2890605a1f5ab471506d0c077db9"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2">dds_Topic</a> * </td><td class="memItemRight"><a class="el" href="#ga33dd2890605a1f5ab471506d0c077db9">dds_DataWriter_get_topic</a> (<a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *self)</td></tr>
+<tr class="memdesc:ga33dd2890605a1f5ab471506d0c077db9"><td class="mdescLeft"> </td><td class="mdescRight">Returns the Topic associated with the DataWriter.  <br/></td></tr>
+<tr class="memitem:ga7e3ebc8e7e15f0adb6c2e9696d3d5717" id="r_ga7e3ebc8e7e15f0adb6c2e9696d3d5717"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> * </td><td class="memItemRight"><a class="el" href="#ga7e3ebc8e7e15f0adb6c2e9696d3d5717">dds_DataWriter_get_publisher</a> (<a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *self)</td></tr>
+<tr class="memdesc:ga7e3ebc8e7e15f0adb6c2e9696d3d5717"><td class="mdescLeft"> </td><td class="mdescRight">Returns the Publisher to which the DataWriter belongs  <br/></td></tr>
+<tr class="memitem:gafe7e36016b2ece698a9b0db25db9f927" id="r_gafe7e36016b2ece698a9b0db25db9f927"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#gafe7e36016b2ece698a9b0db25db9f927">dds_DataWriter_assert_liveliness</a> (<a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *self)</td></tr>
+<tr class="memdesc:gafe7e36016b2ece698a9b0db25db9f927"><td class="mdescLeft"> </td><td class="mdescRight">Manually asserts the liveliness of the DataWriter  <br/></td></tr>
+<tr class="memitem:gaa5dce2560b67c1f20937140eb28ae811" id="r_gaa5dce2560b67c1f20937140eb28ae811"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#gaa5dce2560b67c1f20937140eb28ae811">dds_DataWriter_get_matched_subscription_data</a> (<a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *self, <a class="el" href="structdds___subscription_builtin_topic_data.html">dds_SubscriptionBuiltinTopicData</a> *subscription_data, <a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a> subscription_handle)</td></tr>
+<tr class="memdesc:gaa5dce2560b67c1f20937140eb28ae811"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves information on a subscription that is currently 'associated' with the DataWriter  <br/></td></tr>
+<tr class="memitem:ga2ef3a6c22207fcb50764f1dca7b9382f" id="r_ga2ef3a6c22207fcb50764f1dca7b9382f"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga2ef3a6c22207fcb50764f1dca7b9382f">dds_DataWriter_get_matched_subscriptions</a> (<a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *self, <a class="el" href="dcps_8h.html#ae4f7a81b1442db057413d98c4d45a8e5">dds_InstanceHandleSeq</a> *subscription_handles)</td></tr>
+<tr class="memdesc:ga2ef3a6c22207fcb50764f1dca7b9382f"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the list of subscriptions currently 'associated' with the DataWriter  <br/></td></tr>
+</table></div>
+<a id="doc-func-members" name="doc-func-members"></a><h2 class="groupheader" id="header-doc-func-members">함수</h2>
+<a id="gafe7e36016b2ece698a9b0db25db9f927" name="gafe7e36016b2ece698a9b0db25db9f927"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gafe7e36016b2ece698a9b0db25db9f927">◆ </a></span>dds_DataWriter_assert_liveliness()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DataWriter_assert_liveliness </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Manually asserts the liveliness of the DataWriter </p>
+<p>This is used in combination with the LIVELINESS QoS policy to indicate to the Service that the entity remains active. This operation need only be used if the LIVELINESS setting is either MANUAL_BY_PARTICIPANT or MANUAL_BY_TOPIC. Otherwise, it has no effect</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>datawriter</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga0582166f04208c0555ce046d07224bf5" name="ga0582166f04208c0555ce046d07224bf5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga0582166f04208c0555ce046d07224bf5">◆ </a></span>dds_DataWriter_dispose()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DataWriter_dispose </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const void *</td> <td class="paramname"><span class="paramname"><em>instance_data</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a></td> <td class="paramname"><span class="paramname"><em>instance_handle</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Requests the middleware to delete the data </p>
+<p>In general, applications are made aware of the deletion by means of operations on the DataReader objects that already knew that instance. This operation does not modify the value of the instance</p>
+<p>The instance parameter is passed just for the purposes of identifying the instance. When this operation is used, the Service will automatically supply the value of the source_timestamp that is made available to DataReader objects by means of the source_timestamp attribute inside the SampleInfo</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>datawriter </td></tr>
+<tr><td class="paramname">instance_data</td><td>instance data </td></tr>
+<tr><td class="paramname">instance_handle</td><td>instance handle</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga71a48990ae5e923d922660a40d368a4f" name="ga71a48990ae5e923d922660a40d368a4f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga71a48990ae5e923d922660a40d368a4f">◆ </a></span>dds_DataWriter_dispose_w_timestamp()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DataWriter_dispose_w_timestamp </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const void *</td> <td class="paramname"><span class="paramname"><em>instance_data</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a></td> <td class="paramname"><span class="paramname"><em>instance_handle</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="structdds___time__t.html">dds_Time_t</a> *</td> <td class="paramname"><span class="paramname"><em>source_timestamp</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Performs the same functions as dispose except that the application provides the value for the source_timestampthat is made available to DataReader objects by means of the source_timestamp attribute inside the SampleInfo </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>datawriter </td></tr>
+<tr><td class="paramname">instance_data</td><td>instance data </td></tr>
+<tr><td class="paramname">instance_handle</td><td>instance handle </td></tr>
+<tr><td class="paramname">source_timestamp</td><td>source timestamp</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="gabd64d83a5bd5589c481daac91b69e7e1" name="gabd64d83a5bd5589c481daac91b69e7e1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gabd64d83a5bd5589c481daac91b69e7e1">◆ </a></span>dds_DataWriter_enable()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DataWriter_enable </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Enables the DataWriter </p>
+<p>The enable operation is idempotent. Calling enable on an already enabled Entity returns OK and has no effect</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>datawriter</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga52830bbf2c98080eff87d256db177c94" name="ga52830bbf2c98080eff87d256db177c94"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga52830bbf2c98080eff87d256db177c94">◆ </a></span>dds_DataWriter_get_instance_handle()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a> dds_DataWriter_get_instance_handle </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the InstanceHandle_t that represents the DataWriter </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>datawriter</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>instance handle </dd></dl>
+</div>
+</div>
+<a id="gaf9b64005050864ee1acbfb0db7726d2a" name="gaf9b64005050864ee1acbfb0db7726d2a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf9b64005050864ee1acbfb0db7726d2a">◆ </a></span>dds_DataWriter_get_key_value()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DataWriter_get_key_value </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">void *</td> <td class="paramname"><span class="paramname"><em>key_holder</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a></td> <td class="paramname"><span class="paramname"><em>handle</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieve the instance key that corresponds to an instance_handle </p>
+<p>The operation will only fill the fields that form the key inside the key_holder instance. This operation may return BAD_PARAMETER if the a_handle does not correspond to an existing data-object known to the DataWriter</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>datawriter </td></tr>
+<tr><td class="paramname">key_holder</td><td>key holder (at least 16 bytes long) </td></tr>
+<tr><td class="paramname">handle</td><td>instance handle</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga1bb022d9a1fb50b232999ec44a1c3850" name="ga1bb022d9a1fb50b232999ec44a1c3850"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga1bb022d9a1fb50b232999ec44a1c3850">◆ </a></span>dds_DataWriter_get_listener()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a0e641ac1787752b715ba4845d053ce1d">dds_DataWriterListener</a> dds_DataWriter_get_listener </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the existing Listener attached to the DataWriter </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>datawriter</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>datawriter listener </dd></dl>
+</div>
+</div>
+<a id="gac62f37f64a9dc0a53591abf1cbfa0354" name="gac62f37f64a9dc0a53591abf1cbfa0354"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gac62f37f64a9dc0a53591abf1cbfa0354">◆ </a></span>dds_DataWriter_get_liveliness_lost_status()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DataWriter_get_liveliness_lost_status </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="structdds___liveliness_lost_status.html">dds_LivelinessLostStatus</a> *</td> <td class="paramname"><span class="paramname"><em>status</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the LIVELINESS_LOST communication status </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>datawriter </td></tr>
+<tr><td class="paramname">status</td><td>LIVELINESS_LOST communication status</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="gaa5dce2560b67c1f20937140eb28ae811" name="gaa5dce2560b67c1f20937140eb28ae811"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa5dce2560b67c1f20937140eb28ae811">◆ </a></span>dds_DataWriter_get_matched_subscription_data()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DataWriter_get_matched_subscription_data </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="structdds___subscription_builtin_topic_data.html">dds_SubscriptionBuiltinTopicData</a> *</td> <td class="paramname"><span class="paramname"><em>subscription_data</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a></td> <td class="paramname"><span class="paramname"><em>subscription_handle</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves information on a subscription that is currently 'associated' with the DataWriter </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>datawriter </td></tr>
+<tr><td class="paramname">subscription_data</td><td>subscription data </td></tr>
+<tr><td class="paramname">subscription_handle</td><td>subscription handle</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga2ef3a6c22207fcb50764f1dca7b9382f" name="ga2ef3a6c22207fcb50764f1dca7b9382f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga2ef3a6c22207fcb50764f1dca7b9382f">◆ </a></span>dds_DataWriter_get_matched_subscriptions()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DataWriter_get_matched_subscriptions </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#ae4f7a81b1442db057413d98c4d45a8e5">dds_InstanceHandleSeq</a> *</td> <td class="paramname"><span class="paramname"><em>subscription_handles</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the list of subscriptions currently 'associated' with the DataWriter </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>datawriter </td></tr>
+<tr><td class="paramname">subscription_handles</td><td>subscription handles</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="gabf2bc227691a83a36c1ed799c718e897" name="gabf2bc227691a83a36c1ed799c718e897"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gabf2bc227691a83a36c1ed799c718e897">◆ </a></span>dds_DataWriter_get_offered_deadline_missed_status()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DataWriter_get_offered_deadline_missed_status </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="structdds___offered_deadline_missed_status.html">dds_OfferedDeadlineMissedStatus</a> *</td> <td class="paramname"><span class="paramname"><em>status</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the DEADLINE_MISSED communication status </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>datawriter </td></tr>
+<tr><td class="paramname">status</td><td>DEADLINE_MISSED communication status</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="gab70927c08c74ce1e8a9cce5853eb5011" name="gab70927c08c74ce1e8a9cce5853eb5011"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gab70927c08c74ce1e8a9cce5853eb5011">◆ </a></span>dds_DataWriter_get_offered_incompatible_qos_status()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DataWriter_get_offered_incompatible_qos_status </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="structdds___offered_incompatible_qos_status.html">dds_OfferedIncompatibleQosStatus</a> *</td> <td class="paramname"><span class="paramname"><em>status</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the OFFERED_INCOMPATIBLE_QOS_STATUS communication status </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>datawriter </td></tr>
+<tr><td class="paramname">status</td><td>OFFERED_INCOMPATIBLE_QOS_STATUS communication status</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga2459b5652e3d8f46cdb5da91b9e94842" name="ga2459b5652e3d8f46cdb5da91b9e94842"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga2459b5652e3d8f46cdb5da91b9e94842">◆ </a></span>dds_DataWriter_get_publication_matched_status()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DataWriter_get_publication_matched_status </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="structdds___publication_matched_status.html">dds_PublicationMatchedStatus</a> *</td> <td class="paramname"><span class="paramname"><em>status</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the PUBLICATION_MATCHED_STATUS communication status </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>datawriter </td></tr>
+<tr><td class="paramname">status</td><td>PUBLICATION_MATCHED_STATUS communication status</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga7e3ebc8e7e15f0adb6c2e9696d3d5717" name="ga7e3ebc8e7e15f0adb6c2e9696d3d5717"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga7e3ebc8e7e15f0adb6c2e9696d3d5717">◆ </a></span>dds_DataWriter_get_publisher()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> * dds_DataWriter_get_publisher </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Returns the Publisher to which the DataWriter belongs </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>datawriter</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>publisher </dd></dl>
+</div>
+</div>
+<a id="gaa2c24a7ddf4f88f79c92cdbebfd25260" name="gaa2c24a7ddf4f88f79c92cdbebfd25260"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa2c24a7ddf4f88f79c92cdbebfd25260">◆ </a></span>dds_DataWriter_get_qos()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DataWriter_get_qos </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="structdds___data_writer_qos.html">dds_DataWriterQos</a> *</td> <td class="paramname"><span class="paramname"><em>qos</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the value of the DataWriter QoS policies </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>datawriter </td></tr>
+<tr><td class="paramname">qos</td><td>datawriter qos</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga2d6a78b67275e73fc09fa7fc0b9c47ed" name="ga2d6a78b67275e73fc09fa7fc0b9c47ed"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga2d6a78b67275e73fc09fa7fc0b9c47ed">◆ </a></span>dds_DataWriter_get_status_changes()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a396c68c0452099c1dfb0c78c7ce7cf4f">dds_StatusMask</a> dds_DataWriter_get_status_changes </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the list of communication statuses in the Entity that are 'triggered' </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>datawriter</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>statusmask </dd></dl>
+</div>
+</div>
+<a id="ga00ba2ff5e197ef2cc8a70a2445328440" name="ga00ba2ff5e197ef2cc8a70a2445328440"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga00ba2ff5e197ef2cc8a70a2445328440">◆ </a></span>dds_DataWriter_get_statuscondition()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#afa104ae24e5e37258ff865fd4d718c7d">dds_StatusCondition</a> * dds_DataWriter_get_statuscondition </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the StatusCondition associated with the DataWriter </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>datawriter</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>statuscondition </dd></dl>
+</div>
+</div>
+<a id="ga33dd2890605a1f5ab471506d0c077db9" name="ga33dd2890605a1f5ab471506d0c077db9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga33dd2890605a1f5ab471506d0c077db9">◆ </a></span>dds_DataWriter_get_topic()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2">dds_Topic</a> * dds_DataWriter_get_topic </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Returns the Topic associated with the DataWriter. </p>
+<p>This is the same Topic that was used to create the DataWriter</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>datwriter</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>topic </dd></dl>
+</div>
+</div>
+<a id="ga1a4c5798cf3e683795df7f16d700bdfd" name="ga1a4c5798cf3e683795df7f16d700bdfd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga1a4c5798cf3e683795df7f16d700bdfd">◆ </a></span>dds_DataWriter_lookup_instance()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a> dds_DataWriter_lookup_instance </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const void *</td> <td class="paramname"><span class="paramname"><em>instance_data</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Takes as a parameter an instance and returns a handle that can be used in subsequent operations that accept an instance handle as an argument </p>
+<p>The instance parameter is only used for the purpose of examining the fields that define the key. This operation does not register the instance in question</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>datawriter </td></tr>
+<tr><td class="paramname">instance_data</td><td>instance data</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga94c7db6cd69c1f851ba3c0d21ce906a0" name="ga94c7db6cd69c1f851ba3c0d21ce906a0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga94c7db6cd69c1f851ba3c0d21ce906a0">◆ </a></span>dds_DataWriter_register_instance()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a> dds_DataWriter_register_instance </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const void *</td> <td class="paramname"><span class="paramname"><em>instance_data</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Sample의 key로 instance를 등록합니다. </p>
+<p>등록할 때는 sample의 key 필드를 사용합니다. 반환한 handle은 같은 Writer에서 같은 key의 sample을 쓰거나 instance를 정리할 때 사용합니다.</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramdir">[in]</td><td class="paramname">self</td><td>등록할 DataWriter입니다. </td></tr>
+<tr><td class="paramdir">[in]</td><td class="paramname">instance_data</td><td>Key를 추출할 sample입니다.</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>등록한 instance의 handle을 반환합니다. Handle을 얻지 못하면 dds_HANDLE_NIL을 반환합니다. </dd></dl>
+</div>
+</div>
+<a id="ga9888d3bbfa0ac13199d9c9adebe45b5c" name="ga9888d3bbfa0ac13199d9c9adebe45b5c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga9888d3bbfa0ac13199d9c9adebe45b5c">◆ </a></span>dds_DataWriter_register_instance_w_timestamp()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a> dds_DataWriter_register_instance_w_timestamp </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const void *</td> <td class="paramname"><span class="paramname"><em>instance_data</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="structdds___time__t.html">dds_Time_t</a> *</td> <td class="paramname"><span class="paramname"><em>source_timestamp</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Performs the same function as register_instance and can be used instead of register_instance in the cases where the application desires to specify the value for the source_timestamp </p>
+<p>The source_timestamp potentially affects the relative order in which readers observe events from multiple writers</p>
+<dl class="section see"><dt>참고</dt><dd><a class="el" href="#ga94c7db6cd69c1f851ba3c0d21ce906a0" title="Sample의 key로 instance를 등록합니다.">dds_DataWriter_register_instance</a></dd></dl>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>datawriter </td></tr>
+<tr><td class="paramname">instance_data</td><td>instance data </td></tr>
+<tr><td class="paramname">source_timestamp</td><td>source timestamp</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>instance handle </dd></dl>
+</div>
+</div>
+<a id="ga0e31370b724f9feca7b54c378ed9a33c" name="ga0e31370b724f9feca7b54c378ed9a33c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga0e31370b724f9feca7b54c378ed9a33c">◆ </a></span>dds_DataWriter_set_listener()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DataWriter_set_listener </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="dcps_8h.html#a0e641ac1787752b715ba4845d053ce1d">dds_DataWriterListener</a> *</td> <td class="paramname"><span class="paramname"><em>a_listener</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a396c68c0452099c1dfb0c78c7ce7cf4f">dds_StatusMask</a></td> <td class="paramname"><span class="paramname"><em>mask</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>DataWriter의 Listener를 등록하거나 교체 또는 제거합니다. </p>
+<p>Writer가 Listener 구조체를 복사합니다. Callback은 선택한 Writer 상태의 변화를 처리합니다. NULL을 전달하면 기존 Writer Listener를 제거합니다.</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramdir">[in]</td><td class="paramname">self</td><td>Listener를 변경할 DataWriter입니다. </td></tr>
+<tr><td class="paramdir">[in]</td><td class="paramname">a_listener</td><td>복사할 Listener입니다. 제거하려면 NULL을 전달합니다. </td></tr>
+<tr><td class="paramdir">[in]</td><td class="paramname">mask</td><td>Listener가 처리할 Writer 상태 mask입니다. </td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="retval"><dt>반환값</dt><dd>
+<table class="retval">
+<tr><td class="paramname">dds_RETCODE_OK</td><td>Listener를 갱신했습니다. </td></tr>
+<tr><td class="paramname">dds_RETCODE_ERROR</td><td>Writer가 NULL입니다. </td></tr>
+</table>
+</dd>
+</dl>
+</div>
+</div>
+<a id="gaa3d35bc477845650354a1fc4cf0a7dd1" name="gaa3d35bc477845650354a1fc4cf0a7dd1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa3d35bc477845650354a1fc4cf0a7dd1">◆ </a></span>dds_DataWriter_set_qos()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DataWriter_set_qos </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="structdds___data_writer_qos.html">dds_DataWriterQos</a> *</td> <td class="paramname"><span class="paramname"><em>qos</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Sets the value of the DataWriter QoS policies </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>datawriter </td></tr>
+<tr><td class="paramname">qos</td><td>datawriter qos</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga5a1ddee7456616ef99eea04118d71a1d" name="ga5a1ddee7456616ef99eea04118d71a1d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga5a1ddee7456616ef99eea04118d71a1d">◆ </a></span>dds_DataWriter_unregister_instance()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DataWriter_unregister_instance </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const void *</td> <td class="paramname"><span class="paramname"><em>instance_data</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a></td> <td class="paramname"><span class="paramname"><em>handle</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Reverses the action of register_instance </p>
+<p>It should only be called on an instance that is currently registered. The operation unregister_instance should be called just once per instance, regardless of how many times register_instance was called for that instance</p>
+<p>This operation informs the Service that the DataWriter is not intending to modify any more of that data instance. This operation also indicates that the Service can locally remove all information regarding that instance. The application should not attempt to use the handle previously allocated to that instance after calling unregister_instance. The special value HANDLE_NIL can be used for the parameter handle. This indicates that the identity of the instance should be automatically deduced from the instance (by means of the key)</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>datawriter </td></tr>
+<tr><td class="paramname">instance_data</td><td>instance data </td></tr>
+<tr><td class="paramname">handle</td><td>instance handle</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga4098a2ccdc06c2ee2cfc6cf8e8df354d" name="ga4098a2ccdc06c2ee2cfc6cf8e8df354d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga4098a2ccdc06c2ee2cfc6cf8e8df354d">◆ </a></span>dds_DataWriter_unregister_instance_w_timestamp()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DataWriter_unregister_instance_w_timestamp </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const void *</td> <td class="paramname"><span class="paramname"><em>instance_data</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a></td> <td class="paramname"><span class="paramname"><em>handle</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="structdds___time__t.html">dds_Time_t</a> *</td> <td class="paramname"><span class="paramname"><em>source_timestamp</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Performs the same function as unregister_instance and can be used instead of unregister_instance in the cases where the application desires to specify the value for the source_timestamp </p>
+<p>The source_timestamp potentially affects the relative order in which readers observe events from multiple writers</p>
+<dl class="section see"><dt>참고</dt><dd><a class="el" href="#ga5a1ddee7456616ef99eea04118d71a1d" title="Reverses the action of register_instance">dds_DataWriter_unregister_instance</a></dd></dl>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>datawriter </td></tr>
+<tr><td class="paramname">instance_data</td><td>instance data </td></tr>
+<tr><td class="paramname">handle</td><td>instance handle </td></tr>
+<tr><td class="paramname">source_timestamp</td><td>source timestamp</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="gaf3dc8be93a6284aea046cd28b3e66c9d" name="gaf3dc8be93a6284aea046cd28b3e66c9d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf3dc8be93a6284aea046cd28b3e66c9d">◆ </a></span>dds_DataWriter_wait_for_acknowledgments()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DataWriter_wait_for_acknowledgments </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="structdds___duration__t.html">dds_Duration_t</a> *</td> <td class="paramname"><span class="paramname"><em>max_wait</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>현재까지 쓴 sample을 reliable Reader가 확인할 때까지 기다립니다. </p>
+<p>대기를 시작할 때 Writer가 마지막 시퀀스 번호를 기록합니다. Best-effort Writer를 쓰거나 대기 시간이 0이면 acknowledgment를 확인하지 않고 즉시 반환합니다. 성공해도 Reader가 매칭됐거나 애플리케이션이 sample을 처리했다는 뜻은 아닙니다.</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramdir">[in]</td><td class="paramname">self</td><td>활성화된 DataWriter입니다. </td></tr>
+<tr><td class="paramdir">[in]</td><td class="paramname">max_wait</td><td>최대 대기 시간입니다.</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="retval"><dt>반환값</dt><dd>
+<table class="retval">
+<tr><td class="paramname">dds_RETCODE_OK</td><td>기다릴 acknowledgment가 없거나 대기하지 않았습니다. </td></tr>
+<tr><td class="paramname">dds_RETCODE_TIMEOUT</td><td>제한 시간 안에 필요한 acknowledgment가 도착하지 않았습니다. </td></tr>
+<tr><td class="paramname">dds_RETCODE_NOT_ENABLED</td><td>DataWriter가 활성화되지 않았습니다. </td></tr>
+<tr><td class="paramname">dds_RETCODE_ERROR</td><td>인자가 NULL이거나 대기 시간이 유효하지 않습니다. </td></tr>
+</table>
+</dd>
+</dl>
+</div>
+</div>
+<a id="ga1e8dd7177f1b79e9fb884d8522133070" name="ga1e8dd7177f1b79e9fb884d8522133070"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga1e8dd7177f1b79e9fb884d8522133070">◆ </a></span>dds_DataWriter_write()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DataWriter_write </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const void *</td> <td class="paramname"><span class="paramname"><em>instance_data</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a></td> <td class="paramname"><span class="paramname"><em>handle</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>현재 시각을 source timestamp로 사용해 sample을 씁니다. </p>
+<p>Key가 있는 Topic에서 sample의 key를 사용하려면 dds_HANDLE_NIL을 전달합니다. 또는 같은 DataWriter에서 얻은 해당 instance의 handle을 전달합니다. 쓰기 성공만으로 DataReader가 sample을 받았거나 처리했다고 판단할 수 없습니다.</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramdir">[in]</td><td class="paramname">self</td><td>활성화된 DataWriter입니다. </td></tr>
+<tr><td class="paramdir">[in]</td><td class="paramname">instance_data</td><td>등록한 Topic 타입의 sample입니다. </td></tr>
+<tr><td class="paramdir">[in]</td><td class="paramname">handle</td><td>Instance handle 또는 dds_HANDLE_NIL입니다.</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="retval"><dt>반환값</dt><dd>
+<table class="retval">
+<tr><td class="paramname">dds_RETCODE_OK</td><td>쓰기에 성공했습니다. </td></tr>
+<tr><td class="paramname">dds_RETCODE_NOT_ENABLED</td><td>DataWriter가 활성화되지 않았습니다. </td></tr>
+<tr><td class="paramname">dds_RETCODE_OUT_OF_RESOURCES</td><td>DataWriter가 필요한 리소스를 할당하지 못했습니다. </td></tr>
+<tr><td class="paramname">dds_RETCODE_ERROR</td><td>유효하지 않은 입력 또는 다른 오류로 쓰기에 실패했습니다. </td></tr>
+</table>
+</dd>
+</dl>
+<dl class="section see"><dt>참고</dt><dd><a class="el" href="#ga63e2bcbae0b12fdd87fd0a22ed634871" title="Performs the same function as write except that it also provides the value for the source_timestamp t...">dds_DataWriter_write_w_timestamp()</a>, <a class="el" href="#gaf3dc8be93a6284aea046cd28b3e66c9d" title="현재까지 쓴 sample을 reliable Reader가 확인할 때까지 기다립니다.">dds_DataWriter_wait_for_acknowledgments()</a> </dd></dl>
+</div>
+</div>
+<a id="ga63e2bcbae0b12fdd87fd0a22ed634871" name="ga63e2bcbae0b12fdd87fd0a22ed634871"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga63e2bcbae0b12fdd87fd0a22ed634871">◆ </a></span>dds_DataWriter_write_w_timestamp()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_DataWriter_write_w_timestamp </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const void *</td> <td class="paramname"><span class="paramname"><em>instance_data</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a></td> <td class="paramname"><span class="paramname"><em>handle</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="structdds___time__t.html">dds_Time_t</a> *</td> <td class="paramname"><span class="paramname"><em>source_timestamp</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Performs the same function as write except that it also provides the value for the source_timestamp that is made available to DataReader objects by means of the source_timestamp attribute inside the SampleInfo </p>
+<dl class="section see"><dt>참고</dt><dd><a class="el" href="#ga1e8dd7177f1b79e9fb884d8522133070" title="현재 시각을 source timestamp로 사용해 sample을 씁니다.">dds_DataWriter_write</a></dd></dl>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>datawriter </td></tr>
+<tr><td class="paramname">instance_data</td><td>instance data </td></tr>
+<tr><td class="paramname">handle</td><td>instance handle </td></tr>
+<tr><td class="paramname">source_timestamp</td><td>source timestamp</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga99dd107728ecc028ce03fc9a30fee683" name="ga99dd107728ecc028ce03fc9a30fee683"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga99dd107728ecc028ce03fc9a30fee683">◆ </a></span>dds_Publisher_begin_coherent_changes()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_Publisher_begin_coherent_changes </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>This operation is not supported </p>
+</div>
+</div>
+<a id="ga429def3f753b696e547d78e87c283eea" name="ga429def3f753b696e547d78e87c283eea"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga429def3f753b696e547d78e87c283eea">◆ </a></span>dds_Publisher_copy_from_topic_qos()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_Publisher_copy_from_topic_qos </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="structdds___data_writer_qos.html">dds_DataWriterQos</a> *</td> <td class="paramname"><span class="paramname"><em>a_datawriter_qos</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="structdds___topic_qos.html">dds_TopicQos</a> *</td> <td class="paramname"><span class="paramname"><em>a_topic_qos</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Copies the policies in the a_topic_qos to the corresponding policies in the a_datawriter_qos </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>publisher </td></tr>
+<tr><td class="paramname">a_datawriter_qos</td><td>datawriter qos </td></tr>
+<tr><td class="paramname">a_topic_qos</td><td>topic qos</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga958e268a7f8a23565b240d8ddd7b02bc" name="ga958e268a7f8a23565b240d8ddd7b02bc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga958e268a7f8a23565b240d8ddd7b02bc">◆ </a></span>dds_Publisher_create_datawriter()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> * dds_Publisher_create_datawriter </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2">dds_Topic</a> *</td> <td class="paramname"><span class="paramname"><em>a_topic</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="structdds___data_writer_qos.html">dds_DataWriterQos</a> *</td> <td class="paramname"><span class="paramname"><em>qos</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="dcps_8h.html#a0e641ac1787752b715ba4845d053ce1d">dds_DataWriterListener</a> *</td> <td class="paramname"><span class="paramname"><em>a_listener</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a396c68c0452099c1dfb0c78c7ce7cf4f">dds_StatusMask</a></td> <td class="paramname"><span class="paramname"><em>mask</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Creates a DataWriter </p>
+<p>The returned DataWriter will be attached and belongs to the Publisher. The DataWriter returned by the create_datawriter operation will in fact be a derived class, specific to the data-type associated with the Topic</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>publisher </td></tr>
+<tr><td class="paramname">a_topic</td><td>topic </td></tr>
+<tr><td class="paramname">qos</td><td>datawriter qos </td></tr>
+<tr><td class="paramname">a_listener</td><td>datawriter listener </td></tr>
+<tr><td class="paramname">mask</td><td>datawriter listener mask</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>datawriter </dd></dl>
+</div>
+</div>
+<a id="ga81926b95c3017d65e1c8e4fbb26b6b8b" name="ga81926b95c3017d65e1c8e4fbb26b6b8b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga81926b95c3017d65e1c8e4fbb26b6b8b">◆ </a></span>dds_Publisher_delete_contained_entities()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_Publisher_delete_contained_entities </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Deletes all the entities that were created by means of the 'create' operations on the Publisher </p>
+<p>Deletes all contained DataWriter objects. The operation will return PRECONDITION_NOT_MET if the any of the contained entities is in a state where it cannot be deleted. Once delete_contained_entities returns successfully, the application may delete the Publisher knowing that it has no contained DataWriter object</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>publisher</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>DomainParticipant </dd></dl>
+</div>
+</div>
+<a id="ga006193111793c9ef221164a4a1546307" name="ga006193111793c9ef221164a4a1546307"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga006193111793c9ef221164a4a1546307">◆ </a></span>dds_Publisher_delete_datawriter()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_Publisher_delete_datawriter </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> *</td> <td class="paramname"><span class="paramname"><em>a_datawriter</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Deletes a DataWriter that belongs to the Publisher </p>
+<p>The delete_datawriter operation must be called on the same Publisher object used to create the DataWriter. If delete_datawriter is called on a different Publisher, the operation will have no effect and it will return PRECONDITION_NOT_MET</p>
+<p>The deletion of the DataWriter will automatically unregister all instances. Depending on the settings of the WRITER_DATA_LIFECYCLE QosPolicy, the deletion of the DataWriter may also dispose all instances</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>publisher </td></tr>
+<tr><td class="paramname">a_datawriter</td><td>datawriter</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga6697fa6c3b816bc4a122b679a5ab3738" name="ga6697fa6c3b816bc4a122b679a5ab3738"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga6697fa6c3b816bc4a122b679a5ab3738">◆ </a></span>dds_Publisher_enable()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_Publisher_enable </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Enables the Publisher </p>
+<p>The enable operation is idempotent. Calling enable on an already enabled Entity returns OK and has no effect</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>publisher</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="gaa557d9cb23d9b4ebd1b7b76375a3dc1f" name="gaa557d9cb23d9b4ebd1b7b76375a3dc1f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa557d9cb23d9b4ebd1b7b76375a3dc1f">◆ </a></span>dds_Publisher_end_coherent_changes()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_Publisher_end_coherent_changes </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>This operation is not supported </p>
+</div>
+</div>
+<a id="gac0a2ccd6ea3ae076146ea2c38c81ea7f" name="gac0a2ccd6ea3ae076146ea2c38c81ea7f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gac0a2ccd6ea3ae076146ea2c38c81ea7f">◆ </a></span>dds_Publisher_get_default_datawriter_qos()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_Publisher_get_default_datawriter_qos </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="structdds___data_writer_qos.html">dds_DataWriterQos</a> *</td> <td class="paramname"><span class="paramname"><em>qos</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the default value of the DataWriter QoS, that is, the QoS policies which will be used for newly created DataWriter entities in the case where the QoS policies are defaulted in the create_datawriter operation </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>publisher </td></tr>
+<tr><td class="paramname">qos</td><td>datawriter qos</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga036a5af95a99b54d0225ce8ef81080cb" name="ga036a5af95a99b54d0225ce8ef81080cb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga036a5af95a99b54d0225ce8ef81080cb">◆ </a></span>dds_Publisher_get_instance_handle()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a> dds_Publisher_get_instance_handle </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the InstanceHandle_t that represents the Publisher </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>publisher</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>instance handle </dd></dl>
+</div>
+</div>
+<a id="ga749a28187f2f1d0991d75dca3bb01502" name="ga749a28187f2f1d0991d75dca3bb01502"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga749a28187f2f1d0991d75dca3bb01502">◆ </a></span>dds_Publisher_get_listener()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#ab9c406cb44384b9e97312f157f59b20c">dds_PublisherListener</a> dds_Publisher_get_listener </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the PublisherListener from Publisher </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>publisher</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd><a class="el" href="dcps_8h.html#ab9c406cb44384b9e97312f157f59b20c">dds_PublisherListener</a> </dd></dl>
+</div>
+</div>
+<a id="ga11353ac3d55d94a8cc4237203b6dad8d" name="ga11353ac3d55d94a8cc4237203b6dad8d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga11353ac3d55d94a8cc4237203b6dad8d">◆ </a></span>dds_Publisher_get_participant()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> * dds_Publisher_get_participant </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Returns the DomainParticipant to which the Publisher belongs </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>publisher</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>DomainParticipant </dd></dl>
+</div>
+</div>
+<a id="gae5fab6ca1933808e5e21b8df41ce38d4" name="gae5fab6ca1933808e5e21b8df41ce38d4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gae5fab6ca1933808e5e21b8df41ce38d4">◆ </a></span>dds_Publisher_get_qos()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_Publisher_get_qos </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="structdds___publisher_qos.html">dds_PublisherQos</a> *</td> <td class="paramname"><span class="paramname"><em>qos</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the value of the Publisher QoS policies </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>publisher </td></tr>
+<tr><td class="paramname">qos</td><td>publisher qos</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="gafadbb504360703526b57049249b7a512" name="gafadbb504360703526b57049249b7a512"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gafadbb504360703526b57049249b7a512">◆ </a></span>dds_Publisher_get_status_changes()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a396c68c0452099c1dfb0c78c7ce7cf4f">dds_StatusMask</a> dds_Publisher_get_status_changes </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the list of communication statuses in the Entity that are 'triggered' </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>publisher</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>statusmask </dd></dl>
+</div>
+</div>
+<a id="ga1b3ca034c0ebb0737bec5a9fb6519af6" name="ga1b3ca034c0ebb0737bec5a9fb6519af6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga1b3ca034c0ebb0737bec5a9fb6519af6">◆ </a></span>dds_Publisher_get_statuscondition()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#afa104ae24e5e37258ff865fd4d718c7d">dds_StatusCondition</a> * dds_Publisher_get_statuscondition </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the StatusCondition associated with the Publisher </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>publisher</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>statuscondition </dd></dl>
+</div>
+</div>
+<a id="gac72d827cb7087bf592a3acc75b35187b" name="gac72d827cb7087bf592a3acc75b35187b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gac72d827cb7087bf592a3acc75b35187b">◆ </a></span>dds_Publisher_lookup_datawriter()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#aef050d156bdedb8420512d768ee2056a">dds_DataWriter</a> * dds_Publisher_lookup_datawriter </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const char *</td> <td class="paramname"><span class="paramname"><em>topic_name</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves a previously created DataWriter belonging to the Publisher that is attached to a Topic with a matching topic_name </p>
+<p>If no such DataWriter exists, the operation will return 'nil'. If multiple DataWriter attached to the Publisher satisfy this condition, then the operation will return one of them</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>publisher </td></tr>
+<tr><td class="paramname">topic_name</td><td>topic name</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>datawriter </dd></dl>
+</div>
+</div>
+<a id="ga068ba0a11addfce2ed7817c1199a83b0" name="ga068ba0a11addfce2ed7817c1199a83b0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga068ba0a11addfce2ed7817c1199a83b0">◆ </a></span>dds_Publisher_resume_publications()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_Publisher_resume_publications </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Indicates a hint to the Service that the application has completed the multiple changes initiated by the previous suspend_publications </p>
+<p>The call to resume_publications must match a previous call to suspend_publications. Otherwise the operation will return the error PRECONDITION_NOT_MET</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>publisher</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="gac64e857b4f4fd2b01425b4a628ee45ef" name="gac64e857b4f4fd2b01425b4a628ee45ef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gac64e857b4f4fd2b01425b4a628ee45ef">◆ </a></span>dds_Publisher_set_default_datawriter_qos()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_Publisher_set_default_datawriter_qos </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="structdds___data_writer_qos.html">dds_DataWriterQos</a> *</td> <td class="paramname"><span class="paramname"><em>qos</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Sets a default value of the DataWriter QoS policies which will be used for newly created DataWriter entities in the case where the QoS policies are defaulted in the create_datawriter operation </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>publisher </td></tr>
+<tr><td class="paramname">qos</td><td>datawriter qos</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga91171daddb1466575056eede8f299cff" name="ga91171daddb1466575056eede8f299cff"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga91171daddb1466575056eede8f299cff">◆ </a></span>dds_Publisher_set_listener()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_Publisher_set_listener </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="dcps_8h.html#ab9c406cb44384b9e97312f157f59b20c">dds_PublisherListener</a> *</td> <td class="paramname"><span class="paramname"><em>l</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a396c68c0452099c1dfb0c78c7ce7cf4f">dds_StatusMask</a></td> <td class="paramname"><span class="paramname"><em>mask</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Installs a Listener on the Publisher. </p>
+<p>The listener will only be invoked on the changes of communication status indicated by the specified mask</p>
+<p>Only one listener can be attached. If a listener was already set, the operation set_listener will replace it with the new one. Consequently if the value 'nil' is passed for the listener parameter to the set_listener operation, any existing listener will be removed</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>publisher </td></tr>
+<tr><td class="paramname">l</td><td>publisher listener </td></tr>
+<tr><td class="paramname">mask</td><td>publisher listener mask</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga6dc44ea227bbbac3b1632d58ca43ab6a" name="ga6dc44ea227bbbac3b1632d58ca43ab6a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga6dc44ea227bbbac3b1632d58ca43ab6a">◆ </a></span>dds_Publisher_set_qos()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_Publisher_set_qos </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="structdds___publisher_qos.html">dds_PublisherQos</a> *</td> <td class="paramname"><span class="paramname"><em>qos</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Sets the value of the Publisher QoS policies </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>publisher </td></tr>
+<tr><td class="paramname">qos</td><td>publisher qos</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga757e10aa08fbdd74b430353a04983bfc" name="ga757e10aa08fbdd74b430353a04983bfc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga757e10aa08fbdd74b430353a04983bfc">◆ </a></span>dds_Publisher_suspend_publications()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_Publisher_suspend_publications </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Indicates a hint to the Service that the application is about to make multiple modifications using DataWriter objects belonging to the Publisher </p>
+<p>The use of this operation must be matched by a corresponding call to resume_publications indicating that the set of modifications has completed</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>publisher</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga6ffe4948092034ad469abbf39755411f" name="ga6ffe4948092034ad469abbf39755411f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga6ffe4948092034ad469abbf39755411f">◆ </a></span>dds_Publisher_wait_for_acknowledgments()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_Publisher_wait_for_acknowledgments </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a1c51b7613fc6223d8a349b4a9a369ad0">dds_Publisher</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="structdds___duration__t.html">dds_Duration_t</a> *</td> <td class="paramname"><span class="paramname"><em>max_wait</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Publisher가 소유한 Writer의 DDS acknowledgment를 기다립니다. </p>
+<p>Writer는 전체 제한 시간을 공유합니다. 비활성 Writer는 건너뜁니다. Best-effort Writer는 대기하지 않고, reliable Writer는 reliable Reader만 기다립니다. 성공해도 Reader가 매칭됐거나 애플리케이션이 sample을 처리했다는 뜻은 아닙니다.</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramdir">[in]</td><td class="paramname">self</td><td>활성화된 Publisher입니다. </td></tr>
+<tr><td class="paramdir">[in]</td><td class="paramname">max_wait</td><td>Publisher의 최대 대기 시간입니다. </td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="retval"><dt>반환값</dt><dd>
+<table class="retval">
+<tr><td class="paramname">dds_RETCODE_OK</td><td>기다려야 하는 acknowledgment가 남지 않았습니다. </td></tr>
+<tr><td class="paramname">dds_RETCODE_TIMEOUT</td><td>제한 시간을 초과했습니다. </td></tr>
+<tr><td class="paramname">dds_RETCODE_NOT_ENABLED</td><td>Publisher가 활성화되지 않았습니다. </td></tr>
+<tr><td class="paramname">dds_RETCODE_ERROR</td><td>인자가 NULL이거나 대기 시간이 유효하지 않습니다. </td></tr>
+</table>
+</dd>
+</dl>
+<dl class="section see"><dt>참고</dt><dd><a class="el" href="#gaf3dc8be93a6284aea046cd28b3e66c9d" title="현재까지 쓴 sample을 reliable Reader가 확인할 때까지 기다립니다.">dds_DataWriter_wait_for_acknowledgments()</a> </dd></dl>
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div class="page-nav-panel" id="page-nav">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div class="navpath" id="nav-path"><!-- id is needed for treeview function! -->
+<ul>
+<li class="footer">다음에 의해 생성됨 :  <a href="https://www.doxygen.org/index.html"><img alt="doxygen" class="footer" height="31" src="doxygen.svg" width="104"/></a> 1.18.0 </li>
+</ul>
+</div>
+</body>
+</html>

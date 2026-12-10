@@ -32,7 +32,7 @@
    <div id="projectname">GurumDDS C++ API Reference<span id="projectnumber"> 1.3.2</span>
    </div>
   </td>
- <td class="doc-language-cell"><div class="doc-header-controls"><button aria-pressed="false" class="doc-theme" type="button">Dark mode</button><label class="doc-language"><select aria-label="Documentation language" data-current="0"><option lang="en" selected="selected" value="../en/group__dds__subscription.html">English</option><option lang="en" value="../ko/group__dds__subscription.html">Korean</option></select></label></div></td></tr>
+ <td class="doc-language-cell"><div class="doc-header-controls"><button aria-pressed="false" class="doc-theme" type="button">Dark mode</button><label class="doc-language"><select aria-label="Documentation language" data-current="0"><option lang="en" selected="selected" value="../en/group__dds__subscription.html">English</option><option lang="ko" value="../ko/group__dds__subscription.html">한국어</option></select></label></div></td></tr>
  </tbody>
 </table>
 </div>
@@ -177,6 +177,19 @@ Choose how to access the reader history</h2>
 <td class="markdownTableBodyNone">Limit a batch by state, instance, or count  </td><td class="markdownTableBodyNone"><span class="tt">reader.select()</span> followed by <span class="tt">read()</span> or <span class="tt">take()</span>  </td><td class="markdownTableBodyNone">The selector applies the requested filters. The final operation determines whether records are retained or removed.  </td></tr>
 </table></div>
 <p>The direct calls use the reader's <span class="tt">default_filter_state()</span>. A new selector starts with its own state filter that matches all sample, view, and instance states. Set the selector's state explicitly when the application needs a narrower selection. See <a class="el" href="classdds_1_1sub_1_1status_1_1_data_state.html" title="dds::sub::status::DataState">dds::sub::status::DataState</a> for the three state masks.</p>
+<h2 class="doxsection"><a class="anchor" id="receiving_wait"></a>
+Choose how to wait for samples</h2>
+<div class="dds-table-scroll"><table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">Approach  </th><th class="markdownTableHeadNone">When to use it  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Direct <span class="tt">read()</span> or <span class="tt">take()</span>  </td><td class="markdownTableBodyNone">If your program already has a loop or timer, call the reader from that loop. If you poll, pause between empty results and check for shutdown.  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">DataReader Listener  </td><td class="markdownTableBodyNone">If you need a callback on data availability, enable <span class="tt">data_available()</span> and call <span class="tt">read()</span> or <span class="tt">take()</span> in <span class="tt">on_data_available()</span>. See <a class="el" href="group__dds__core.html#api_usage_callbacks" title="Working with listeners">Working with listeners</a> and <a class="el" href="group__dds__core.html#listener_lifecycle" title="Choose the listener scope and release it">Choose the listener scope and release it</a>.  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><a class="el" href="classdds_1_1core_1_1cond_1_1_t_wait_set.html" title="dds::core::cond::TWaitSet">dds::core::cond::TWaitSet</a>  </td><td class="markdownTableBodyNone">If an application thread should wait for DDS conditions, attach a ReadCondition or an appropriate StatusCondition and pass a finite timeout to <span class="tt">wait(timeout)</span>. Handle the returned conditions explicitly.  </td></tr>
+</table></div>
+<p>With a WaitSet, check your stop flag after each return, even when the sequence is empty. An empty result does not distinguish a timeout from a native error. Request shutdown and join the waiting thread before detaching or destroying the WaitSet and its conditions. See <a class="el" href="group__dds__core.html#api_usage_waitsets" title="Coordinating a WaitSet">Coordinating a WaitSet</a> for the threading rules.</p>
 <h2 class="doxsection"><a class="anchor" id="receiving_empty"></a>
 Diagnose an empty result</h2>
 <p>An empty <span class="tt">read()</span> or <span class="tt">take()</span> result can mean no matching records, an allocation failure, or an error from the C library. Use <span class="tt">subscription_matched_status().current_count()</span> to confirm a writer is matched. Then send a fresh sample and check the content filter, instance handle, and sample-state mask. For example, an unread-only filter skips a sample after <span class="tt">read()</span> marks it as read. See <a class="el" href="group__dds__qos.html#matching_guide" title="Diagnose a writer and reader that do not exchange data">Diagnose a writer and reader that do not exchange data</a> when the endpoints do not match.</p>
@@ -261,7 +274,7 @@ Choose a destination for copied records</h2>
 <dl class="section warning"><dt>Warning</dt><dd>Iterator-based <span class="tt">take()</span> removes records from history before copying. If assignment or insertion throws, the destination may contain only part of the batch, and the removed records stay out of history.</dd></dl>
 <h2 class="doxsection"><a class="anchor" id="receiving_keyed"></a>
 Follow an instance through disposal and unregister</h2>
-<p>Build the <span class="tt">example_cpp_helloworld_keyed_subscriber</span> and <span class="tt">example_cpp_helloworld_keyed_publisher</span> targets with the example build from <a class="el" href="group__dds__domain.html#getting_started" title="Send and receive your first sample">Send and receive your first sample</a>. Start the subscriber first. Both programs use domain <span class="tt">79</span>, topic <span class="tt">HelloWorld</span>, and a type keyed by <span class="tt">userId</span>.</p>
+<p>Follow <a class="el" href="dds_example_legacy_keyed.html#dds_example_legacy_keyed_run" title="Run the example">Run the example</a> to start the two programs. Both use domain <span class="tt">79</span>, topic <span class="tt">HelloWorld</span>, and a type keyed by <span class="tt">userId</span>.</p>
 <p>The <a class="el" href="dds_example_legacy_keyed.html#dds_example_legacy_keyed_publisher" title="Keyed Publisher">keyed publisher</a> writes three keys. For <span class="tt">userId</span> 1, it registers and writes <span class="tt">hello</span>, explicitly disposes the instance, writes <span class="tt">world</span> for the same key, and unregisters that key. The <a class="el" href="dds_example_legacy_keyed.html#dds_example_legacy_keyed_subscriber" title="Keyed Subscriber">keyed subscriber</a> reads batches of up to eight unread records and prints the key and instance state.</p>
 <div class="dds-table-scroll"><table class="markdownTable">
 <tr class="markdownTableHead">

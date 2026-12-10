@@ -1,0 +1,173 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html lang="ko" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta content="text/xhtml;charset=utf-8" http-equiv="Content-Type"/>
+<meta content="IE=11" http-equiv="X-UA-Compatible"/>
+<meta content="Doxygen 1.18.0" name="generator"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>GurumDDS C API Reference: Matching과 Discovery</title>
+<link href="gurum-networks-logo.png" rel="icon" type="image/x-icon"/>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script src="codefolding.js" type="text/javascript"></script>
+<script src="clipboard.js" type="text/javascript"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script src="navtreedata.js" type="text/javascript"></script>
+<script src="navtree.js" type="text/javascript"></script>
+<script src="cookie.js" type="text/javascript"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script src="search/searchdata.js" type="text/javascript"></script>
+<script src="search/search.js" type="text/javascript"></script>
+<script src="theme.js" type="text/javascript"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css"/>
+<link href="reference.css" rel="stylesheet" type="text/css"/>
+<link href="../en/group__c__tutorial__matching.html" hreflang="en" rel="alternate"/><link href="../ko/group__c__tutorial__matching.html" hreflang="ko" rel="alternate"/><script defer="defer" src="ReferenceUi.js"></script><script defer="defer" src="language.js"></script></head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellpadding="0" cellspacing="0">
+<tbody>
+<tr id="projectrow">
+
+<td id="projectalign">
+<div id="projectname">GurumDDS C API Reference<span id="projectnumber"> 3.2.36</span>
+</div>
+</td>
+<td class="doc-language-cell"><div class="doc-header-controls"><button aria-label="다크 모드" aria-pressed="false" class="doc-theme" type="button"></button><label class="doc-language"><select aria-label="문서 언어" data-current="1"><option lang="en" value="../en/group__c__tutorial__matching.html">English</option><option lang="ko" selected="selected" value="../ko/group__c__tutorial__matching.html">한국어</option></select></label></div></td></tr>
+</tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 다음에 의해 생성됨 :  Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script id="doxygen-config" type="application/json">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script src="menudata.js" type="text/javascript"></script>
+<script src="menu.js" type="text/javascript"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+<ul class="sm sm-dox" id="main-menu">
+<li id="searchBoxPos2">
+<div class="MSearchBoxInactive" id="MSearchBox">
+<span class="left">
+<span class="search-icon" id="MSearchSelect"><span class="search-icon-dropdown"></span></span>
+<input accesskey="S" id="MSearchField" placeholder="검색" type="text" value=""/>
+</span><span class="right">
+<a href="javascript:searchBox.CloseResultsWindow()" id="MSearchClose"><div class="close-icon" id="MSearchCloseImg"></div></a>
+</span>
+</div>
+</li>
+</ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div class="ui-resizable side-nav-resizable" id="side-nav">
+<div id="nav-tree">
+<div id="nav-tree-contents">
+<div class="sync" id="nav-sync"></div>
+</div>
+</div>
+<div class="ui-resizable-handle" id="splitbar">
+</div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('group__c__tutorial__matching.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">로딩중...</div>
+<div class="SRStatus" id="Searching">검색중...</div>
+<div class="SRStatus" id="NoMatches">일치하는것 없음</div>
+</div>
+</div>
+</div>
+</div>
+<div class="header">
+<div class="headertitle"><div class="title">Matching과 Discovery <div class="ingroups"><a class="el" href="group__c__tutorials.html">Programming Tutorials</a></div></div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><h1 class="doxsection"><a class="anchor" id="c_diagnose_matching"></a>
+수신 장애 진단</h1>
+<p>Writer는 <a class="el" href="group__c__publication.html#ga2459b5652e3d8f46cdb5da91b9e94842" title="Retrieves the PUBLICATION_MATCHED_STATUS communication status">dds_DataWriter_get_publication_matched_status()</a>, Reader는 <a class="el" href="group__c__subscription.html#ga88e5e0e918538ab42d67f2b6a51146ad" title="DataReader의 현재 매칭 수와 누적 매칭 수를 조회합니다.">dds_DataReader_get_subscription_matched_status()</a>로 매칭을 확인합니다. <span class="tt">current_count</span>는 현재 연결된 상대 수이고, <span class="tt">total_count</span>는 누적 수이므로 마지막 상대가 종료되어도 0보다 클 수 있습니다.</p>
+<div class="dds-table-scroll"><table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">관찰 결과  </th><th class="markdownTableHeadNone">다음 확인 사항  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><b><span class="tt">current_count == 0</span></b> </td><td class="markdownTableBodyNone">두 프로세스가 실행 중인지, domain과 Topic 이름이 같은지, 타입과 Partition이 호환되는지 확인합니다. Writer는 <a class="el" href="group__c__publication.html#gab70927c08c74ce1e8a9cce5853eb5011" title="Retrieves the OFFERED_INCOMPATIBLE_QOS_STATUS communication status">dds_DataWriter_get_offered_incompatible_qos_status()</a>, Reader는 <a class="el" href="group__c__subscription.html#ga7fe8609afd2609c0bc17d9afd2b5f5af" title="DataReader의 매칭을 막은 QoS 정책을 조회합니다.">dds_DataReader_get_requested_incompatible_qos_status()</a>를 호출합니다. 비호환 건수가 늘었다면 각 endpoint의 QoS에서 <span class="tt">last_policy_id</span>가 가리키는 정책을 비교합니다. 건수가 늘지 않아도 상대를 발견했다는 뜻은 아닙니다.  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><b><span class="tt">current_count &gt; 0</span>이지만 payload 없음</b> </td><td class="markdownTableBodyNone">매칭 후 새 sample을 보내고 Writer의 반환 코드를 확인합니다. <span class="tt">take</span>에 세 가지 <span class="tt">dds_ANY_*_STATE</span> mask를 사용해 상태 선택을 배제하고, 수신 필터나 먼저 가져가는 다른 코드가 있는지 확인합니다. <span class="tt"><a class="el" href="dcps_8h.html#a77f84a46ce964a83cb8c1fc401e9840c">dds_RETCODE_NO_DATA</a></span>는 선택 조건에 맞는 sample이 없다는 뜻입니다. <span class="tt">valid_data == false</span>인 sample에는 payload 없이 수명 상태 정보만 있을 수 있습니다.  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><b>매칭 후에도 일부 sample이 보이지 않음</b> </td><td class="markdownTableBodyNone"><a class="el" href="group__c__subscription.html#ga1e35fd7fcc9904591c101cde4ef3acac" title="Retrieves the SAMPLE_LOST_STATUS communication status">dds_DataReader_get_sample_lost_status()</a>에서 시퀀스 번호가 건너뛰는 등 유실로 보고된 sample 수를 확인합니다. Writer history, 전달 설정, 전송 경로를 살핍니다. 도착했지만 Reader history에 수용되지 못한 sample은 <a class="el" href="group__c__subscription.html#gaab39306b2a6a775c59d90f5a418c26b5" title="Retrieves the SAMPLE_REJECTED_STATUS communication status">dds_DataReader_get_sample_rejected_status()</a>에서 확인합니다. <span class="tt">last_reason</span>으로 instance 개수, 전체 sample 수, instance당 sample 수 중 어느 한도에 걸렸는지 확인하고 <a class="el" href="group__c__tutorial__history.html" title="History와 리소스 한도">History와 리소스 한도</a>를 참고하세요. 두 카운터가 payload가 없는 모든 이유를 나타내는 것은 아닙니다.  </td></tr>
+</table></div>
+<p>조회 함수는 상태를 복사한 뒤 해당 변화량을 초기화합니다. 누적 수는 조회한 <span class="tt">total_count</span>끼리 비교하고, 로그와 처리 코드에서 같은 변화량이 필요하면 한 번 조회한 결과를 공유합니다.</p>
+<h2 class="doxsection"><a class="anchor" id="c_retry_reliability"></a>
+Reliability 비호환 재현과 수정</h2>
+<p>테스트 프로세스 두 개에서 <a class="el" href="group__c__tutorial__qos.html#c_reader_reliability" title="Reader에 reliable 전달 설정">Reader에 reliable 전달 설정</a>의 Reader를 실행합니다. 첫 시도에는 <a class="el" href="group__c__tutorial__qos.html#c_writer_reliability" title="Writer에서 reliable 전달 제공">Writer에서 reliable 전달 제공</a>의 Writer에 <span class="tt"><a class="el" href="dcps_8h.html#a79820ce07e457241d5185c32d86d6508a173c5ea18ca99b91adfa326978ccd9b6">dds_BEST_EFFORT_RELIABILITY_QOS</a></span>를 지정합니다. Domain, Topic, 타입, Partition과 다른 정책은 동일하게 둡니다. Discovery가 진행되도록 두 endpoint를 유지한 채 위의 매칭 상태와 비호환 상태를 조회합니다. <span class="tt">current_count == 0</span>이고 비호환 보고 후에는 <span class="tt">last_policy_id == <a class="el" href="dcps_8h.html#ab50c03cc173575fa559d0f105c0b0d02">dds_RELIABILITY_QOS_POLICY_ID</a></span>인지 확인합니다. Reader는 그대로 실행하고 Writer만 삭제한 후 <span class="tt"><a class="el" href="dcps_8h.html#a79820ce07e457241d5185c32d86d6508afef5cf153d44db2e9d82514f3a976221">dds_RELIABLE_RELIABILITY_QOS</a></span>로 다시 만듭니다. <span class="tt">current_count</span>가 0보다 커지면 새 sample을 쓰고 수신 쪽에서 <span class="tt">take</span> 후 <span class="tt">valid_data</span>를 확인합니다. 새 Writer가 매칭돼도 Reader의 이전 비호환 누적 수는 남을 수 있습니다.</p>
+<div class="fragment dds-cpp-code"><div class="line"><a class="code hl_struct" href="structdds___subscription_matched_status.html"><span data-cpp-color="type">dds_SubscriptionMatchedStatus</span></a> <span data-cpp-color="local">matched</span> <span data-cpp-color="punctuation">=</span> <span data-cpp-color="punctuation">{</span><span data-cpp-color="number">0</span><span data-cpp-color="punctuation">};</span></div>
+<div class="line"><a class="code hl_struct" href="structdds___requested_incompatible_qos_status.html"><span data-cpp-color="type">dds_RequestedIncompatibleQosStatus</span></a> <span data-cpp-color="local">incompatible</span> <span data-cpp-color="punctuation">=</span> <span data-cpp-color="punctuation">{</span><span data-cpp-color="number">0</span><span data-cpp-color="punctuation">};</span></div>
+<div class="line"><span class="keywordflow"><span data-cpp-color="control">if</span></span> <span data-cpp-color="punctuation">(</span><a class="code hl_function" href="group__c__subscription.html#ga88e5e0e918538ab42d67f2b6a51146ad"><span data-cpp-color="function">dds_DataReader_get_subscription_matched_status</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="parameter">reader</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="punctuation">&amp;</span><span data-cpp-color="local">matched</span><span data-cpp-color="punctuation">)</span> <span data-cpp-color="punctuation">!=</span> <a class="code hl_define" href="dcps_8h.html#af1b57418d05eb3a4ec985ea00295c523"><span data-cpp-color="macro">dds_RETCODE_OK</span></a><span data-cpp-color="punctuation">)</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <span data-cpp-color="number">1</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"> </div>
+<div class="line"><span data-cpp-color="function">printf</span><span data-cpp-color="punctuation">(</span><span class="stringliteral"><span data-cpp-color="string">"Matched Writers: %d</span><span data-cpp-color="escape">\n</span><span data-cpp-color="string">"</span></span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="punctuation">(</span><span class="keywordtype"><span data-cpp-color="keyword">int</span></span><span data-cpp-color="punctuation">)</span><span data-cpp-color="local">matched</span><span data-cpp-color="punctuation">.</span><a class="code hl_variable" href="structdds___subscription_matched_status.html#af8d29fee8df974aa2254eedcf1e944a9"><span data-cpp-color="field">current_count</span></a><span data-cpp-color="punctuation">);</span></div>
+<div class="line"><span class="keywordflow"><span data-cpp-color="control">if</span></span> <span data-cpp-color="punctuation">(</span><span data-cpp-color="local">matched</span><span data-cpp-color="punctuation">.</span><a class="code hl_variable" href="structdds___subscription_matched_status.html#af8d29fee8df974aa2254eedcf1e944a9"><span data-cpp-color="field">current_count</span></a> <span data-cpp-color="punctuation">==</span> <span data-cpp-color="number">0</span><span data-cpp-color="punctuation">)</span></div>
+<div class="line"><span data-cpp-color="punctuation">{</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">if</span></span> <span data-cpp-color="punctuation">(</span><a class="code hl_function" href="group__c__subscription.html#ga7fe8609afd2609c0bc17d9afd2b5f5af"><span data-cpp-color="function">dds_DataReader_get_requested_incompatible_qos_status</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="parameter">reader</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="punctuation">&amp;</span><span data-cpp-color="local">incompatible</span><span data-cpp-color="punctuation">)</span> <span data-cpp-color="punctuation">!=</span> <a class="code hl_define" href="dcps_8h.html#af1b57418d05eb3a4ec985ea00295c523"><span data-cpp-color="macro">dds_RETCODE_OK</span></a><span data-cpp-color="punctuation">)</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <span data-cpp-color="number">1</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"> </div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">if</span></span> <span data-cpp-color="punctuation">(</span><span data-cpp-color="local">incompatible</span><span data-cpp-color="punctuation">.</span><a class="code hl_variable" href="structdds___requested_incompatible_qos_status.html#a09b2cc01af8bc2c73eded86c33d7d1c5"><span data-cpp-color="field">total_count_change</span></a> <span data-cpp-color="punctuation">&gt;</span> <span data-cpp-color="number">0</span><span data-cpp-color="punctuation">)</span></div>
+<div class="line">        <span data-cpp-color="function">printf</span><span data-cpp-color="punctuation">(</span><span class="stringliteral"><span data-cpp-color="string">"Last incompatible QoS policy: %d</span><span data-cpp-color="escape">\n</span><span data-cpp-color="string">"</span></span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="punctuation">(</span><span class="keywordtype"><span data-cpp-color="keyword">int</span></span><span data-cpp-color="punctuation">)</span><span data-cpp-color="local">incompatible</span><span data-cpp-color="punctuation">.</span><a class="code hl_variable" href="structdds___requested_incompatible_qos_status.html#a57abfbd85ec13b3f3284028d48f1b6be"><span data-cpp-color="field">last_policy_id</span></a><span data-cpp-color="punctuation">);</span></div>
+<div class="line"><span data-cpp-color="punctuation">}</span></div>
+<div class="ttc" id="adcps_8h_html_af1b57418d05eb3a4ec985ea00295c523"><div class="ttname"><a href="dcps_8h.html#af1b57418d05eb3a4ec985ea00295c523">dds_RETCODE_OK</a></div><div class="ttdeci">#define dds_RETCODE_OK</div><div class="ttdef"><b>정의</b> dcps.h:157</div></div>
+<div class="ttc" id="agroup__c__subscription_html_ga7fe8609afd2609c0bc17d9afd2b5f5af"><div class="ttname"><a href="group__c__subscription.html#ga7fe8609afd2609c0bc17d9afd2b5f5af">dds_DataReader_get_requested_incompatible_qos_status</a></div><div class="ttdeci">dds_ReturnCode_t dds_DataReader_get_requested_incompatible_qos_status(dds_DataReader *self, dds_RequestedIncompatibleQosStatus *status)</div><div class="ttdoc">DataReader의 매칭을 막은 QoS 정책을 조회합니다.</div></div>
+<div class="ttc" id="agroup__c__subscription_html_ga88e5e0e918538ab42d67f2b6a51146ad"><div class="ttname"><a href="group__c__subscription.html#ga88e5e0e918538ab42d67f2b6a51146ad">dds_DataReader_get_subscription_matched_status</a></div><div class="ttdeci">dds_ReturnCode_t dds_DataReader_get_subscription_matched_status(dds_DataReader *self, dds_SubscriptionMatchedStatus *status)</div><div class="ttdoc">DataReader의 현재 매칭 수와 누적 매칭 수를 조회합니다.</div></div>
+<div class="ttc" id="astructdds___requested_incompatible_qos_status_html"><div class="ttname"><a href="structdds___requested_incompatible_qos_status.html">dds_RequestedIncompatibleQosStatus</a></div><div class="ttdef"><b>정의</b> dcps.h:266</div></div>
+<div class="ttc" id="astructdds___requested_incompatible_qos_status_html_a09b2cc01af8bc2c73eded86c33d7d1c5"><div class="ttname"><a href="structdds___requested_incompatible_qos_status.html#a09b2cc01af8bc2c73eded86c33d7d1c5">dds_RequestedIncompatibleQosStatus::total_count_change</a></div><div class="ttdeci">int32_t total_count_change</div><div class="ttdef"><b>정의</b> dcps.h:268</div></div>
+<div class="ttc" id="astructdds___requested_incompatible_qos_status_html_a57abfbd85ec13b3f3284028d48f1b6be"><div class="ttname"><a href="structdds___requested_incompatible_qos_status.html#a57abfbd85ec13b3f3284028d48f1b6be">dds_RequestedIncompatibleQosStatus::last_policy_id</a></div><div class="ttdeci">dds_QosPolicyId_t last_policy_id</div><div class="ttdef"><b>정의</b> dcps.h:269</div></div>
+<div class="ttc" id="astructdds___subscription_matched_status_html"><div class="ttname"><a href="structdds___subscription_matched_status.html">dds_SubscriptionMatchedStatus</a></div><div class="ttdef"><b>정의</b> dcps.h:281</div></div>
+<div class="ttc" id="astructdds___subscription_matched_status_html_af8d29fee8df974aa2254eedcf1e944a9"><div class="ttname"><a href="structdds___subscription_matched_status.html#af8d29fee8df974aa2254eedcf1e944a9">dds_SubscriptionMatchedStatus::current_count</a></div><div class="ttdeci">int32_t current_count</div><div class="ttdef"><b>정의</b> dcps.h:284</div></div>
+</div><!-- fragment --> </div></div><!-- contents -->
+</div><!-- doc-content -->
+<div class="page-nav-panel" id="page-nav">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div class="navpath" id="nav-path"><!-- id is needed for treeview function! -->
+<ul>
+<li class="footer">다음에 의해 생성됨 :  <a href="https://www.doxygen.org/index.html"><img alt="doxygen" class="footer" height="31" src="doxygen.svg" width="104"/></a> 1.18.0 </li>
+</ul>
+</div>
+</body>
+</html>

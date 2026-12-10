@@ -1,0 +1,165 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html lang="ko" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta content="text/xhtml;charset=utf-8" http-equiv="Content-Type"/>
+<meta content="IE=11" http-equiv="X-UA-Compatible"/>
+<meta content="Doxygen 1.18.0" name="generator"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>GurumDDS C API Reference: 매칭된 endpoint 조회</title>
+<link href="gurum-networks-logo.png" rel="icon" type="image/x-icon"/>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script src="codefolding.js" type="text/javascript"></script>
+<script src="clipboard.js" type="text/javascript"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script src="navtreedata.js" type="text/javascript"></script>
+<script src="navtree.js" type="text/javascript"></script>
+<script src="cookie.js" type="text/javascript"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script src="search/searchdata.js" type="text/javascript"></script>
+<script src="search/search.js" type="text/javascript"></script>
+<script src="theme.js" type="text/javascript"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css"/>
+<link href="reference.css" rel="stylesheet" type="text/css"/>
+<link href="../en/group__c__tutorial__discovery.html" hreflang="en" rel="alternate"/><link href="../ko/group__c__tutorial__discovery.html" hreflang="ko" rel="alternate"/><script defer="defer" src="ReferenceUi.js"></script><script defer="defer" src="language.js"></script></head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellpadding="0" cellspacing="0">
+<tbody>
+<tr id="projectrow">
+
+<td id="projectalign">
+<div id="projectname">GurumDDS C API Reference<span id="projectnumber"> 3.2.36</span>
+</div>
+</td>
+<td class="doc-language-cell"><div class="doc-header-controls"><button aria-label="다크 모드" aria-pressed="false" class="doc-theme" type="button"></button><label class="doc-language"><select aria-label="문서 언어" data-current="1"><option lang="en" value="../en/group__c__tutorial__discovery.html">English</option><option lang="ko" selected="selected" value="../ko/group__c__tutorial__discovery.html">한국어</option></select></label></div></td></tr>
+</tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 다음에 의해 생성됨 :  Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script id="doxygen-config" type="application/json">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script src="menudata.js" type="text/javascript"></script>
+<script src="menu.js" type="text/javascript"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+<ul class="sm sm-dox" id="main-menu">
+<li id="searchBoxPos2">
+<div class="MSearchBoxInactive" id="MSearchBox">
+<span class="left">
+<span class="search-icon" id="MSearchSelect"><span class="search-icon-dropdown"></span></span>
+<input accesskey="S" id="MSearchField" placeholder="검색" type="text" value=""/>
+</span><span class="right">
+<a href="javascript:searchBox.CloseResultsWindow()" id="MSearchClose"><div class="close-icon" id="MSearchCloseImg"></div></a>
+</span>
+</div>
+</li>
+</ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div class="ui-resizable side-nav-resizable" id="side-nav">
+<div id="nav-tree">
+<div id="nav-tree-contents">
+<div class="sync" id="nav-sync"></div>
+</div>
+</div>
+<div class="ui-resizable-handle" id="splitbar">
+</div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('group__c__tutorial__discovery.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">로딩중...</div>
+<div class="SRStatus" id="Searching">검색중...</div>
+<div class="SRStatus" id="NoMatches">일치하는것 없음</div>
+</div>
+</div>
+</div>
+</div>
+<div class="header">
+<div class="headertitle"><div class="title">매칭된 endpoint 조회 <div class="ingroups"><a class="el" href="group__c__tutorials.html">Programming Tutorials</a></div></div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><p>Reader에서 publication handle 목록을 얻은 뒤 그중 하나로 상대 Writer의 Topic 이름과 타입을 조회합니다. </p>
+<p>두 호출 사이에 상대가 종료될 수 있습니다. 정보 조회가 <span class="tt"><a class="el" href="dcps_8h.html#a4b099f6e0c737ce294b0bb4fa29dab09">dds_RETCODE_PRECONDITION_NOT_MET</a></span>을 반환하면 목록을 다시 읽고 시도합니다. 조회 결과에 들어 있는 가변 길이 데이터의 포인터는 보관하지 않습니다.</p>
+<div class="fragment dds-cpp-code"><div class="line"><a class="code hl_typedef" href="dcps_8h.html#ae4f7a81b1442db057413d98c4d45a8e5"><span data-cpp-color="type">dds_InstanceHandleSeq</span></a> <span data-cpp-color="punctuation">*</span><span data-cpp-color="local">handles</span> <span data-cpp-color="punctuation">=</span> <a class="code hl_function" href="dcps_8h.html#a2e012b42d66b5c85128f229ce473103e"><span data-cpp-color="function">dds_InstanceHandleSeq_create</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="number">8</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"><span class="keywordflow"><span data-cpp-color="control">if</span></span> <span data-cpp-color="punctuation">(</span><span data-cpp-color="local">handles</span> <span data-cpp-color="punctuation">==</span> <span data-cpp-color="macro">NULL</span><span data-cpp-color="punctuation">)</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <span data-cpp-color="number">1</span><span data-cpp-color="punctuation">;</span></div>
+<div class="line"> </div>
+<div class="line"><a class="code hl_typedef" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1"><span data-cpp-color="type">dds_ReturnCode_t</span></a> <span data-cpp-color="local">result</span> <span data-cpp-color="punctuation">=</span> <a class="code hl_function" href="group__c__subscription.html#gae7a800b9f873a08dd3c54dfe4556b461"><span data-cpp-color="function">dds_DataReader_get_matched_publications</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="parameter">reader</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="local">handles</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"><span class="keywordflow"><span data-cpp-color="control">if</span></span> <span data-cpp-color="punctuation">(</span><span data-cpp-color="local">result</span> <span data-cpp-color="punctuation">==</span> <a class="code hl_define" href="dcps_8h.html#af1b57418d05eb3a4ec985ea00295c523"><span data-cpp-color="macro">dds_RETCODE_OK</span></a> <span data-cpp-color="punctuation">&amp;&amp;</span> <a class="code hl_function" href="dcps_8h.html#ab687cbbd85658a08fb98181d167b2a31"><span data-cpp-color="function">dds_InstanceHandleSeq_length</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">handles</span><span data-cpp-color="punctuation">)</span> <span data-cpp-color="punctuation">&gt;</span> <span data-cpp-color="number">0</span><span data-cpp-color="punctuation">)</span></div>
+<div class="line"><span data-cpp-color="punctuation">{</span></div>
+<div class="line"> <a class="code hl_struct" href="structdds___publication_builtin_topic_data.html"><span data-cpp-color="type">dds_PublicationBuiltinTopicData</span></a> <span data-cpp-color="local">publication</span> <span data-cpp-color="punctuation">=</span> <span data-cpp-color="punctuation">{</span><span data-cpp-color="number">0</span><span data-cpp-color="punctuation">};</span></div>
+<div class="line"> <a class="code hl_typedef" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa"><span data-cpp-color="type">dds_InstanceHandle_t</span></a> <span data-cpp-color="local">remote</span> <span data-cpp-color="punctuation">=</span> <a class="code hl_function" href="dcps_8h.html#a910883a957d09ac3d3c6b6c442713a25"><span data-cpp-color="function">dds_InstanceHandleSeq_get</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">handles</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="number">0</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line">    <span data-cpp-color="local">result</span> <span data-cpp-color="punctuation">=</span> <a class="code hl_function" href="group__c__subscription.html#ga72b61651e96deb41d6a0f57b3858162c"><span data-cpp-color="function">dds_DataReader_get_matched_publication_data</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="parameter">reader</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="punctuation">&amp;</span><span data-cpp-color="local">publication</span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="local">remote</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">if</span></span> <span data-cpp-color="punctuation">(</span><span data-cpp-color="local">result</span> <span data-cpp-color="punctuation">==</span> <a class="code hl_define" href="dcps_8h.html#af1b57418d05eb3a4ec985ea00295c523"><span data-cpp-color="macro">dds_RETCODE_OK</span></a><span data-cpp-color="punctuation">)</span></div>
+<div class="line">        <span data-cpp-color="function">printf</span><span data-cpp-color="punctuation">(</span><span class="stringliteral"><span data-cpp-color="string">"%s: %s</span><span data-cpp-color="escape">\n</span><span data-cpp-color="string">"</span></span><span data-cpp-color="punctuation">,</span> <span data-cpp-color="local">publication</span><span data-cpp-color="punctuation">.</span><a class="code hl_variable" href="structdds___publication_builtin_topic_data.html#a88a4fe41818b15cd04095a21fd140127"><span data-cpp-color="field">topic_name</span></a><span data-cpp-color="punctuation">,</span> <span data-cpp-color="local">publication</span><span data-cpp-color="punctuation">.</span><a class="code hl_variable" href="structdds___publication_builtin_topic_data.html#a44e7bc0be4fe19e1d878472fb6af0e0f"><span data-cpp-color="field">type_name</span></a><span data-cpp-color="punctuation">);</span></div>
+<div class="line"><span data-cpp-color="punctuation">}</span></div>
+<div class="line"><a class="code hl_function" href="dcps_8h.html#a9c548ff05fa6d6d2e84256fb1f1df50b"><span data-cpp-color="function">dds_InstanceHandleSeq_delete</span></a><span data-cpp-color="punctuation">(</span><span data-cpp-color="local">handles</span><span data-cpp-color="punctuation">);</span></div>
+<div class="line"><span class="keywordflow"><span data-cpp-color="control">if</span></span> <span data-cpp-color="punctuation">(</span><span data-cpp-color="local">result</span> <span data-cpp-color="punctuation">!=</span> <a class="code hl_define" href="dcps_8h.html#af1b57418d05eb3a4ec985ea00295c523"><span data-cpp-color="macro">dds_RETCODE_OK</span></a><span data-cpp-color="punctuation">)</span></div>
+<div class="line"> <span class="keywordflow"><span data-cpp-color="control">return</span></span> <span data-cpp-color="number">1</span><span data-cpp-color="punctuation">;</span></div>
+<div class="ttc" id="adcps_8h_html_a2e012b42d66b5c85128f229ce473103e"><div class="ttname"><a href="dcps_8h.html#a2e012b42d66b5c85128f229ce473103e">dds_InstanceHandleSeq_create</a></div><div class="ttdeci">dds_InstanceHandleSeq * dds_InstanceHandleSeq_create(uint32_t capacity)</div><div class="ttdoc">Create InstanceHandle sequence</div></div>
+<div class="ttc" id="adcps_8h_html_a589b9229920a0bdd87513c918eb459aa"><div class="ttname"><a href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a></div><div class="ttdeci">uintptr_t dds_InstanceHandle_t</div><div class="ttdef"><b>정의</b> dcps.h:81</div></div>
+<div class="ttc" id="adcps_8h_html_a8676975ab115c06d348823d543db5ae1"><div class="ttname"><a href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a></div><div class="ttdeci">int32_t dds_ReturnCode_t</div><div class="ttdef"><b>정의</b> dcps.h:87</div></div>
+<div class="ttc" id="adcps_8h_html_a910883a957d09ac3d3c6b6c442713a25"><div class="ttname"><a href="dcps_8h.html#a910883a957d09ac3d3c6b6c442713a25">dds_InstanceHandleSeq_get</a></div><div class="ttdeci">dds_InstanceHandle_t dds_InstanceHandleSeq_get(dds_InstanceHandleSeq *sequence, uint32_t index)</div><div class="ttdoc">Get an item from InstanceHandle sequence</div></div>
+<div class="ttc" id="adcps_8h_html_a9c548ff05fa6d6d2e84256fb1f1df50b"><div class="ttname"><a href="dcps_8h.html#a9c548ff05fa6d6d2e84256fb1f1df50b">dds_InstanceHandleSeq_delete</a></div><div class="ttdeci">void dds_InstanceHandleSeq_delete(dds_InstanceHandleSeq *sequence)</div><div class="ttdoc">Delete InstanceHandle sequence</div></div>
+<div class="ttc" id="adcps_8h_html_ab687cbbd85658a08fb98181d167b2a31"><div class="ttname"><a href="dcps_8h.html#ab687cbbd85658a08fb98181d167b2a31">dds_InstanceHandleSeq_length</a></div><div class="ttdeci">uint32_t dds_InstanceHandleSeq_length(dds_InstanceHandleSeq *sequence)</div><div class="ttdoc">Get length of InstanceHandle sequence</div></div>
+<div class="ttc" id="adcps_8h_html_ae4f7a81b1442db057413d98c4d45a8e5"><div class="ttname"><a href="dcps_8h.html#ae4f7a81b1442db057413d98c4d45a8e5">dds_InstanceHandleSeq</a></div><div class="ttdeci">struct dds_InstanceHandleSeq dds_InstanceHandleSeq</div><div class="ttdef"><b>정의</b> dcps.h:68</div></div>
+<div class="ttc" id="adcps_8h_html_af1b57418d05eb3a4ec985ea00295c523"><div class="ttname"><a href="dcps_8h.html#af1b57418d05eb3a4ec985ea00295c523">dds_RETCODE_OK</a></div><div class="ttdeci">#define dds_RETCODE_OK</div><div class="ttdef"><b>정의</b> dcps.h:157</div></div>
+<div class="ttc" id="agroup__c__subscription_html_ga72b61651e96deb41d6a0f57b3858162c"><div class="ttname"><a href="group__c__subscription.html#ga72b61651e96deb41d6a0f57b3858162c">dds_DataReader_get_matched_publication_data</a></div><div class="ttdeci">dds_ReturnCode_t dds_DataReader_get_matched_publication_data(dds_DataReader *self, dds_PublicationBuiltinTopicData *publication_data, dds_InstanceHandle_t publication_handle)</div><div class="ttdoc">Retrieves information on a publication that is currently associated with the DataReader</div></div>
+<div class="ttc" id="agroup__c__subscription_html_gae7a800b9f873a08dd3c54dfe4556b461"><div class="ttname"><a href="group__c__subscription.html#gae7a800b9f873a08dd3c54dfe4556b461">dds_DataReader_get_matched_publications</a></div><div class="ttdeci">dds_ReturnCode_t dds_DataReader_get_matched_publications(dds_DataReader *self, dds_InstanceHandleSeq *publication_handles)</div><div class="ttdoc">Retrieves the list of publications currently associated with the DataReader</div></div>
+<div class="ttc" id="astructdds___publication_builtin_topic_data_html"><div class="ttname"><a href="structdds___publication_builtin_topic_data.html">dds_PublicationBuiltinTopicData</a></div><div class="ttdef"><b>정의</b> dcps.h:1301</div></div>
+<div class="ttc" id="astructdds___publication_builtin_topic_data_html_a44e7bc0be4fe19e1d878472fb6af0e0f"><div class="ttname"><a href="structdds___publication_builtin_topic_data.html#a44e7bc0be4fe19e1d878472fb6af0e0f">dds_PublicationBuiltinTopicData::type_name</a></div><div class="ttdeci">char type_name[256]</div><div class="ttdef"><b>정의</b> dcps.h:1305</div></div>
+<div class="ttc" id="astructdds___publication_builtin_topic_data_html_a88a4fe41818b15cd04095a21fd140127"><div class="ttname"><a href="structdds___publication_builtin_topic_data.html#a88a4fe41818b15cd04095a21fd140127">dds_PublicationBuiltinTopicData::topic_name</a></div><div class="ttdeci">char topic_name[256]</div><div class="ttdef"><b>정의</b> dcps.h:1304</div></div>
+</div><!-- fragment --> </div></div><!-- contents -->
+</div><!-- doc-content -->
+<div class="page-nav-panel" id="page-nav">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div class="navpath" id="nav-path"><!-- id is needed for treeview function! -->
+<ul>
+<li class="footer">다음에 의해 생성됨 :  <a href="https://www.doxygen.org/index.html"><img alt="doxygen" class="footer" height="31" src="doxygen.svg" width="104"/></a> 1.18.0 </li>
+</ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,911 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html lang="ko" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta content="text/xhtml;charset=utf-8" http-equiv="Content-Type"/>
+<meta content="IE=11" http-equiv="X-UA-Compatible"/>
+<meta content="Doxygen 1.18.0" name="generator"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>GurumDDS C API Reference: Topic</title>
+<link href="gurum-networks-logo.png" rel="icon" type="image/x-icon"/>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script src="codefolding.js" type="text/javascript"></script>
+<script src="clipboard.js" type="text/javascript"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script src="navtreedata.js" type="text/javascript"></script>
+<script src="navtree.js" type="text/javascript"></script>
+<script src="cookie.js" type="text/javascript"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script src="search/searchdata.js" type="text/javascript"></script>
+<script src="search/search.js" type="text/javascript"></script>
+<script src="theme.js" type="text/javascript"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css"/>
+<link href="reference.css" rel="stylesheet" type="text/css"/>
+<link href="../en/group__c__topic.html" hreflang="en" rel="alternate"/><link href="../ko/group__c__topic.html" hreflang="ko" rel="alternate"/><script defer="defer" src="ReferenceUi.js"></script><script defer="defer" src="language.js"></script></head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellpadding="0" cellspacing="0">
+<tbody>
+<tr id="projectrow">
+
+<td id="projectalign">
+<div id="projectname">GurumDDS C API Reference<span id="projectnumber"> 3.2.36</span>
+</div>
+</td>
+<td class="doc-language-cell"><div class="doc-header-controls"><button aria-label="다크 모드" aria-pressed="false" class="doc-theme" type="button"></button><label class="doc-language"><select aria-label="문서 언어" data-current="1"><option lang="en" value="../en/group__c__topic.html">English</option><option lang="ko" selected="selected" value="../ko/group__c__topic.html">한국어</option></select></label></div></td></tr>
+</tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 다음에 의해 생성됨 :  Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script id="doxygen-config" type="application/json">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script src="menudata.js" type="text/javascript"></script>
+<script src="menu.js" type="text/javascript"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+<ul class="sm sm-dox" id="main-menu">
+<li id="searchBoxPos2">
+<div class="MSearchBoxInactive" id="MSearchBox">
+<span class="left">
+<span class="search-icon" id="MSearchSelect"><span class="search-icon-dropdown"></span></span>
+<input accesskey="S" id="MSearchField" placeholder="검색" type="text" value=""/>
+</span><span class="right">
+<a href="javascript:searchBox.CloseResultsWindow()" id="MSearchClose"><div class="close-icon" id="MSearchCloseImg"></div></a>
+</span>
+</div>
+</li>
+</ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div class="ui-resizable side-nav-resizable" id="side-nav">
+<div id="nav-tree">
+<div id="nav-tree-contents">
+<div class="sync" id="nav-sync"></div>
+</div>
+</div>
+<div class="ui-resizable-handle" id="splitbar">
+</div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('group__c__topic.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">로딩중...</div>
+<div class="SRStatus" id="Searching">검색중...</div>
+<div class="SRStatus" id="NoMatches">일치하는것 없음</div>
+</div>
+</div>
+</div>
+</div>
+<div class="header">
+<div class="headertitle"><div class="title">Topic <div class="ingroups"><a class="el" href="group__c__api.html">API 모듈</a></div></div></div>
+</div><!--header-->
+<div class="contents">
+<a id="details" name="details"></a><h2 class="groupheader" id="header-details">상세 설명</h2>
+<div class="textblock"><p><a class="el" href="#ga738ab2c14e02df7a69d1e967919cc7f8" title="등록한 타입으로 Topic을 만듭니다.">dds_DomainParticipant_create_topic()</a>을 호출하기 전에 Participant에 타입을 등록합니다. </p>
+<p>Topic 이름은 데이터 스트림을, 등록한 타입은 주고받는 데이터의 구조를 나타냅니다.</p>
+<p>예를 들어 <span class="tt">HelloWorld</span>는 Topic 이름이고 <span class="tt">Hello::Msg</span>는 IDL 타입입니다. TypeSupport가 반환한 이름으로 타입을 등록하고, 등록에 사용한 이름을 Topic 생성 함수에 전달합니다. 한 Participant에 Topic을 만들어도 다른 Participant에 타입이 자동으로 등록되지는 않습니다. </p>
+</div><div class="dds-table-scroll"><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader" id="header-func-members"><a id="func-members" name="func-members"></a>
+함수</h2></td></tr>
+<tr class="memitem:ga738ab2c14e02df7a69d1e967919cc7f8" id="r_ga738ab2c14e02df7a69d1e967919cc7f8"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2">dds_Topic</a> * </td><td class="memItemRight"><a class="el" href="#ga738ab2c14e02df7a69d1e967919cc7f8">dds_DomainParticipant_create_topic</a> (<a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *self, const char *topic_name, const char *type_name, const <a class="el" href="structdds___topic_qos.html">dds_TopicQos</a> *qos, const <a class="el" href="dcps_8h.html#ae5084689c0e6334e063ce61c7885f38b">dds_TopicListener</a> *a_listener, <a class="el" href="dcps_8h.html#a396c68c0452099c1dfb0c78c7ce7cf4f">dds_StatusMask</a> mask)</td></tr>
+<tr class="memdesc:ga738ab2c14e02df7a69d1e967919cc7f8"><td class="mdescLeft"> </td><td class="mdescRight">등록한 타입으로 Topic을 만듭니다.  <br/></td></tr>
+<tr class="memitem:ga8856da54889a69680d5e6481839dac18" id="r_ga8856da54889a69680d5e6481839dac18"><td class="memItemLeft"><a class="el" href="dcps_8h.html#aa5803a83a21c6bef4f73a02a22a4bbc1">dds_ContentFilteredTopic</a> * </td><td class="memItemRight"><a class="el" href="#ga8856da54889a69680d5e6481839dac18">dds_DomainParticipant_create_contentfilteredtopic</a> (<a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *self, const char *name, const <a class="el" href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2">dds_Topic</a> *related_topic, const char *filter_expression, const <a class="el" href="dcps_8h.html#a31640f8cf66add02c1a95933e07e2da5">dds_StringSeq</a> *expression_parameters)</td></tr>
+<tr class="memdesc:ga8856da54889a69680d5e6481839dac18"><td class="mdescLeft"> </td><td class="mdescRight">기존 Topic의 sample을 선택하는 TopicDescription을 생성합니다.  <br/></td></tr>
+<tr class="memitem:ga9fba6489732d4546f5e5839a1e622f2d" id="r_ga9fba6489732d4546f5e5839a1e622f2d"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> * </td><td class="memItemRight"><a class="el" href="#ga9fba6489732d4546f5e5839a1e622f2d">dds_TopicDescription_get_participant</a> (<a class="el" href="dcps_8h.html#a0b1680ce93bf62d82822da4b85c151b1">dds_TopicDescription</a> *self)</td></tr>
+<tr class="memdesc:ga9fba6489732d4546f5e5839a1e622f2d"><td class="mdescLeft"> </td><td class="mdescRight">Returns the DomainParticipant to which the TopicDescription belongs  <br/></td></tr>
+<tr class="memitem:gaad06f248112c1cc056cd0572f26b2c11" id="r_gaad06f248112c1cc056cd0572f26b2c11"><td class="memItemLeft">const char * </td><td class="memItemRight"><a class="el" href="#gaad06f248112c1cc056cd0572f26b2c11">dds_TopicDescription_get_type_name</a> (<a class="el" href="dcps_8h.html#a0b1680ce93bf62d82822da4b85c151b1">dds_TopicDescription</a> *self)</td></tr>
+<tr class="memdesc:gaad06f248112c1cc056cd0572f26b2c11"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the type_name used to create the TopicDescription  <br/></td></tr>
+<tr class="memitem:ga02b1067517541049694fa67055879979" id="r_ga02b1067517541049694fa67055879979"><td class="memItemLeft">const char * </td><td class="memItemRight"><a class="el" href="#ga02b1067517541049694fa67055879979">dds_TopicDescription_get_name</a> (<a class="el" href="dcps_8h.html#a0b1680ce93bf62d82822da4b85c151b1">dds_TopicDescription</a> *self)</td></tr>
+<tr class="memdesc:ga02b1067517541049694fa67055879979"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the name used to create the TopicDescription  <br/></td></tr>
+<tr class="memitem:gaa7fba000ee719e5e96effed0c7403094" id="r_gaa7fba000ee719e5e96effed0c7403094"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#gaa7fba000ee719e5e96effed0c7403094">dds_Topic_set_qos</a> (<a class="el" href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2">dds_Topic</a> *self, const <a class="el" href="structdds___topic_qos.html">dds_TopicQos</a> *qos)</td></tr>
+<tr class="memdesc:gaa7fba000ee719e5e96effed0c7403094"><td class="mdescLeft"> </td><td class="mdescRight">Sets the value of the Topic QoS policies  <br/></td></tr>
+<tr class="memitem:ga447ef4b7a9d6b30f060c438300b61ff2" id="r_ga447ef4b7a9d6b30f060c438300b61ff2"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga447ef4b7a9d6b30f060c438300b61ff2">dds_Topic_get_qos</a> (<a class="el" href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2">dds_Topic</a> *self, <a class="el" href="structdds___topic_qos.html">dds_TopicQos</a> *qos)</td></tr>
+<tr class="memdesc:ga447ef4b7a9d6b30f060c438300b61ff2"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the value of the Topic QoS policies  <br/></td></tr>
+<tr class="memitem:ga6ff6b8495bd16fe7dfce5ec31d494d91" id="r_ga6ff6b8495bd16fe7dfce5ec31d494d91"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga6ff6b8495bd16fe7dfce5ec31d494d91">dds_Topic_set_listener</a> (<a class="el" href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2">dds_Topic</a> *self, const <a class="el" href="dcps_8h.html#ae5084689c0e6334e063ce61c7885f38b">dds_TopicListener</a> *l, <a class="el" href="dcps_8h.html#a396c68c0452099c1dfb0c78c7ce7cf4f">dds_StatusMask</a> mask)</td></tr>
+<tr class="memdesc:ga6ff6b8495bd16fe7dfce5ec31d494d91"><td class="mdescLeft"> </td><td class="mdescRight">Installs a Listener on the Topic.  <br/></td></tr>
+<tr class="memitem:gaed3b101dc10de1e9512369e173779aeb" id="r_gaed3b101dc10de1e9512369e173779aeb"><td class="memItemLeft"><a class="el" href="dcps_8h.html#ae5084689c0e6334e063ce61c7885f38b">dds_TopicListener</a> </td><td class="memItemRight"><a class="el" href="#gaed3b101dc10de1e9512369e173779aeb">dds_Topic_get_listener</a> (<a class="el" href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2">dds_Topic</a> *self)</td></tr>
+<tr class="memdesc:gaed3b101dc10de1e9512369e173779aeb"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the existing Listener attached to the Topic  <br/></td></tr>
+<tr class="memitem:ga8d8a5441d8b937c23e0e561582285923" id="r_ga8d8a5441d8b937c23e0e561582285923"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga8d8a5441d8b937c23e0e561582285923">dds_Topic_enable</a> (<a class="el" href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2">dds_Topic</a> *self)</td></tr>
+<tr class="memdesc:ga8d8a5441d8b937c23e0e561582285923"><td class="mdescLeft"> </td><td class="mdescRight">Enables the Topic  <br/></td></tr>
+<tr class="memitem:ga8e762cf865db7aad65eaf7672c48822b" id="r_ga8e762cf865db7aad65eaf7672c48822b"><td class="memItemLeft"><a class="el" href="dcps_8h.html#afa104ae24e5e37258ff865fd4d718c7d">dds_StatusCondition</a> * </td><td class="memItemRight"><a class="el" href="#ga8e762cf865db7aad65eaf7672c48822b">dds_Topic_get_statuscondition</a> (<a class="el" href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2">dds_Topic</a> *self)</td></tr>
+<tr class="memdesc:ga8e762cf865db7aad65eaf7672c48822b"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the StatusCondition associated with the Topic  <br/></td></tr>
+<tr class="memitem:ga146fee595069761b3890c8f8c24578ee" id="r_ga146fee595069761b3890c8f8c24578ee"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a396c68c0452099c1dfb0c78c7ce7cf4f">dds_StatusMask</a> </td><td class="memItemRight"><a class="el" href="#ga146fee595069761b3890c8f8c24578ee">dds_Topic_get_status_changes</a> (<a class="el" href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2">dds_Topic</a> *self)</td></tr>
+<tr class="memdesc:ga146fee595069761b3890c8f8c24578ee"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the list of communication statuses in the Entity that are 'triggered'  <br/></td></tr>
+<tr class="memitem:ga45898db2cf4a47e109753390ede361ea" id="r_ga45898db2cf4a47e109753390ede361ea"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a> </td><td class="memItemRight"><a class="el" href="#ga45898db2cf4a47e109753390ede361ea">dds_Topic_get_instance_handle</a> (<a class="el" href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2">dds_Topic</a> *self)</td></tr>
+<tr class="memdesc:ga45898db2cf4a47e109753390ede361ea"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the InstanceHandle_t that represents the Topic  <br/></td></tr>
+<tr class="memitem:ga47df2e11e298d64b40e210b4861fe8b3" id="r_ga47df2e11e298d64b40e210b4861fe8b3"><td class="memItemLeft">const char * </td><td class="memItemRight"><a class="el" href="#ga47df2e11e298d64b40e210b4861fe8b3">dds_Topic_get_type_name</a> (<a class="el" href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2">dds_Topic</a> *self)</td></tr>
+<tr class="memitem:gaa23baf2c3907371d4778bf782b18f800" id="r_gaa23baf2c3907371d4778bf782b18f800"><td class="memItemLeft">const char * </td><td class="memItemRight"><a class="el" href="#gaa23baf2c3907371d4778bf782b18f800">dds_Topic_get_name</a> (<a class="el" href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2">dds_Topic</a> *self)</td></tr>
+<tr class="memitem:gaba371d4c3aa24489df8c7e1f4de0f014" id="r_gaba371d4c3aa24489df8c7e1f4de0f014"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> * </td><td class="memItemRight"><a class="el" href="#gaba371d4c3aa24489df8c7e1f4de0f014">dds_Topic_get_participant</a> (<a class="el" href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2">dds_Topic</a> *self)</td></tr>
+<tr class="memitem:gabb0db741c86955b5e8c2b68e0e1b47f6" id="r_gabb0db741c86955b5e8c2b68e0e1b47f6"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#gabb0db741c86955b5e8c2b68e0e1b47f6">dds_Topic_get_inconsistent_topic_status</a> (<a class="el" href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2">dds_Topic</a> *self, <a class="el" href="structdds___inconsistent_topic_status.html">dds_InconsistentTopicStatus</a> *a_status)</td></tr>
+<tr class="memdesc:gabb0db741c86955b5e8c2b68e0e1b47f6"><td class="mdescLeft"> </td><td class="mdescRight">Retrieve the INCONSISTENT_TOPIC status of the Topic  <br/></td></tr>
+<tr class="memitem:ga491fed40df89c261cbf69ae366c098f6" id="r_ga491fed40df89c261cbf69ae366c098f6"><td class="memItemLeft">const char * </td><td class="memItemRight"><a class="el" href="#ga491fed40df89c261cbf69ae366c098f6">dds_ContentFilteredTopic_get_type_name</a> (<a class="el" href="dcps_8h.html#aa5803a83a21c6bef4f73a02a22a4bbc1">dds_ContentFilteredTopic</a> *self)</td></tr>
+<tr class="memitem:ga3927977cc091b856fa225267a4de497f" id="r_ga3927977cc091b856fa225267a4de497f"><td class="memItemLeft">const char * </td><td class="memItemRight"><a class="el" href="#ga3927977cc091b856fa225267a4de497f">dds_ContentFilteredTopic_get_name</a> (<a class="el" href="dcps_8h.html#aa5803a83a21c6bef4f73a02a22a4bbc1">dds_ContentFilteredTopic</a> *self)</td></tr>
+<tr class="memitem:ga3a7d6ceaa76b9933b0d6d444481dfbb8" id="r_ga3a7d6ceaa76b9933b0d6d444481dfbb8"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> * </td><td class="memItemRight"><a class="el" href="#ga3a7d6ceaa76b9933b0d6d444481dfbb8">dds_ContentFilteredTopic_get_participant</a> (<a class="el" href="dcps_8h.html#aa5803a83a21c6bef4f73a02a22a4bbc1">dds_ContentFilteredTopic</a> *self)</td></tr>
+<tr class="memitem:gaec744202ccfbae351db704c8138a27ff" id="r_gaec744202ccfbae351db704c8138a27ff"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2">dds_Topic</a> * </td><td class="memItemRight"><a class="el" href="#gaec744202ccfbae351db704c8138a27ff">dds_ContentFilteredTopic_get_related_topic</a> (<a class="el" href="dcps_8h.html#aa5803a83a21c6bef4f73a02a22a4bbc1">dds_ContentFilteredTopic</a> *self)</td></tr>
+<tr class="memdesc:gaec744202ccfbae351db704c8138a27ff"><td class="mdescLeft"> </td><td class="mdescRight">Returns the Topic associated with the ContentFilteredTopic.  <br/></td></tr>
+<tr class="memitem:gaa103c1b24208b1ea01a59431657cd54d" id="r_gaa103c1b24208b1ea01a59431657cd54d"><td class="memItemLeft">const char * </td><td class="memItemRight"><a class="el" href="#gaa103c1b24208b1ea01a59431657cd54d">dds_ContentFilteredTopic_get_filter_expression</a> (<a class="el" href="dcps_8h.html#aa5803a83a21c6bef4f73a02a22a4bbc1">dds_ContentFilteredTopic</a> *self)</td></tr>
+<tr class="memdesc:gaa103c1b24208b1ea01a59431657cd54d"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the filter_expression associated with the ContentFilteredTopic.  <br/></td></tr>
+<tr class="memitem:gadf14373a705bc4736eb75163b7825002" id="r_gadf14373a705bc4736eb75163b7825002"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#gadf14373a705bc4736eb75163b7825002">dds_ContentFilteredTopic_get_expression_parameters</a> (<a class="el" href="dcps_8h.html#aa5803a83a21c6bef4f73a02a22a4bbc1">dds_ContentFilteredTopic</a> *self, <a class="el" href="dcps_8h.html#a31640f8cf66add02c1a95933e07e2da5">dds_StringSeq</a> *expression_parameters)</td></tr>
+<tr class="memdesc:gadf14373a705bc4736eb75163b7825002"><td class="mdescLeft"> </td><td class="mdescRight">Returns the expression_parameters associated with the ContentFilteredTopic.  <br/></td></tr>
+<tr class="memitem:gae964391df8ba7cb466fcb2b01be01324" id="r_gae964391df8ba7cb466fcb2b01be01324"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#gae964391df8ba7cb466fcb2b01be01324">dds_ContentFilteredTopic_set_expression_parameters</a> (<a class="el" href="dcps_8h.html#aa5803a83a21c6bef4f73a02a22a4bbc1">dds_ContentFilteredTopic</a> *self, const <a class="el" href="dcps_8h.html#a31640f8cf66add02c1a95933e07e2da5">dds_StringSeq</a> *expression_parameters)</td></tr>
+<tr class="memdesc:gae964391df8ba7cb466fcb2b01be01324"><td class="mdescLeft"> </td><td class="mdescRight">Changes the expression_parameters associated with the ContentFilteredTopic  <br/></td></tr>
+<tr class="memitem:ga8b99534a062aa7864bc92f023386d3eb" id="r_ga8b99534a062aa7864bc92f023386d3eb"><td class="memItemLeft">const char * </td><td class="memItemRight"><a class="el" href="#ga8b99534a062aa7864bc92f023386d3eb">dds_MultiTopic_get_type_name</a> (<a class="el" href="dcps_8h.html#a7a6435432aaacefd92438f7b1e79ed7f">dds_MultiTopic</a> *self)</td></tr>
+<tr class="memitem:gacf2d2b74dbb708c05665480777ca3fc6" id="r_gacf2d2b74dbb708c05665480777ca3fc6"><td class="memItemLeft">const char * </td><td class="memItemRight"><a class="el" href="#gacf2d2b74dbb708c05665480777ca3fc6">dds_MultiTopic_get_name</a> (<a class="el" href="dcps_8h.html#a7a6435432aaacefd92438f7b1e79ed7f">dds_MultiTopic</a> *self)</td></tr>
+<tr class="memitem:gae5e5f3f1e24a3526dda54228c1674ae6" id="r_gae5e5f3f1e24a3526dda54228c1674ae6"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> * </td><td class="memItemRight"><a class="el" href="#gae5e5f3f1e24a3526dda54228c1674ae6">dds_MultiTopic_get_participant</a> (<a class="el" href="dcps_8h.html#a7a6435432aaacefd92438f7b1e79ed7f">dds_MultiTopic</a> *self)</td></tr>
+<tr class="memitem:gaf23ee7e171945694be8f6e4fd240e247" id="r_gaf23ee7e171945694be8f6e4fd240e247"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#gaf23ee7e171945694be8f6e4fd240e247">dds_MultiTopic_get_expression_parameters</a> (<a class="el" href="dcps_8h.html#a7a6435432aaacefd92438f7b1e79ed7f">dds_MultiTopic</a> *self, <a class="el" href="dcps_8h.html#a31640f8cf66add02c1a95933e07e2da5">dds_StringSeq</a> *expression_parameters)</td></tr>
+<tr class="memitem:ga722fe8810d751ef55e511826f52beeae" id="r_ga722fe8810d751ef55e511826f52beeae"><td class="memItemLeft"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> </td><td class="memItemRight"><a class="el" href="#ga722fe8810d751ef55e511826f52beeae">dds_MultiTopic_set_expression_parameters</a> (<a class="el" href="dcps_8h.html#a7a6435432aaacefd92438f7b1e79ed7f">dds_MultiTopic</a> *self, const <a class="el" href="dcps_8h.html#a31640f8cf66add02c1a95933e07e2da5">dds_StringSeq</a> *expression_parameters)</td></tr>
+<tr class="memitem:ga0ce70393d94f03b0af48b53c776c3059" id="r_ga0ce70393d94f03b0af48b53c776c3059"><td class="memItemLeft">const char * </td><td class="memItemRight"><a class="el" href="#ga0ce70393d94f03b0af48b53c776c3059">dds_MultiTopic_get_subscription_expression</a> (<a class="el" href="dcps_8h.html#a7a6435432aaacefd92438f7b1e79ed7f">dds_MultiTopic</a> *self)</td></tr>
+<tr class="memdesc:ga0ce70393d94f03b0af48b53c776c3059"><td class="mdescLeft"> </td><td class="mdescRight">Retrieves the subscription_expression associated with the MultiTopic.  <br/></td></tr>
+</table></div>
+<a id="doc-func-members" name="doc-func-members"></a><h2 class="groupheader" id="header-doc-func-members">함수</h2>
+<a id="gadf14373a705bc4736eb75163b7825002" name="gadf14373a705bc4736eb75163b7825002"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gadf14373a705bc4736eb75163b7825002">◆ </a></span>dds_ContentFilteredTopic_get_expression_parameters()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_ContentFilteredTopic_get_expression_parameters </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#aa5803a83a21c6bef4f73a02a22a4bbc1">dds_ContentFilteredTopic</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a31640f8cf66add02c1a95933e07e2da5">dds_StringSeq</a> *</td> <td class="paramname"><span class="paramname"><em>expression_parameters</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Returns the expression_parameters associated with the ContentFilteredTopic. </p>
+<p>That is, the parameters specified on the last successful call to set_expression_parameters, or if set_expression_parameters was never called, the parameters specified when the ContentFilteredTopic was created</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>ContentFilteredTopic </td></tr>
+<tr><td class="paramname">expression_parameters</td><td>expression parameters</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="gaa103c1b24208b1ea01a59431657cd54d" name="gaa103c1b24208b1ea01a59431657cd54d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa103c1b24208b1ea01a59431657cd54d">◆ </a></span>dds_ContentFilteredTopic_get_filter_expression()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname">const char * dds_ContentFilteredTopic_get_filter_expression </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#aa5803a83a21c6bef4f73a02a22a4bbc1">dds_ContentFilteredTopic</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the filter_expression associated with the ContentFilteredTopic. </p>
+<p>That is, the expression specified when the ContentFilteredTopic was created</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>ContentFilteredTopic</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>filter expression </dd></dl>
+</div>
+</div>
+<a id="ga3927977cc091b856fa225267a4de497f" name="ga3927977cc091b856fa225267a4de497f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga3927977cc091b856fa225267a4de497f">◆ </a></span>dds_ContentFilteredTopic_get_name()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname">const char * dds_ContentFilteredTopic_get_name </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#aa5803a83a21c6bef4f73a02a22a4bbc1">dds_ContentFilteredTopic</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<dl class="section see"><dt>참고</dt><dd><a class="el" href="#gaa23baf2c3907371d4778bf782b18f800">dds_Topic_get_name</a> </dd></dl>
+</div>
+</div>
+<a id="ga3a7d6ceaa76b9933b0d6d444481dfbb8" name="ga3a7d6ceaa76b9933b0d6d444481dfbb8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga3a7d6ceaa76b9933b0d6d444481dfbb8">◆ </a></span>dds_ContentFilteredTopic_get_participant()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> * dds_ContentFilteredTopic_get_participant </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#aa5803a83a21c6bef4f73a02a22a4bbc1">dds_ContentFilteredTopic</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<dl class="section see"><dt>참고</dt><dd><a class="el" href="#gaba371d4c3aa24489df8c7e1f4de0f014">dds_Topic_get_participant</a> </dd></dl>
+</div>
+</div>
+<a id="gaec744202ccfbae351db704c8138a27ff" name="gaec744202ccfbae351db704c8138a27ff"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaec744202ccfbae351db704c8138a27ff">◆ </a></span>dds_ContentFilteredTopic_get_related_topic()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2">dds_Topic</a> * dds_ContentFilteredTopic_get_related_topic </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#aa5803a83a21c6bef4f73a02a22a4bbc1">dds_ContentFilteredTopic</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Returns the Topic associated with the ContentFilteredTopic. </p>
+<p>That is, the Topic specified when the ContentFilteredTopic was created</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>ContentFilteredTopic</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>topic </dd></dl>
+</div>
+</div>
+<a id="ga491fed40df89c261cbf69ae366c098f6" name="ga491fed40df89c261cbf69ae366c098f6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga491fed40df89c261cbf69ae366c098f6">◆ </a></span>dds_ContentFilteredTopic_get_type_name()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname">const char * dds_ContentFilteredTopic_get_type_name </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#aa5803a83a21c6bef4f73a02a22a4bbc1">dds_ContentFilteredTopic</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<dl class="section see"><dt>참고</dt><dd><a class="el" href="#ga47df2e11e298d64b40e210b4861fe8b3">dds_Topic_get_type_name</a> </dd></dl>
+</div>
+</div>
+<a id="gae964391df8ba7cb466fcb2b01be01324" name="gae964391df8ba7cb466fcb2b01be01324"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gae964391df8ba7cb466fcb2b01be01324">◆ </a></span>dds_ContentFilteredTopic_set_expression_parameters()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_ContentFilteredTopic_set_expression_parameters </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#aa5803a83a21c6bef4f73a02a22a4bbc1">dds_ContentFilteredTopic</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="dcps_8h.html#a31640f8cf66add02c1a95933e07e2da5">dds_StringSeq</a> *</td> <td class="paramname"><span class="paramname"><em>expression_parameters</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Changes the expression_parameters associated with the ContentFilteredTopic </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>ContentFilteredTopic </td></tr>
+<tr><td class="paramname">expression_parameters</td><td>expression parameters</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga8856da54889a69680d5e6481839dac18" name="ga8856da54889a69680d5e6481839dac18"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga8856da54889a69680d5e6481839dac18">◆ </a></span>dds_DomainParticipant_create_contentfilteredtopic()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#aa5803a83a21c6bef4f73a02a22a4bbc1">dds_ContentFilteredTopic</a> * dds_DomainParticipant_create_contentfilteredtopic </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const char *</td> <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2">dds_Topic</a> *</td> <td class="paramname"><span class="paramname"><em>related_topic</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const char *</td> <td class="paramname"><span class="paramname"><em>filter_expression</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="dcps_8h.html#a31640f8cf66add02c1a95933e07e2da5">dds_StringSeq</a> *</td> <td class="paramname"><span class="paramname"><em>expression_parameters</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>기존 Topic의 sample을 선택하는 TopicDescription을 생성합니다. </p>
+<p>식에 매개변수 자리가 없다면 빈 시퀀스를 전달합니다. NULL을 전달하지 않습니다. 함수는 식의 매개변수를 복사합니다. 필터를 삭제할 때까지 원본 Topic을 유지합니다.</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramdir">[in]</td><td class="paramname">self</td><td>원본 Topic을 소유한 DomainParticipant입니다. </td></tr>
+<tr><td class="paramdir">[in]</td><td class="paramname">name</td><td>필터가 적용된 TopicDescription의 이름입니다. </td></tr>
+<tr><td class="paramdir">[in]</td><td class="paramname">related_topic</td><td>Sample과 타입 정의를 제공하는 기존 Topic입니다. </td></tr>
+<tr><td class="paramdir">[in]</td><td class="paramname">filter_expression</td><td>Sample을 선택하는 식입니다. </td></tr>
+<tr><td class="paramdir">[in]</td><td class="paramname">expression_parameters</td><td>식에 전달할 값 또는 빈 시퀀스입니다.</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>생성한 ContentFilteredTopic을 반환합니다. 생성에 실패하면 NULL을 반환합니다. </dd></dl>
+<dl class="section see"><dt>참고</dt><dd><a class="el" href="group__c__domain.html#ga542b8adb1f57a13821540da1c12bf1e3" title="Deletes a ContentFilteredTopic">dds_DomainParticipant_delete_contentfilteredtopic()</a> </dd></dl>
+</div>
+</div>
+<a id="ga738ab2c14e02df7a69d1e967919cc7f8" name="ga738ab2c14e02df7a69d1e967919cc7f8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga738ab2c14e02df7a69d1e967919cc7f8">◆ </a></span>dds_DomainParticipant_create_topic()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2">dds_Topic</a> * dds_DomainParticipant_create_topic </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const char *</td> <td class="paramname"><span class="paramname"><em>topic_name</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const char *</td> <td class="paramname"><span class="paramname"><em>type_name</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="structdds___topic_qos.html">dds_TopicQos</a> *</td> <td class="paramname"><span class="paramname"><em>qos</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="dcps_8h.html#ae5084689c0e6334e063ce61c7885f38b">dds_TopicListener</a> *</td> <td class="paramname"><span class="paramname"><em>a_listener</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a396c68c0452099c1dfb0c78c7ce7cf4f">dds_StatusMask</a></td> <td class="paramname"><span class="paramname"><em>mask</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>등록한 타입으로 Topic을 만듭니다. </p>
+<p><span class="tt">type_name</span>은 이 Participant에서 타입을 등록할 때 사용한 이름입니다. 기본 Topic QoS는 <span class="tt">&amp;<a class="el" href="dcps_8h.html#a31ef4235959d4cf6fc2c7c85a3740dc3">dds_TOPIC_QOS_DEFAULT</a></span>로 지정합니다. Topic에 연결된 Writer, Reader, ContentFilteredTopic을 먼저 삭제해야 Topic을 삭제할 수 있습니다.</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramdir">[in]</td><td class="paramname">self</td><td>Topic을 생성할 DomainParticipant입니다. </td></tr>
+<tr><td class="paramdir">[in]</td><td class="paramname">topic_name</td><td>통신에 사용할 Topic 이름입니다. </td></tr>
+<tr><td class="paramdir">[in]</td><td class="paramname">type_name</td><td>등록한 타입 이름입니다. </td></tr>
+<tr><td class="paramdir">[in]</td><td class="paramname">qos</td><td>적용할 Topic QoS입니다. </td></tr>
+<tr><td class="paramdir">[in]</td><td class="paramname">a_listener</td><td>등록할 Listener입니다. 등록하지 않으려면 NULL을 전달합니다. </td></tr>
+<tr><td class="paramdir">[in]</td><td class="paramname">mask</td><td>Listener가 처리할 상태입니다.</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>생성한 Topic을 반환합니다. 타입을 찾지 못하거나 QoS가 유효하지 않는 등 생성에 실패하면 NULL을 반환합니다. </dd></dl>
+</div>
+</div>
+<a id="gaf23ee7e171945694be8f6e4fd240e247" name="gaf23ee7e171945694be8f6e4fd240e247"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf23ee7e171945694be8f6e4fd240e247">◆ </a></span>dds_MultiTopic_get_expression_parameters()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_MultiTopic_get_expression_parameters </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a7a6435432aaacefd92438f7b1e79ed7f">dds_MultiTopic</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a31640f8cf66add02c1a95933e07e2da5">dds_StringSeq</a> *</td> <td class="paramname"><span class="paramname"><em>expression_parameters</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<dl class="section see"><dt>참고</dt><dd><a class="el" href="#gadf14373a705bc4736eb75163b7825002" title="Returns the expression_parameters associated with the ContentFilteredTopic.">dds_ContentFilteredTopic_get_expression_parameters</a> </dd></dl>
+</div>
+</div>
+<a id="gacf2d2b74dbb708c05665480777ca3fc6" name="gacf2d2b74dbb708c05665480777ca3fc6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gacf2d2b74dbb708c05665480777ca3fc6">◆ </a></span>dds_MultiTopic_get_name()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname">const char * dds_MultiTopic_get_name </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a7a6435432aaacefd92438f7b1e79ed7f">dds_MultiTopic</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<dl class="section see"><dt>참고</dt><dd><a class="el" href="#gaa23baf2c3907371d4778bf782b18f800">dds_Topic_get_name</a> </dd></dl>
+</div>
+</div>
+<a id="gae5e5f3f1e24a3526dda54228c1674ae6" name="gae5e5f3f1e24a3526dda54228c1674ae6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gae5e5f3f1e24a3526dda54228c1674ae6">◆ </a></span>dds_MultiTopic_get_participant()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> * dds_MultiTopic_get_participant </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a7a6435432aaacefd92438f7b1e79ed7f">dds_MultiTopic</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<dl class="section see"><dt>참고</dt><dd><a class="el" href="#gaba371d4c3aa24489df8c7e1f4de0f014">dds_Topic_get_participant</a> </dd></dl>
+</div>
+</div>
+<a id="ga0ce70393d94f03b0af48b53c776c3059" name="ga0ce70393d94f03b0af48b53c776c3059"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga0ce70393d94f03b0af48b53c776c3059">◆ </a></span>dds_MultiTopic_get_subscription_expression()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname">const char * dds_MultiTopic_get_subscription_expression </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a7a6435432aaacefd92438f7b1e79ed7f">dds_MultiTopic</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the subscription_expression associated with the MultiTopic. </p>
+<p>That is, the expression specified when the MultiTopic was created</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>MultiTopic</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>subscription expression </dd></dl>
+</div>
+</div>
+<a id="ga8b99534a062aa7864bc92f023386d3eb" name="ga8b99534a062aa7864bc92f023386d3eb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga8b99534a062aa7864bc92f023386d3eb">◆ </a></span>dds_MultiTopic_get_type_name()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname">const char * dds_MultiTopic_get_type_name </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a7a6435432aaacefd92438f7b1e79ed7f">dds_MultiTopic</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<dl class="section see"><dt>참고</dt><dd><a class="el" href="#ga47df2e11e298d64b40e210b4861fe8b3">dds_Topic_get_type_name</a> </dd></dl>
+</div>
+</div>
+<a id="ga722fe8810d751ef55e511826f52beeae" name="ga722fe8810d751ef55e511826f52beeae"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga722fe8810d751ef55e511826f52beeae">◆ </a></span>dds_MultiTopic_set_expression_parameters()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_MultiTopic_set_expression_parameters </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a7a6435432aaacefd92438f7b1e79ed7f">dds_MultiTopic</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="dcps_8h.html#a31640f8cf66add02c1a95933e07e2da5">dds_StringSeq</a> *</td> <td class="paramname"><span class="paramname"><em>expression_parameters</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<dl class="section see"><dt>참고</dt><dd><a class="el" href="#gae964391df8ba7cb466fcb2b01be01324" title="Changes the expression_parameters associated with the ContentFilteredTopic">dds_ContentFilteredTopic_set_expression_parameters</a> </dd></dl>
+</div>
+</div>
+<a id="ga8d8a5441d8b937c23e0e561582285923" name="ga8d8a5441d8b937c23e0e561582285923"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga8d8a5441d8b937c23e0e561582285923">◆ </a></span>dds_Topic_enable()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_Topic_enable </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2">dds_Topic</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Enables the Topic </p>
+<p>The enable operation is idempotent. Calling enable on an already enabled Entity returns OK and has no effect</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>topic</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="gabb0db741c86955b5e8c2b68e0e1b47f6" name="gabb0db741c86955b5e8c2b68e0e1b47f6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gabb0db741c86955b5e8c2b68e0e1b47f6">◆ </a></span>dds_Topic_get_inconsistent_topic_status()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_Topic_get_inconsistent_topic_status </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2">dds_Topic</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="structdds___inconsistent_topic_status.html">dds_InconsistentTopicStatus</a> *</td> <td class="paramname"><span class="paramname"><em>a_status</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieve the INCONSISTENT_TOPIC status of the Topic </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>topic </td></tr>
+<tr><td class="paramname">a_status</td><td>INCONSISTENT_TOPIC status</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga45898db2cf4a47e109753390ede361ea" name="ga45898db2cf4a47e109753390ede361ea"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga45898db2cf4a47e109753390ede361ea">◆ </a></span>dds_Topic_get_instance_handle()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a589b9229920a0bdd87513c918eb459aa">dds_InstanceHandle_t</a> dds_Topic_get_instance_handle </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2">dds_Topic</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the InstanceHandle_t that represents the Topic </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>topic</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>instance handle </dd></dl>
+</div>
+</div>
+<a id="gaed3b101dc10de1e9512369e173779aeb" name="gaed3b101dc10de1e9512369e173779aeb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaed3b101dc10de1e9512369e173779aeb">◆ </a></span>dds_Topic_get_listener()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#ae5084689c0e6334e063ce61c7885f38b">dds_TopicListener</a> dds_Topic_get_listener </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2">dds_Topic</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the existing Listener attached to the Topic </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>topic</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>topic listener </dd></dl>
+</div>
+</div>
+<a id="gaa23baf2c3907371d4778bf782b18f800" name="gaa23baf2c3907371d4778bf782b18f800"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa23baf2c3907371d4778bf782b18f800">◆ </a></span>dds_Topic_get_name()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname">const char * dds_Topic_get_name </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2">dds_Topic</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<dl class="section see"><dt>참고</dt><dd><a class="el" href="#ga02b1067517541049694fa67055879979" title="Retrieves the name used to create the TopicDescription">dds_TopicDescription_get_name</a> </dd></dl>
+</div>
+</div>
+<a id="gaba371d4c3aa24489df8c7e1f4de0f014" name="gaba371d4c3aa24489df8c7e1f4de0f014"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaba371d4c3aa24489df8c7e1f4de0f014">◆ </a></span>dds_Topic_get_participant()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> * dds_Topic_get_participant </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2">dds_Topic</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<dl class="section see"><dt>참고</dt><dd><a class="el" href="#ga9fba6489732d4546f5e5839a1e622f2d" title="Returns the DomainParticipant to which the TopicDescription belongs">dds_TopicDescription_get_participant</a> </dd></dl>
+</div>
+</div>
+<a id="ga447ef4b7a9d6b30f060c438300b61ff2" name="ga447ef4b7a9d6b30f060c438300b61ff2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga447ef4b7a9d6b30f060c438300b61ff2">◆ </a></span>dds_Topic_get_qos()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_Topic_get_qos </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2">dds_Topic</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="structdds___topic_qos.html">dds_TopicQos</a> *</td> <td class="paramname"><span class="paramname"><em>qos</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the value of the Topic QoS policies </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>topic </td></tr>
+<tr><td class="paramname">qos</td><td>topic qos</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga146fee595069761b3890c8f8c24578ee" name="ga146fee595069761b3890c8f8c24578ee"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga146fee595069761b3890c8f8c24578ee">◆ </a></span>dds_Topic_get_status_changes()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a396c68c0452099c1dfb0c78c7ce7cf4f">dds_StatusMask</a> dds_Topic_get_status_changes </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2">dds_Topic</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the list of communication statuses in the Entity that are 'triggered' </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>topic</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>statusmask </dd></dl>
+</div>
+</div>
+<a id="ga8e762cf865db7aad65eaf7672c48822b" name="ga8e762cf865db7aad65eaf7672c48822b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga8e762cf865db7aad65eaf7672c48822b">◆ </a></span>dds_Topic_get_statuscondition()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#afa104ae24e5e37258ff865fd4d718c7d">dds_StatusCondition</a> * dds_Topic_get_statuscondition </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2">dds_Topic</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the StatusCondition associated with the Topic </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>topic</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>statuscondition </dd></dl>
+</div>
+</div>
+<a id="ga47df2e11e298d64b40e210b4861fe8b3" name="ga47df2e11e298d64b40e210b4861fe8b3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga47df2e11e298d64b40e210b4861fe8b3">◆ </a></span>dds_Topic_get_type_name()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname">const char * dds_Topic_get_type_name </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2">dds_Topic</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<dl class="section see"><dt>참고</dt><dd><a class="el" href="#gaad06f248112c1cc056cd0572f26b2c11" title="Retrieves the type_name used to create the TopicDescription">dds_TopicDescription_get_type_name</a> </dd></dl>
+</div>
+</div>
+<a id="ga6ff6b8495bd16fe7dfce5ec31d494d91" name="ga6ff6b8495bd16fe7dfce5ec31d494d91"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga6ff6b8495bd16fe7dfce5ec31d494d91">◆ </a></span>dds_Topic_set_listener()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_Topic_set_listener </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2">dds_Topic</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="dcps_8h.html#ae5084689c0e6334e063ce61c7885f38b">dds_TopicListener</a> *</td> <td class="paramname"><span class="paramname"><em>l</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a396c68c0452099c1dfb0c78c7ce7cf4f">dds_StatusMask</a></td> <td class="paramname"><span class="paramname"><em>mask</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Installs a Listener on the Topic. </p>
+<p>The listener will only be invoked on the changes of communication status indicated by the specified mask</p>
+<p>Only one listener can be attached. If a listener was already set, the operation set_listener will replace it with the new one. Consequently if the value 'nil' is passed for the listener parameter to the set_listener operation, any existing listener will be removed</p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>topic </td></tr>
+<tr><td class="paramname">l</td><td>topic listener </td></tr>
+<tr><td class="paramname">mask</td><td>topic listener mask</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="gaa7fba000ee719e5e96effed0c7403094" name="gaa7fba000ee719e5e96effed0c7403094"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa7fba000ee719e5e96effed0c7403094">◆ </a></span>dds_Topic_set_qos()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a8676975ab115c06d348823d543db5ae1">dds_ReturnCode_t</a> dds_Topic_set_qos </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a3ef1e3cabf3729502daef1706c3deeb2">dds_Topic</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+</tr>
+<tr>
+<td class="paramkey"></td>
+<td></td>
+<td class="paramtype">const <a class="el" href="structdds___topic_qos.html">dds_TopicQos</a> *</td> <td class="paramname"><span class="paramname"><em>qos</em></span> )</td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Sets the value of the Topic QoS policies </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>topic </td></tr>
+<tr><td class="paramname">qos</td><td>topic qos</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>standard return code </dd></dl>
+</div>
+</div>
+<a id="ga02b1067517541049694fa67055879979" name="ga02b1067517541049694fa67055879979"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga02b1067517541049694fa67055879979">◆ </a></span>dds_TopicDescription_get_name()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname">const char * dds_TopicDescription_get_name </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a0b1680ce93bf62d82822da4b85c151b1">dds_TopicDescription</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the name used to create the TopicDescription </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>TopicDescription</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>name </dd></dl>
+</div>
+</div>
+<a id="ga9fba6489732d4546f5e5839a1e622f2d" name="ga9fba6489732d4546f5e5839a1e622f2d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga9fba6489732d4546f5e5839a1e622f2d">◆ </a></span>dds_TopicDescription_get_participant()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname"><a class="el" href="dcps_8h.html#a202022e275e53ac7b1b40824fb55ed71">dds_DomainParticipant</a> * dds_TopicDescription_get_participant </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a0b1680ce93bf62d82822da4b85c151b1">dds_TopicDescription</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Returns the DomainParticipant to which the TopicDescription belongs </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>TopicDescription</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>DomainParticipant </dd></dl>
+</div>
+</div>
+<a id="gaad06f248112c1cc056cd0572f26b2c11" name="gaad06f248112c1cc056cd0572f26b2c11"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaad06f248112c1cc056cd0572f26b2c11">◆ </a></span>dds_TopicDescription_get_type_name()</h2>
+<div class="memitem">
+<div class="memproto">
+<table class="memname">
+<tr>
+<td class="memname">const char * dds_TopicDescription_get_type_name </td>
+<td>(</td>
+<td class="paramtype"><a class="el" href="dcps_8h.html#a0b1680ce93bf62d82822da4b85c151b1">dds_TopicDescription</a> *</td> <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+<td></td>
+</tr>
+</table>
+</div><div class="memdoc">
+<p>Retrieves the type_name used to create the TopicDescription </p>
+<dl class="params"><dt>매개변수</dt><dd>
+<div class="dds-table-scroll"><table class="params">
+<tr><td class="paramname">self</td><td>TopicDescription</td></tr>
+</table></div>
+</dd>
+</dl>
+<dl class="section return"><dt>반환값</dt><dd>type name </dd></dl>
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div class="page-nav-panel" id="page-nav">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div class="navpath" id="nav-path"><!-- id is needed for treeview function! -->
+<ul>
+<li class="footer">다음에 의해 생성됨 :  <a href="https://www.doxygen.org/index.html"><img alt="doxygen" class="footer" height="31" src="doxygen.svg" width="104"/></a> 1.18.0 </li>
+</ul>
+</div>
+</body>
+</html>
