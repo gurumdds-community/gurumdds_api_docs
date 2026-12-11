@@ -5,6 +5,7 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<meta name="color-scheme" content="light dark">
 	<title>GurumDDS API Documentation</title>
+	<link rel="icon" type="image/png" href="api_reference/cpp/doxygen/en/gurum-networks-logo.png">
 	<script>
 		const theme_key = "gurumdds-reference-theme";
 		const language_key = "gurumdds-landing-language";
@@ -22,7 +23,7 @@
 		@font-face
 		{
 			font-family: Pretendard;
-			src: url("cpp/doxygen/en/PretendardVariable.woff2") format("woff2");
+			src: url("api_reference/cpp/doxygen/en/PretendardVariable.woff2") format("woff2");
 			font-weight: 45 920;
 			font-display: swap;
 		}
@@ -94,9 +95,12 @@
 		.hero { padding-block: 48px 32px; }
 		h1, h2, h3, p { margin: 0; }
 		h1 { font-size: clamp(29px, 4.2vw, 40px); line-height: 1.17; letter-spacing: -.035em; font-weight: 720; }
+		.hero-title { display: flex; align-items: center; gap: 14px; }
+		.hero-logo { width: clamp(32px, 5vw, 44px); height: auto; flex: none; }
 		.hero p { color: var(--muted); max-width: 790px; margin-top: 14px; font-size: 17px; }
 		.section-heading { font-size: 19px; font-weight: 670; letter-spacing: -.015em; margin-bottom: 12px; }
 		.catalog { display: grid; gap: 14px; }
+		.manual-section { margin-top: 30px; }
 		.reference-card
 		{
 			display: grid;
@@ -181,7 +185,7 @@
 	<header class="site-header">
 		<div class="shell header-inner">
 			<div class="brand">
-				<img class="brand-logo" src="cpp/doxygen/en/gurum-networks-logo.png" alt="" width="32" height="32">
+				<img class="brand-logo" src="api_reference/cpp/doxygen/en/gurum-networks-logo.png" alt="" width="32" height="32">
 				<span class="brand-name">GurumDDS</span>
 				<span class="brand-divider" aria-hidden="true"></span>
 				<span class="brand-label" data-en="Documentation" data-ko="문서">Documentation</span>
@@ -208,7 +212,10 @@
 
 	<main class="shell">
 		<section class="hero" aria-labelledby="page_title">
-			<h1 id="page_title" data-en="GurumDDS API Documentation" data-ko="GurumDDS API 문서">GurumDDS API Documentation</h1>
+			<h1 class="hero-title" id="page_title">
+				<img class="hero-logo" src="api_reference/cpp/doxygen/en/gurum-networks-logo.png" alt="" width="44" height="44">
+				<span id="page_title_text" data-en="GurumDDS API Documentation" data-ko="GurumDDS API 문서">GurumDDS API Documentation</span>
+			</h1>
 			<p data-en="GurumDDS implements the Data Distribution Service (DDS) standard for data-centric communication. Find the API reference, programming tutorials, and examples for developing DDS applications."
 				data-ko="GurumDDS는 데이터 중심 통신을 위한 Data Distribution Service (DDS) 표준을 구현합니다. DDS 애플리케이션 개발에 필요한 API 레퍼런스, 프로그래밍 튜토리얼, 예제를 제공합니다.">GurumDDS implements the Data Distribution Service (DDS) standard for data-centric communication. Find the API reference, programming tutorials, and examples for developing DDS applications.</p>
 		</section>
@@ -222,7 +229,7 @@
 						<p class="reference-description"
 							data-en="Use the GurumDDS C API to create topics, exchange samples, and configure QoS. Find function and data type definitions, usage conventions, tutorials, and examples."
 							data-ko="GurumDDS C API로 Topic을 만들고 sample을 주고받으며 QoS를 설정하는 방법을 설명합니다. 함수와 자료형의 정의, 사용 규칙, 튜토리얼, 예제를 제공합니다.">Use the GurumDDS C API to create topics, exchange samples, and configure QoS. Find function and data type definitions, usage conventions, tutorials, and examples.</p>
-						<dl class="metadata" data-metadata-url="c/doxygen/metadata.json" hidden>
+						<dl class="metadata" data-metadata-url="api_reference/c/doxygen/metadata.json" hidden>
 							<div>
 								<dt data-en="Reference version" data-ko="레퍼런스 버전">Reference version</dt>
 								<dd data-metadata="reference_version"></dd>
@@ -235,8 +242,8 @@
 					</div>
 					<nav class="reference-access" aria-labelledby="c_title c_access_label">
 						<p id="c_access_label" class="access-label" data-en="Open reference in" data-ko="레퍼런스 언어 선택">Open reference in</p>
-						<a class="access-link is-primary" href="c/doxygen/en/index.html" hreflang="en" lang="en"><span>English</span><span class="arrow" aria-hidden="true">→</span></a>
-						<a class="access-link" href="c/doxygen/ko/index.html" hreflang="ko" lang="ko"><span>한국어</span><span class="arrow" aria-hidden="true">→</span></a>
+						<a class="access-link is-primary" href="api_reference/c/doxygen/en/index.html" hreflang="en" lang="en"><span>English</span><span class="arrow" aria-hidden="true">→</span></a>
+						<a class="access-link" href="api_reference/c/doxygen/ko/index.html" hreflang="ko" lang="ko"><span>한국어</span><span class="arrow" aria-hidden="true">→</span></a>
 					</nav>
 				</article>
 				<article class="reference-card" aria-labelledby="cpp_title">
@@ -245,7 +252,7 @@
 						<p class="reference-description"
 							data-en="Develop DDS applications in C++ using typed topics, publishers, subscribers, and QoS policies. Includes API definitions, usage conventions, tutorials, and code examples."
 							data-ko="타입을 지정한 Topic, Publisher, Subscriber, QoS 정책을 사용해 C++ DDS 애플리케이션을 개발할 수 있습니다. API 정의, 사용 규칙, 튜토리얼, 코드 예제를 포함합니다.">Develop DDS applications in C++ using typed topics, publishers, subscribers, and QoS policies. Includes API definitions, usage conventions, tutorials, and code examples.</p>
-						<dl class="metadata" data-metadata-url="cpp/doxygen/metadata.json" hidden>
+						<dl class="metadata" data-metadata-url="api_reference/cpp/doxygen/metadata.json" hidden>
 							<div>
 								<dt data-en="Reference version" data-ko="레퍼런스 버전">Reference version</dt>
 								<dd data-metadata="reference_version"></dd>
@@ -262,11 +269,30 @@
 					</div>
 					<nav class="reference-access" aria-labelledby="cpp_title access_label">
 						<p id="access_label" class="access-label" data-en="Open reference in" data-ko="레퍼런스 언어 선택">Open reference in</p>
-						<a class="access-link is-primary" href="cpp/doxygen/en/index.html" hreflang="en" lang="en"><span>English</span><span class="arrow" aria-hidden="true">→</span></a>
-						<a class="access-link" href="cpp/doxygen/ko/index.html" hreflang="ko" lang="ko"><span>한국어</span><span class="arrow" aria-hidden="true">→</span></a>
+						<a class="access-link is-primary" href="api_reference/cpp/doxygen/en/index.html" hreflang="en" lang="en"><span>English</span><span class="arrow" aria-hidden="true">→</span></a>
+						<a class="access-link" href="api_reference/cpp/doxygen/ko/index.html" hreflang="ko" lang="ko"><span>한국어</span><span class="arrow" aria-hidden="true">→</span></a>
 					</nav>
 				</article>
 			</div>
+		</section>
+		<section class="manual-section" aria-labelledby="manual_title">
+			<h2 class="section-heading" id="manual_title" data-en="User Manual" data-ko="사용자 매뉴얼">User Manual</h2>
+			<article class="reference-card" aria-labelledby="c_manual_title">
+				<div class="reference-content">
+					<h3 class="reference-title" id="c_manual_title" data-en="GurumDDS C API User Manual" data-ko="GurumDDS C API 사용자 매뉴얼">GurumDDS C API User Manual</h3>
+					<dl class="metadata">
+						<div>
+							<dt data-en="DDS version" data-ko="DDS 버전">DDS version</dt>
+							<dd>3.2.36</dd>
+						</div>
+					</dl>
+				</div>
+				<nav class="reference-access" aria-labelledby="c_manual_title manual_access_label">
+					<p id="manual_access_label" class="access-label" data-en="Open manual in" data-ko="매뉴얼 언어 선택">Open manual in</p>
+					<a class="access-link is-primary" href="user_manual/c/en/index.html" hreflang="en" lang="en"><span>English</span><span class="arrow" aria-hidden="true">→</span></a>
+					<a class="access-link" href="user_manual/c/ko/index.html" hreflang="ko" lang="ko"><span>한국어</span><span class="arrow" aria-hidden="true">→</span></a>
+				</nav>
+			</article>
 		</section>
 	</main>
 
@@ -348,10 +374,10 @@
 			catch { /* 메타데이터가 없어도 문서 링크 유지 */ }
 		}
 
-		// 페이지 표시 언어 변경, 선택한 언어의 레퍼런스 링크 강조
+		// 페이지 표시 언어 변경, 선택한 언어의 문서 링크 강조
 		const page_language = document.getElementById("page_language");
 		const localized_text = document.querySelectorAll("[data-en][data-ko]");
-		const reference_links = document.querySelectorAll(".access-link");
+		const document_links = document.querySelectorAll(".access-link");
 
 		function set_language(language)
 		{
@@ -359,14 +385,14 @@
 				return;
 
 			document.documentElement.lang = language;
-			document.title = document.getElementById("page_title").dataset[language];
+			document.title = document.getElementById("page_title_text").dataset[language];
 			page_language.value = language;
 			page_language.setAttribute("aria-label", language === "ko" ? "페이지 언어" : "Page language");
 
 			for (const element of localized_text)
 				element.textContent = element.dataset[language];
 
-			for (const link of reference_links)
+			for (const link of document_links)
 				link.classList.toggle("is-primary", link.hreflang === language);
 
 			update_theme_toggle();

@@ -1,4 +1,4 @@
-name: Deploy API documentation
+name: Deploy GurumDDS documentation
 
 on:
     push:
@@ -36,11 +36,10 @@ jobs:
                   site="$RUNNER_TEMP/site"
                   mkdir -p "$site"
                   cp index.html .nojekyll "$site/"
-                  for reference in cpp c; do
-                      source="$reference/doxygen"
+                  for source in api_reference/c/doxygen api_reference/cpp/doxygen user_manual/c; do
                       for language in en ko; do
                           if [ ! -f "$source/$language/index.html" ]; then
-                              printf 'Missing reference homepage: %s\n' "$source/$language/index.html" >&2
+                              printf 'Missing documentation homepage: %s\n' "$source/$language/index.html" >&2
                               exit 1
                           fi
                       done

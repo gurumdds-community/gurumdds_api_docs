@@ -15,7 +15,7 @@ def read_value(page, pattern, name):
 
 
 def write_metadata(site, reference):
-	reference_path = f"{reference}/doxygen/"
+	reference_path = f"api_reference/{reference}/doxygen/"
 	doxygen_root = site / reference_path
 	page = (doxygen_root / "en" / "index.html").read_text(encoding="utf-8")
 	last_modified = subprocess.check_output(
