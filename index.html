@@ -100,7 +100,7 @@
 		.hero p { color: var(--muted); max-width: 790px; margin-top: 14px; font-size: 17px; }
 		.section-heading { font-size: 19px; font-weight: 670; letter-spacing: -.015em; margin-bottom: 12px; }
 		.catalog { display: grid; gap: 14px; }
-		.manual-section { margin-top: 30px; }
+		.manual-section + section { margin-top: 30px; }
 		.reference-card
 		{
 			display: grid;
@@ -220,6 +220,25 @@
 				data-ko="GurumDDS는 데이터 중심 통신을 위한 Data Distribution Service (DDS) 표준을 구현합니다. DDS 애플리케이션 개발에 필요한 API 레퍼런스, 프로그래밍 튜토리얼, 예제를 제공합니다.">GurumDDS implements the Data Distribution Service (DDS) standard for data-centric communication. Find the API reference, programming tutorials, and examples for developing DDS applications.</p>
 		</section>
 
+		<section class="manual-section" aria-labelledby="manual_title">
+			<h2 class="section-heading" id="manual_title" data-en="User Manual" data-ko="사용자 매뉴얼">User Manual</h2>
+			<article class="reference-card" aria-labelledby="c_manual_title">
+				<div class="reference-content">
+					<h3 class="reference-title" id="c_manual_title" data-en="GurumDDS C API User Manual" data-ko="GurumDDS C API 사용자 매뉴얼">GurumDDS C API User Manual</h3>
+					<dl class="metadata">
+						<div>
+							<dt data-en="DDS version" data-ko="DDS 버전">DDS version</dt>
+							<dd>3.2.36</dd>
+						</div>
+					</dl>
+				</div>
+				<nav class="reference-access" aria-labelledby="c_manual_title manual_access_label">
+					<p id="manual_access_label" class="access-label" data-en="Open manual in" data-ko="매뉴얼 언어 선택">Open manual in</p>
+					<a class="access-link is-primary" href="user_manual/c/en/index.html" hreflang="en" lang="en"><span>English</span><span class="arrow" aria-hidden="true">→</span></a>
+					<a class="access-link" href="user_manual/c/ko/index.html" hreflang="ko" lang="ko"><span>한국어</span><span class="arrow" aria-hidden="true">→</span></a>
+				</nav>
+			</article>
+		</section>
 		<section aria-labelledby="catalog_title">
 			<h2 class="section-heading" id="catalog_title" data-en="API reference" data-ko="API 레퍼런스">API reference</h2>
 			<div class="catalog">
@@ -274,25 +293,6 @@
 					</nav>
 				</article>
 			</div>
-		</section>
-		<section class="manual-section" aria-labelledby="manual_title">
-			<h2 class="section-heading" id="manual_title" data-en="User Manual" data-ko="사용자 매뉴얼">User Manual</h2>
-			<article class="reference-card" aria-labelledby="c_manual_title">
-				<div class="reference-content">
-					<h3 class="reference-title" id="c_manual_title" data-en="GurumDDS C API User Manual" data-ko="GurumDDS C API 사용자 매뉴얼">GurumDDS C API User Manual</h3>
-					<dl class="metadata">
-						<div>
-							<dt data-en="DDS version" data-ko="DDS 버전">DDS version</dt>
-							<dd>3.2.36</dd>
-						</div>
-					</dl>
-				</div>
-				<nav class="reference-access" aria-labelledby="c_manual_title manual_access_label">
-					<p id="manual_access_label" class="access-label" data-en="Open manual in" data-ko="매뉴얼 언어 선택">Open manual in</p>
-					<a class="access-link is-primary" href="user_manual/c/en/index.html" hreflang="en" lang="en"><span>English</span><span class="arrow" aria-hidden="true">→</span></a>
-					<a class="access-link" href="user_manual/c/ko/index.html" hreflang="ko" lang="ko"><span>한국어</span><span class="arrow" aria-hidden="true">→</span></a>
-				</nav>
-			</article>
 		</section>
 	</main>
 
